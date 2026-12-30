@@ -1,0 +1,187 @@
+{
+  "description": {
+    "text": [
+      "segurosHomeCreateCard"
+    ]
+  },
+  "root": true,
+  "selector": {
+    "css": ".navexDesktopLayoutContainer"
+  },
+  "elements": [
+    {
+      "name": "content",
+      "selector": {
+        "css": "h1.appName"
+      },
+      "nullable": true,
+      "type": [
+        "actionable",
+        "clickable",
+        "editable"
+      ],
+      "public": true
+    },
+    {
+      "name": "flexipage",
+      "selector": {
+        "css": "app_flexipage-lwc-app-flexipage"
+      },
+      "nullable": true,
+      "shadow": {
+        "elements": [
+          {
+            "name": "flexipageInternal",
+            "selector": {
+              "css": "app_flexipage-lwc-app-flexipage-internal"
+            },
+            "nullable": true,
+            "shadow": {
+              "elements": [
+                {
+                  "name": "generatedPage",
+                  "selector": {
+                    "css": ".forcegenerated-flexipage-module"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "createCard",
+                        "selector": {
+                          "css": "c-cf-q-z7-create-lead-and-opportunity-seguros"
+                        },
+                        "nullable": true,
+                        "public": true
+                      },
+                      {
+                        "name": "segopsTemplate",
+                        "selector": {
+                          "css": "flexipage-aura-template-wrapper"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "segopsTopRegion",
+                              "selector": {
+                                "css": "forcegenerated-flexipageregion_qz7_operacoesatacadoapppage_top__js"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "segopsGreeting",
+                                    "selector": {
+                                      "css": "c-qz7-greeting-bar"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  },
+                                  {
+                                    "name": "segopsTopCard",
+                                    "selector": {
+                                      "css": "c-cf-q-z7-create-lead-and-opportunity-seguros"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "name": "segopsLeftRegion",
+                              "selector": {
+                                "css": "forcegenerated-flexipageregion_qz7_operacoesatacadoapppage_left__js"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "segopsPolicySummary",
+                                    "selector": {
+                                      "css": "c-qz7-policy-status-summary"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  },
+                                  {
+                                    "name": "segopsLeftCard",
+                                    "selector": {
+                                      "css": "c-cf-q-z7-create-lead-and-opportunity-seguros"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "name": "segopsCenterRegion",
+                              "selector": {
+                                "css": "forcegenerated-flexipageregion_qz7_operacoesatacadoapppage_center__js"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "segopsPolicyList",
+                                    "selector": {
+                                      "css": "c-qz7-list-view-table"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  },
+                                  {
+                                    "name": "segopsCenterCard",
+                                    "selector": {
+                                      "css": "c-cf-q-z7-create-lead-and-opportunity-seguros"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "name": "segopsRightRegion",
+                              "selector": {
+                                "css": "forcegenerated-flexipageregion_qz7_operacoesatacadoapppage_right__js"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "segopsAlerts",
+                                    "selector": {
+                                      "css": "c-qz7-alerts-pending"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  },
+                                  {
+                                    "name": "segopsRightCard",
+                                    "selector": {
+                                      "css": "c-cf-q-z7-create-lead-and-opportunity-seguros"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        },
+                        "public": true
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

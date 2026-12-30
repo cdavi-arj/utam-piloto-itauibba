@@ -1,0 +1,276 @@
+{
+  "description": {
+    "text": [
+      "opportunityRead"
+    ]
+  },
+  "root": true,
+  "selector": {
+    "css": "body"
+  },
+  "elements": [
+    {
+      "name": "content",
+      "selector": {
+        "css": "h1.appName"
+      },
+      "nullable": true,
+      "type": [
+        "actionable",
+        "clickable",
+        "editable"
+      ],
+      "public": true
+    },
+    {
+      "name": "recordHome",
+      "selector": {
+        "css": "one-record-home-flexipage2"
+      },
+      "nullable": true,
+      "shadow": {
+        "elements": [
+          {
+            "name": "recordPage",
+            "selector": {
+              "css": ".forcegenerated-flexipage-module"
+            },
+            "nullable": true,
+            "shadow": {
+              "elements": [
+                {
+                  "name": "stageManager",
+                  "selector": {
+                    "css": "c-qz7-path-stage-manager"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "stagePath",
+                        "selector": {
+                          "css": "c-qz7-path-display"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "currentStage",
+                              "selector": {
+                                "css": "lightning-progress-step.slds-is-current"
+                              },
+                              "nullable": true,
+                              "public": true
+                            },
+                            {
+                              "name": "initialStage",
+                              "selector": {
+                                "css": "lightning-progress-step.slds-is-current[data-value='À Iniciar']"
+                              },
+                              "nullable": true,
+                              "public": true
+                            },
+                            {
+                              "name": "quotationStage",
+                              "selector": {
+                                "css": "lightning-progress-step.slds-is-current[data-value='Cotação']"
+                              },
+                              "nullable": true,
+                              "public": true
+                            },
+                            {
+                              "name": "quotationStep",
+                              "selector": {
+                                "css": "lightning-progress-step[data-value='Cotação']"
+                              },
+                              "nullable": true,
+                              "public": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "productDetail",
+                  "selector": {
+                    "css": "c-qz7_product-detail"
+                  },
+                  "nullable": true,
+                  "public": true
+                },
+                {
+                  "name": "descriptionField",
+                  "selector": {
+                    "css": "flexipage-field[data-field-id^='RecordDescriptionField'] record_flexipage-record-field"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "descriptionOutput",
+                        "selector": {
+                          "css": "span.test-id__field-value"
+                        },
+                        "nullable": true,
+                        "public": true
+                      },
+                      {
+                        "name": "descriptionEdit",
+                        "selector": {
+                          "css": "button.inline-edit-trigger"
+                        },
+                        "nullable": true,
+                        "public": true,
+                        "type": [
+                          "clickable"
+                        ]
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "descriptionArea",
+                  "selector": {
+                    "css": "flexipage-field[data-field-id^='RecordDescriptionField'] records-record-layout-text-area"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "descriptionTextarea",
+                        "selector": {
+                          "css": "lightning-textarea"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "descriptionInput",
+                              "selector": {
+                                "css": "textarea"
+                              },
+                              "nullable": true,
+                              "public": true,
+                              "type": [
+                                "editable"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "pageDecorator",
+                  "selector": {
+                    "css": "record_flexipage-desktop-record-page-decorator"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "formFooter",
+                        "selector": {
+                          "css": "records-form-footer"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "actionsRibbon",
+                              "selector": {
+                                "css": "runtime_platform_actions-actions-ribbon"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "saveRenderer",
+                                    "selector": {
+                                      "css": "runtime_platform_actions-action-renderer[apiname='SaveEdit']"
+                                    },
+                                    "nullable": true,
+                                    "shadow": {
+                                      "elements": [
+                                        {
+                                          "name": "saveHost",
+                                          "selector": {
+                                            "css": "lightning-button"
+                                          },
+                                          "nullable": true,
+                                          "shadow": {
+                                            "elements": [
+                                              {
+                                                "name": "descriptionSave",
+                                                "selector": {
+                                                  "css": "button[name='SaveEdit']"
+                                                },
+                                                "nullable": true,
+                                                "public": true,
+                                                "type": [
+                                                  "clickable"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "opportunitySection",
+                  "selector": {
+                    "css": "flexipage-component2[data-component-id='flexipage_fieldSection16']"
+                  },
+                  "nullable": true,
+                  "type": [
+                    "actionable"
+                  ],
+                  "public": true
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "toastMessage",
+      "selector": {
+        "css": "span.toastMessage"
+      },
+      "nullable": true,
+      "public": true
+    }
+  ],
+  "methods": [
+    {
+      "name": "scrollToOpportunitySection",
+      "compose": [
+        {
+          "element": "opportunitySection",
+          "apply": "scrollToCenter"
+        },
+        {
+          "element": "opportunitySection"
+        }
+      ],
+      "description": "O Salesforce só desenha os campos que estão na área visível."
+    }
+  ]
+}

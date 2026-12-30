@@ -1,0 +1,5 @@
+# IDs dos apps, alias e autorizações ficam só na máquina de quem executa.
+*.local.json
+node_modules/
+.utam-state/
+.DS_Store

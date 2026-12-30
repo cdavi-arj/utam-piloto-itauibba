@@ -1,0 +1,63 @@
+{
+  "route": null,
+  "routes": {
+    "IBBA_Seguros": "/lightning/app/{{config.segurosAppId}}/r/Opportunity/{{opportunityId}}/view"
+  },
+  "appContexts": [
+    "IBBA_Seguros"
+  ],
+  "kind": "persistence",
+  "writes": true,
+  "steps": [
+    {
+      "action": "click",
+      "element": "getDescriptionEdit",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "set",
+      "element": "getDescriptionInput",
+      "value": "UTAM piloto sintetico espera",
+      "field": "Description"
+    },
+    {
+      "action": "click",
+      "element": "getDescriptionSave"
+    },
+    {
+      "action": "text",
+      "element": "getDescriptionOutput",
+      "expected": "UTAM piloto sintetico espera",
+      "timeoutMs": 20000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "Description",
+      "expected": "UTAM piloto sintetico espera",
+      "confirmsSave": true,
+      "timeoutMs": 20000
+    },
+    {
+      "action": "reload"
+    },
+    {
+      "action": "visible",
+      "element": "getProductDetail",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "visible",
+      "element": "scrollToOpportunitySection",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "text",
+      "element": "getDescriptionOutput",
+      "expected": "UTAM piloto sintetico espera",
+      "timeoutMs": 40000,
+      "field": "Description"
+    }
+  ]
+}

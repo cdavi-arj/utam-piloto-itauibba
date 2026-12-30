@@ -1,0 +1,115 @@
+[
+  {
+    "id": "segurosHomeCreateCard",
+    "component": "cfQZ7CreateLeadAndOpportunitySeguros",
+    "kind": "visibility",
+    "source": "docs/demandas/adocao-template-utam-ibba/contexto.md, \"Objetivo e escopo confirmado\"",
+    "expected": "visible",
+    "spec": "specs/segurosHomeCreateCard.smoke.spec.js",
+    "suite": "smoke",
+    "writes": false,
+    "dependencies": [
+      "cases/segurosHomeCreateCard.json",
+      "src/segurosHomeCreateCard.utam.json"
+    ],
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "segopsHomeNoCreateCard",
+    "component": "cfQZ7CreateLeadAndOpportunitySeguros",
+    "kind": "visibility",
+    "source": "docs/demandas/adocao-template-utam-ibba/contexto.md, \"Objetivo e escopo confirmado\"",
+    "expected": "hidden",
+    "spec": "specs/segopsHomeNoCreateCard.smoke.spec.js",
+    "suite": "smoke",
+    "writes": false,
+    "dependencies": [
+      "cases/segopsHomeNoCreateCard.json",
+      "pageObjects/segurosHomeCreateCard.js",
+      "src/segurosHomeCreateCard.utam.json"
+    ],
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_SegOps"
+    ]
+  },
+  {
+    "id": "opportunityRead",
+    "component": "opportunitySeguros",
+    "kind": "visibility",
+    "source": "docs/demandas/adocao-template-utam-ibba/refinamento.md, critério 2",
+    "expected": "visible",
+    "spec": "specs/opportunityRead.spec.js",
+    "suite": "regression",
+    "writes": false,
+    "dependencies": [
+      "cases/opportunityRead.json",
+      "src/opportunityRead.utam.json"
+    ],
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "opportunityDescription",
+    "component": "opportunitySeguros",
+    "kind": "persistence",
+    "source": "Resposta \"pode fazer tudo\" à pergunta sobre campo e valor; Description escolhido no piloto",
+    "expected": "UTAM piloto sintetico",
+    "spec": "specs/opportunityDescription.spec.js",
+    "suite": "regression",
+    "writes": true,
+    "dependencies": [
+      "cases/opportunityDescription.json",
+      "pageObjects/opportunityRead.js",
+      "src/opportunityRead.utam.json"
+    ],
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "opportunityToQuotation",
+    "component": "opportunitySeguros",
+    "kind": "transition",
+    "source": "contexto/06_processos_negocio/produtos_fases_personas.md, À Iniciar → Cotação",
+    "expected": "Cotação",
+    "spec": "specs/opportunityToQuotation.spec.js",
+    "suite": "regression",
+    "writes": true,
+    "dependencies": [
+      "cases/opportunityToQuotation.json",
+      "pageObjects/opportunityRead.js",
+      "src/opportunityRead.utam.json"
+    ],
+    "from": "À Iniciar",
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "opportunityDescriptionWait",
+    "component": "opportunitySeguros",
+    "kind": "persistence",
+    "source": "Resposta \"pode fazer tudo\" à pergunta sobre campo e valor; Description escolhido no piloto",
+    "expected": "UTAM piloto sintetico espera",
+    "spec": "specs/opportunityDescriptionWait.spec.js",
+    "suite": "regression",
+    "writes": true,
+    "dependencies": [
+      "cases/opportunityDescriptionWait.json",
+      "pageObjects/opportunityRead.js",
+      "src/opportunityRead.utam.json"
+    ],
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  }
+]

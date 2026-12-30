@@ -1,0 +1,18 @@
+{
+  "route": null,
+  "routes": {
+    "IBBA_Seguros": "/lightning/app/{{config.segurosAppId}}/n/IBBA_Seguros"
+  },
+  "appContexts": [
+    "IBBA_Seguros"
+  ],
+  "kind": "visibility",
+  "writes": false,
+  "steps": [
+    {
+      "action": "visible",
+      "element": "getCreateCard",
+      "timeoutMs": 40000
+    }
+  ]
+}

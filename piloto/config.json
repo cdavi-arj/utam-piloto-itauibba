@@ -1,0 +1,12 @@
+{
+  "projectRoot": ".",
+  "allowDataWrites": false,
+  "allowUiWrites": false,
+  "appObserver": "./piloto/app-observer.js",
+  "fixtureFactory": null,
+  "scenarioCatalog": "scenarios.json",
+  "suites": {
+    "smoke": ["specs/*.smoke.spec.js"],
+    "regression": ["specs/*.spec.js"]
+  }
+}
