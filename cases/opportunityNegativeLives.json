@@ -1,0 +1,116 @@
+{
+  "route": null,
+  "routes": {
+    "IBBA_Seguros": "/lightning/app/{{config.segurosAppId}}/r/Opportunity/{{opportunityId}}/view"
+  },
+  "appContexts": [
+    "IBBA_Seguros"
+  ],
+  "kind": "persistence",
+  "writes": true,
+  "steps": [
+    {
+      "action": "visible",
+      "element": "getProductDetail",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "text",
+      "element": "getLivesOutput",
+      "expected": "100",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "visible",
+      "element": "getLivesEdit",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getLivesEdit"
+    },
+    {
+      "action": "visible",
+      "element": "getLivesInput",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "set",
+      "element": "getLivesInput",
+      "value": "-1",
+      "field": "Quantidade_de_Vidas__c"
+    },
+    {
+      "action": "click",
+      "element": "getProductSave"
+    },
+    {
+      "action": "text",
+      "element": "getLivesHelp",
+      "expected": "Quantidade de Vidas\nO campo não pode ser negativo.",
+      "timeoutMs": 20000
+    },
+    {
+      "action": "reload"
+    },
+    {
+      "action": "visible",
+      "element": "getProductDetail",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "text",
+      "element": "getLivesOutput",
+      "expected": "100",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "visible",
+      "element": "getLivesEdit",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getLivesEdit"
+    },
+    {
+      "action": "visible",
+      "element": "getLivesInput",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "set",
+      "element": "getLivesInput",
+      "value": "150",
+      "field": "Quantidade_de_Vidas__c"
+    },
+    {
+      "action": "click",
+      "element": "getProductSave"
+    },
+    {
+      "action": "record",
+      "object": "OpportunityLineItem",
+      "record": "opportunityLineItemId",
+      "field": "Quantidade_de_Vidas__c",
+      "expected": "150",
+      "confirmsSave": true,
+      "timeoutMs": 20000
+    },
+    {
+      "action": "reload"
+    },
+    {
+      "action": "visible",
+      "element": "getProductDetail",
+      "timeoutMs": 40000
+    },
+    {
+      "action": "text",
+      "element": "getLivesOutput",
+      "expected": "150",
+      "timeoutMs": 40000,
+      "field": "Quantidade_de_Vidas__c"
+    }
+  ]
+}

@@ -15,21 +15,28 @@ exports.create = ctx => {
   const groupId = ctx.create('Account', { Name: ctx.run, RecordTypeId: types.group });
   // Sem AccountNumber (CNPJ): o Path só consulta o PLD externo quando ele existe.
   const companyId = ctx.create('Account', { Name: ctx.run, ParentId: groupId, RecordTypeId: types.company });
-  const opportunityId = ctx.create('Opportunity', { Name: ctx.run, AccountId: groupId, HU7_EmpresaGrupo__c: companyId,
-    RecordTypeId: types.opportunity, StageName: 'À Iniciar', Type: 'Nova Contratação', TipoCotacao__c: 'Próprio (Itaú)',
-    CloseDate: day(30), Produto__c: product, Pricebook2Id: book });
-  ctx.create('OpportunityLineItem', { OpportunityId: opportunityId, PricebookEntryId: entry, Quantity: 1, TotalPrice: 10,
-    Description: ctx.run, Product__c: 'Seguro de Vida em Grupo', OrigemBaseVidas__c: 'Base própria',
-    Quantidade_de_Vidas__c: 100, ImportanciaSegurada__c: 100000, Congenere__c: false, Subestipulante__c: false });
+  const createOpportunity = () => {
+    const id = ctx.create('Opportunity', { Name: ctx.run, AccountId: groupId, HU7_EmpresaGrupo__c: companyId,
+      RecordTypeId: types.opportunity, StageName: 'À Iniciar', Type: 'Nova Contratação', TipoCotacao__c: 'Próprio (Itaú)',
+      CloseDate: day(30), Produto__c: product, Pricebook2Id: book });
+    const itemId = ctx.create('OpportunityLineItem', { OpportunityId: id, PricebookEntryId: entry, Quantity: 1, TotalPrice: 10,
+      Description: ctx.run, Product__c: 'Seguro de Vida em Grupo', OrigemBaseVidas__c: 'Base própria',
+      Quantidade_de_Vidas__c: 100, ImportanciaSegurada__c: 100000, Congenere__c: false, Subestipulante__c: false });
 
-  const [opp] = ctx.query("SELECT Name, StageName, HU7_EmpresaGrupo__r.AccountNumber FROM Opportunity WHERE Id = '" + opportunityId + "'");
-  if (opp?.Name !== ctx.run) throw new Error('A automação alterou o marcador Name.');
-  if (opp.StageName !== 'À Iniciar') throw new Error('Etapa inicial inesperada.');
-  if (!opp.HU7_EmpresaGrupo__r || opp.HU7_EmpresaGrupo__r.AccountNumber) throw new Error('CNPJ presente: o PLD externo seria consultado.');
+    const [opp] = ctx.query("SELECT Name, StageName, HU7_EmpresaGrupo__r.AccountNumber FROM Opportunity WHERE Id = '" + id + "'");
+    if (opp?.Name !== ctx.run) throw new Error('A automação alterou o marcador Name.');
+    if (opp.StageName !== 'À Iniciar') throw new Error('Etapa inicial inesperada.');
+    if (!opp.HU7_EmpresaGrupo__r || opp.HU7_EmpresaGrupo__r.AccountNumber) throw new Error('CNPJ presente: o PLD externo seria consultado.');
+    return { id, itemId };
+  };
+  const main = createOpportunity();
+  // A cotação pela tela muda a fase e não volta. Ela usa outra oportunidade para não afetar os demais cenários da suíte.
+  const quote = createOpportunity();
+  const parentIds = [main.id, quote.id];
   // Quote: QZ7_QuoteTabController copia Opportunity.Name para Quote.Name, então a cotação aberta pela tela herda ctx.run.
   // Outro nome bloqueia a limpeza. OpportunityTeamMember não tem campo para o marcador. Ao entrar em Cotação,
   // QZ7_OppVGService.applySpecialist inclui o criador da oportunidade. Só ele é aceito; qualquer outro membro bloqueia.
-  return { opportunityId, cleanupRelations: [
-    { object: 'OpportunityTeamMember', parentField: 'OpportunityId', ownership: 'parent', sameAsParent: { UserId: 'CreatedById' }, parentIds: [opportunityId] },
-    { object: 'Quote', parentField: 'OpportunityId', markerField: 'Name', parentIds: [opportunityId] }] };
+  return { opportunityId: main.id, opportunityLineItemId: main.itemId, quoteOpportunityId: quote.id, cleanupRelations: [
+    { object: 'OpportunityTeamMember', parentField: 'OpportunityId', ownership: 'parent', sameAsParent: { UserId: 'CreatedById' }, parentIds },
+    { object: 'Quote', parentField: 'OpportunityId', markerField: 'Name', parentIds }] };
 };

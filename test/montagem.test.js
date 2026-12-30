@@ -8,7 +8,8 @@ const piloto = path.join(__dirname, '..');
 const kit = path.resolve(process.env.UTAM_KIT || path.join(__dirname, '../../utam-template'));
 const appA = '06m000000000001AAA', appB = '06m000000000002AAA';
 const IDS = ['segurosHomeCreateCard', 'segopsHomeNoCreateCard', 'opportunityRead', 'opportunityDescription',
-  'opportunityToQuotation', 'opportunityDescriptionWait'];
+  'opportunityToQuotation', 'opportunityDescriptionWait',
+  'opportunitySubestipulanteRequired', 'opportunityNegativeLives', 'opportunityQuoteCreation'];
 
 function area(t) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'utam-piloto-'));
@@ -32,15 +33,15 @@ function build(t, local) {
 }
 const complete = { orgAlias: 'simulado', routeParams: { segurosAppId: appA, segopsAppId: appB } };
 
-test('cópia limpa compila os dois Page Objects e seleciona os seis cenários', t => {
+test('cópia limpa compila os dois Page Objects e seleciona os nove cenários', t => {
   const result = build(t, complete);
   assert.deepEqual(result.pageObjects.sort(), ['pageObjects/opportunityRead.js', 'pageObjects/segurosHomeCreateCard.js']);
   assert.deepEqual([...result.selected].sort(), [...IDS].sort());
   assert.deepEqual(result.pendentes, {});
   // Os casos dividem a oportunidade na suíte. Valor repetido já estaria gravado antes de salvar.
   const saved = IDS.flatMap(id => require(path.join(result.destino, 'cases', id + '.json')).steps.filter(step => step.action === 'record').map(step => step.expected));
-  assert.equal(saved.length, 2);
-  assert.equal(new Set(saved).size, 2);
+  assert.equal(saved.length, 3);
+  assert.equal(new Set(saved).size, 3);
   const { route } = require(path.join(result.destino, 'lib/data'));
   const { routes } = require(path.join(result.destino, 'cases/segurosHomeCreateCard.json'));
   assert.equal(route(routes.IBBA_Seguros, complete), '/lightning/app/' + appA + '/n/IBBA_Seguros');
@@ -77,16 +78,21 @@ test('limpeza da fábrica aceita a cotação do teste e o criador como membro e 
   const { destino } = build(t, complete);
   const run = 'utam-' + 'a'.repeat(24), orgId = '00D000000000001AAA', parent = '006000000000001AAA';
   // Só as relações vêm da fábrica. As consultas de preparação são respondidas aqui.
-  const { cleanupRelations } = require('../fixtures/opportunity-seguros').create({ run, create: () => parent,
+  // A primeira oportunidade criada é a principal; a segunda é a da cotação pela tela.
+  const opportunities = [parent, '006000000000002AAA'];
+  let created = 0;
+  const { cleanupRelations } = require('../fixtures/opportunity-seguros').create({ run,
+    create: object => object === 'Opportunity' ? opportunities[created++] : parent,
     query: soql => [/FROM Opportunity /.test(soql) ? { Name: run, StageName: 'À Iniciar', HU7_EmpresaGrupo__r: {} } : { Id: 'x' }] });
   const stateFile = path.join(destino, 'state.json'), calls = path.join(destino, 'deletes');
   const fake = fs.readFileSync(path.join(kit, 'test/fake-sf.js'), 'utf8');
-  fs.writeFileSync(path.join(destino, 'sf'), fake.replace('if (body.object === state.failDelete)',
-    'fs.appendFileSync(' + JSON.stringify(calls) + ", body.object + '\\n');\n      if (body.object === state.failDelete)"), { mode: 0o755 });
-  const previous = { PATH: process.env.PATH, FAKE_SF_STATE: process.env.FAKE_SF_STATE };
+  // O sf simulado responde à identificação da org; as gravações vão por REST, simuladas pelo fake-fetch do kit.
+  fs.writeFileSync(path.join(destino, 'sf'), fake, { mode: 0o755 });
+  const previous = { PATH: process.env.PATH, FAKE_SF_STATE: process.env.FAKE_SF_STATE, NODE_OPTIONS: process.env.NODE_OPTIONS };
   t.after(() => { for (const [key, value] of Object.entries(previous)) if (value === undefined) delete process.env[key]; else process.env[key] = value; });
   process.env.PATH = destino + path.delimiter + path.dirname(process.execPath);
   process.env.FAKE_SF_STATE = stateFile;
+  process.env.NODE_OPTIONS = require(path.join(kit, 'test/posix')).restStub;
   const fixtures = require(path.join(destino, 'lib/fixtures'));
   const cfg = { baseDir: destino, orgAlias: 'simulado', allowDataWrites: true };
   const creator = '005000000000001AAA', other = '005000000000002AAA';
@@ -94,10 +100,11 @@ test('limpeza da fábrica aceita a cotação do teste e o criador como membro e 
   const row = (type, fields) => ({ attributes: { type }, OpportunityId: parent, CreatedDate: '2026-01-03T00:00:00.000+0000', ...fields });
   const attempt = extra => {
     fs.rmSync(calls, { force: true });
-    fs.writeFileSync(stateFile, JSON.stringify({ orgId, sandbox: true, counter: 0, records: {
-      [parent]: { attributes: { type: 'Opportunity' }, Name: run, CreatedById: creator, CreatedDate: '2026-01-02T00:00:00.000+0000' },
+    fs.writeFileSync(stateFile, JSON.stringify({ orgId, sandbox: true, counter: 0, calls, records: {
+      ...Object.fromEntries(opportunities.map(id => [id,
+        { attributes: { type: 'Opportunity' }, Name: run, CreatedById: creator, CreatedDate: '2026-01-02T00:00:00.000+0000' }])),
       '0Q0000000000001AAA': row('Quote', { Name: run }), ...extra } }));
-    const file = fixtures.fileFor(run), owned = [{ object: 'Opportunity', id: parent }];
+    const file = fixtures.fileFor(run), owned = opportunities.map(id => ({ object: 'Opportunity', id }));
     fs.mkdirSync(path.dirname(file), { recursive: true });
     fs.writeFileSync(file, JSON.stringify({ run, orgId, alias: 'simulado', records: owned, owned, cleanupRelations }));
     const total = Object.keys(JSON.parse(fs.readFileSync(stateFile)).records).length;
@@ -108,7 +115,7 @@ test('limpeza da fábrica aceita a cotação do teste e o criador como membro e 
     { '00q000000000001AAA': member(creator), '00q000000000002AAA': member(other) }]) {
     const { file, total, left } = attempt(extra);
     assert.throws(() => fixtures.cleanup(cfg, run), /Limpeza bloqueada/);
-    assert.equal(fs.existsSync(calls), false);
+    assert.doesNotMatch(fs.existsSync(calls) ? fs.readFileSync(calls, 'utf8') : '', / DELETE /);
     assert.equal(left(), total);
     assert.ok(fs.existsSync(file));
   }

@@ -1,6 +1,8 @@
 [
   {
     "id": "segurosHomeCreateCard",
+    "title": "Home de Seguros mostra o card de criação",
+    "description": "No app IBBA_Seguros, confere que o card de criação de lead e oportunidade aparece na home.",
     "component": "cfQZ7CreateLeadAndOpportunitySeguros",
     "kind": "visibility",
     "source": "docs/demandas/adocao-template-utam-ibba/contexto.md, \"Objetivo e escopo confirmado\"",
@@ -19,6 +21,8 @@
   },
   {
     "id": "segopsHomeNoCreateCard",
+    "title": "Home de SegOps não mostra o card de criação",
+    "description": "No app IBBA_SegOps, confere que a home carrega e que o card de criação não aparece.",
     "component": "cfQZ7CreateLeadAndOpportunitySeguros",
     "kind": "visibility",
     "source": "docs/demandas/adocao-template-utam-ibba/contexto.md, \"Objetivo e escopo confirmado\"",
@@ -38,6 +42,8 @@
   },
   {
     "id": "opportunityRead",
+    "title": "Oportunidade abre com etapa e detalhes do produto",
+    "description": "Abre a oportunidade no app IBBA_Seguros e confere a etapa inicial e o detalhe do produto.",
     "component": "opportunitySeguros",
     "kind": "visibility",
     "source": "docs/demandas/adocao-template-utam-ibba/refinamento.md, critério 2",
@@ -56,6 +62,8 @@
   },
   {
     "id": "opportunityDescription",
+    "title": "Descrição da oportunidade fica salva",
+    "description": "Edita a descrição, salva, confere o registro e recarrega a tela para ver o valor mantido.",
     "component": "opportunitySeguros",
     "kind": "persistence",
     "source": "Resposta \"pode fazer tudo\" à pergunta sobre campo e valor; Description escolhido no piloto",
@@ -75,6 +83,8 @@
   },
   {
     "id": "opportunityToQuotation",
+    "title": "Oportunidade passa de À Iniciar para Cotação",
+    "description": "Aciona a etapa Cotação, confere a mensagem de sucesso e que a etapa continua após recarregar.",
     "component": "opportunitySeguros",
     "kind": "transition",
     "source": "contexto/06_processos_negocio/produtos_fases_personas.md, À Iniciar → Cotação",
@@ -95,6 +105,8 @@
   },
   {
     "id": "opportunityDescriptionWait",
+    "title": "Descrição salva com espera pelo próprio passo",
+    "description": "Edita e salva a descrição sem conferências prévias de visibilidade, confere o registro e recarrega a tela.",
     "component": "opportunitySeguros",
     "kind": "persistence",
     "source": "Resposta \"pode fazer tudo\" à pergunta sobre campo e valor; Description escolhido no piloto",
@@ -108,6 +120,70 @@
       "src/opportunityRead.utam.json"
     ],
     "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "opportunityQuoteCreation",
+    "title": "Criação de cotação pela aba de cotações",
+    "description": "Passa a oportunidade para Cotação, cria uma cotação e confere o contador, a seguradora e o botão de nova cotação desabilitado.",
+    "component": "opportunitySeguros",
+    "kind": "transition",
+    "source": "Decisão de Davi, conversa de 30/12/2026",
+    "expected": "(1)",
+    "spec": "specs/opportunityQuoteCreation.spec.js",
+    "suite": "regression",
+    "writes": true,
+    "dependencies": [
+      "cases/opportunityQuoteCreation.json",
+      "pageObjects/opportunityRead.js",
+      "src/opportunityRead.utam.json"
+    ],
+    "from": "(0)",
+    "priority": "P0",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "opportunitySubestipulanteRequired",
+    "title": "CNPJ é obrigatório ao marcar Subestipulante",
+    "description": "Marca Subestipulante, tenta salvar sem CNPJ, confere a mensagem e, após recarregar, que nada foi gravado.",
+    "component": "opportunitySeguros",
+    "kind": "required",
+    "source": "Decisão de Davi, conversa de 30/12/2026; mensagem \"Complete this field.\" observada em pocseguros",
+    "expected": "true",
+    "spec": "specs/opportunitySubestipulanteRequired.spec.js",
+    "suite": "regression",
+    "writes": true,
+    "dependencies": [
+      "cases/opportunitySubestipulanteRequired.json",
+      "pageObjects/opportunityRead.js",
+      "src/opportunityRead.utam.json"
+    ],
+    "priority": "P1",
+    "appContexts": [
+      "IBBA_Seguros"
+    ]
+  },
+  {
+    "id": "opportunityNegativeLives",
+    "title": "Quantidade de vidas não aceita valor negativo",
+    "description": "Informa -1 e confere a recusa; depois salva 150 e confere o valor no registro e na tela.",
+    "component": "opportunitySeguros",
+    "kind": "persistence",
+    "source": "Decisão de Davi, conversa de 30/12/2026; mensagem da VR QZ7_CannotNegativeValueForNumberLives observada sob o campo em pocseguros",
+    "expected": "150",
+    "spec": "specs/opportunityNegativeLives.spec.js",
+    "suite": "regression",
+    "writes": true,
+    "dependencies": [
+      "cases/opportunityNegativeLives.json",
+      "pageObjects/opportunityRead.js",
+      "src/opportunityRead.utam.json"
+    ],
+    "priority": "P1",
     "appContexts": [
       "IBBA_Seguros"
     ]
