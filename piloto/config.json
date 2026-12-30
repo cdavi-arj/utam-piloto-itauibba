@@ -2,6 +2,7 @@
   "projectRoot": ".",
   "allowDataWrites": false,
   "allowUiWrites": false,
+  "evidenceTheme": "itau",
   "appObserver": "./piloto/app-observer.js",
   "fixtureFactory": null,
   "scenarioCatalog": "scenarios.json",

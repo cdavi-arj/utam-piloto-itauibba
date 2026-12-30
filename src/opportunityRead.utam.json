@@ -101,7 +101,258 @@
                     "css": "c-qz7_product-detail"
                   },
                   "nullable": true,
-                  "public": true
+                  "public": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "subestipulanteEditHost",
+                        "selector": {
+                          "css": "lightning-button-icon[data-id='Subestipulante__c']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "subestipulanteEdit",
+                              "selector": {
+                                "css": "button"
+                              },
+                              "nullable": true,
+                              "public": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "subestipulanteField",
+                        "selector": {
+                          "css": "lightning-input-field[data-id='Subestipulante__c']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "subestipulanteControl",
+                              "selector": {
+                                "css": "lightning-input"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "subestipulanteCheckbox",
+                                    "selector": {
+                                      "css": "lightning-primitive-input-checkbox"
+                                    },
+                                    "nullable": true,
+                                    "shadow": {
+                                      "elements": [
+                                        {
+                                          "name": "subestipulanteInput",
+                                          "selector": {
+                                            "css": "input"
+                                          },
+                                          "nullable": true,
+                                          "public": true,
+                                          "type": [
+                                            "clickable"
+                                          ]
+                                        },
+                                        {
+                                          "name": "subestipulanteLabel",
+                                          "selector": {
+                                            "css": "span.slds-form-element__label"
+                                          },
+                                          "nullable": true,
+                                          "public": true,
+                                          "type": [
+                                            "clickable"
+                                          ]
+                                        },
+                                        {
+                                          "name": "subestipulanteUnchecked",
+                                          "selector": {
+                                            "css": "input:not(:checked)"
+                                          },
+                                          "nullable": true,
+                                          "public": true
+                                        },
+                                        {
+                                          "name": "subestipulanteChecked",
+                                          "selector": {
+                                            "css": "input:checked"
+                                          },
+                                          "nullable": true,
+                                          "public": true
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "cnpjField",
+                        "selector": {
+                          "css": "lightning-input-field[data-id='SubestipulanteCNPJs__c']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "cnpjControl",
+                              "selector": {
+                                "css": "lightning-textarea"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "cnpjInput",
+                                    "selector": {
+                                      "css": "textarea"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  },
+                                  {
+                                    "name": "cnpjHelp",
+                                    "selector": {
+                                      "css": "div.slds-form-element__help"
+                                    },
+                                    "nullable": true,
+                                    "public": true
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "livesEditHost",
+                        "selector": {
+                          "css": "lightning-button-icon[data-id='Quantidade_de_Vidas__c']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "livesEdit",
+                              "selector": {
+                                "css": "button"
+                              },
+                              "nullable": true,
+                              "public": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "livesField",
+                        "selector": {
+                          "css": "lightning-input-field[data-id='Quantidade_de_Vidas__c']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "livesControl",
+                              "selector": {
+                                "css": "lightning-input"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "livesSimple",
+                                    "selector": {
+                                      "css": "lightning-primitive-input-simple"
+                                    },
+                                    "nullable": true,
+                                    "shadow": {
+                                      "elements": [
+                                        {
+                                          "name": "livesInput",
+                                          "selector": {
+                                            "css": "input"
+                                          },
+                                          "nullable": true,
+                                          "public": true,
+                                          "type": [
+                                            "editable",
+                                            "clickable"
+                                          ]
+                                        },
+                                        {
+                                          "name": "livesHelp",
+                                          "selector": {
+                                            "css": "div.slds-form-element__help"
+                                          },
+                                          "nullable": true,
+                                          "public": true
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "livesOutputField",
+                        "selector": {
+                          "css": "lightning-output-field[data-id='Quantidade_de_Vidas__c']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "livesOutput",
+                              "selector": {
+                                "css": "lightning-formatted-number"
+                              },
+                              "nullable": true,
+                              "public": true
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "name": "productSaveHost",
+                        "selector": {
+                          "css": "lightning-button[data-id='btn-save']"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "productSave",
+                              "selector": {
+                                "css": "button"
+                              },
+                              "nullable": true,
+                              "public": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
                 },
                 {
                   "name": "descriptionField",
@@ -242,6 +493,250 @@
                     "actionable"
                   ],
                   "public": true
+                },
+                {
+                  "name": "productTabs",
+                  "selector": {
+                    "css": "flexipage-component2[data-component-id='flexipage_tabset5'] flexipage-tabset2"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "productTabset",
+                        "selector": {
+                          "css": "lightning-tabset"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "productTabBar",
+                              "selector": {
+                                "css": "lightning-tab-bar"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "quotationTab",
+                                    "selector": {
+                                      "css": "a[role='tab'][data-tab-value='flexipage_tab15']"
+                                    },
+                                    "nullable": true,
+                                    "public": true,
+                                    "type": [
+                                      "clickable"
+                                    ]
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "newQuote",
+                  "selector": {
+                    "css": "c-qz7-nova-cotacao"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "newQuoteHost",
+                        "selector": {
+                          "css": "lightning-button"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "newQuoteButton",
+                              "selector": {
+                                "css": "button"
+                              },
+                              "nullable": true,
+                              "public": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            },
+                            {
+                              "name": "newQuoteButtonDisabled",
+                              "selector": {
+                                "css": "button[disabled]"
+                              },
+                              "nullable": true,
+                              "public": true
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "name": "quoteList",
+                  "selector": {
+                    "css": "flexipage-component2[data-component-id='lst_dynamicRelatedList_garantia_quotes'] lst-dynamic-related-list"
+                  },
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "quoteListResolved",
+                        "selector": {
+                          "css": "lst-dynamic-related-list-with-resolved-fields"
+                        },
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "quoteListPrefs",
+                              "selector": {
+                                "css": "lst-dynamic-related-list-with-user-prefs"
+                              },
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "quoteListManager",
+                                    "selector": {
+                                      "css": "lst-related-list-view-manager"
+                                    },
+                                    "nullable": true,
+                                    "shadow": {
+                                      "elements": [
+                                        {
+                                          "name": "quoteListInternal",
+                                          "selector": {
+                                            "css": "lst-common-list-internal"
+                                          },
+                                          "nullable": true,
+                                          "shadow": {
+                                            "elements": [
+                                              {
+                                                "name": "quoteListHeader",
+                                                "selector": {
+                                                  "css": "lst-list-view-manager-header"
+                                                },
+                                                "nullable": true,
+                                                "shadow": {
+                                                  "elements": [
+                                                    {
+                                                      "name": "quoteListCount",
+                                                      "selector": {
+                                                        "css": "a.slds-card__header-link span[title^='(']"
+                                                      },
+                                                      "nullable": true,
+                                                      "public": true
+                                                    }
+                                                  ]
+                                                }
+                                              },
+                                              {
+                                                "name": "quoteDisplayManager",
+                                                "selector": {
+                                                  "css": "lst-primary-display-manager"
+                                                },
+                                                "nullable": true,
+                                                "shadow": {
+                                                  "elements": [
+                                                    {
+                                                      "name": "quoteDisplay",
+                                                      "selector": {
+                                                        "css": "lst-primary-display"
+                                                      },
+                                                      "nullable": true,
+                                                      "shadow": {
+                                                        "elements": [
+                                                          {
+                                                            "name": "quoteGrid",
+                                                            "selector": {
+                                                              "css": "lst-primary-display-grid"
+                                                            },
+                                                            "nullable": true,
+                                                            "shadow": {
+                                                              "elements": [
+                                                                {
+                                                                  "name": "quoteTable",
+                                                                  "selector": {
+                                                                    "css": "lightning-datatable"
+                                                                  },
+                                                                  "nullable": true,
+                                                                  "shadow": {
+                                                                    "elements": [
+                                                                      {
+                                                                        "name": "quoteInsurerCell",
+                                                                        "selector": {
+                                                                          "css": "lightning-primitive-cell-factory[data-label='Seguradora']"
+                                                                        },
+                                                                        "nullable": true,
+                                                                        "shadow": {
+                                                                          "elements": [
+                                                                            {
+                                                                              "name": "quoteInsurerCustom",
+                                                                              "selector": {
+                                                                                "css": "lightning-primitive-custom-cell"
+                                                                              },
+                                                                              "nullable": true,
+                                                                              "shadow": {
+                                                                                "elements": [
+                                                                                  {
+                                                                                    "name": "quoteInsurerLookup",
+                                                                                    "selector": {
+                                                                                      "css": "force-lookup"
+                                                                                    },
+                                                                                    "nullable": true,
+                                                                                    "shadow": {
+                                                                                      "elements": [
+                                                                                        {
+                                                                                          "name": "quoteInsurer",
+                                                                                          "selector": {
+                                                                                            "css": "a"
+                                                                                          },
+                                                                                          "nullable": true,
+                                                                                          "public": true
+                                                                                        }
+                                                                                      ]
+                                                                                    }
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            }
+                                                                          ]
+                                                                        }
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                }
+                                                              ]
+                                                            }
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
                 }
               ]
             }
