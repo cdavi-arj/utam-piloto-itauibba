@@ -1,0 +1,70 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "patPerdida",
+  "fixtureParams": {
+    "product": "Seguro Patrimonial",
+    "opp": {},
+    "line": {
+      "Product__c": null
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEncerrar",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "set",
+      "element": "getFinalizar",
+      "value": "Perdida",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "set",
+      "element": "getMotivo",
+      "value": "Timing",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "set",
+      "element": "getSubMotivo",
+      "value": "*",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getMotivo"
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Perdida",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "HU7_MotivoPerda__c",
+      "equals": "Timing",
+      "timeoutMs": 30000
+    }
+  ]
+}

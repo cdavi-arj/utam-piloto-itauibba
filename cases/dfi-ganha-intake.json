@@ -1,0 +1,130 @@
+{
+ "scope": "dfi-transicao-ganha",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "dfiGanha",
+   "kind": "visibility",
+   "action": "encerrar como Ganha com apolice completa",
+   "condition": "Apólice com número e data de emissão",
+   "expected": "hidden",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/flows/QZ7_Close_Opportunity.flow-meta.xml",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEncerrar",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "set",
+     "element": "getFinalizar",
+     "value": "Ganha",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getFinalizar"
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Ganha",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 4,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "dfiGanha",
+   "fixtureParams": {
+    "product": "Seguro DFI - Danos Físicos Imóveis",
+    "opp": {
+     "StageName": "Apólice",
+     "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "policy": {
+     "ContaBancaria__c": "UTAM-0001"
+    }
+   }
+  },
+  {
+   "id": "dfiBloqueiaGanha",
+   "kind": "visibility",
+   "action": "bloquear encerramento Ganha sem Conta Bancaria na apolice",
+   "condition": "Apólice sem ContaBancaria__c",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/flows/QZ7_Close_Opportunity.flow-meta.xml",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEncerrar",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "set",
+     "element": "getFinalizar",
+     "value": "Ganha",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getErro",
+     "contains": "Conta Banc",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getErro",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "record": "opportunityId",
+     "field": "StageName",
+     "expectUnchanged": true,
+     "timeoutMs": 8000
+    }
+   ],
+   "resultStep": 5,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "dfiBloqueiaGanha",
+   "fixtureParams": {
+    "product": "Seguro DFI - Danos Físicos Imóveis",
+    "opp": {
+     "StageName": "Apólice",
+     "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "policy": {}
+   }
+  }
+ ]
+}

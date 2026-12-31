@@ -1,0 +1,387 @@
+{
+  "root": true,
+  "selector": {
+    "css": "one-record-home-flexipage2"
+  },
+  "shadow": {
+    "elements": [
+      {
+        "name": "flexipage",
+        "selector": {
+          "css": "[data-page-type]"
+        },
+        "nullable": true,
+        "shadow": {
+          "elements": [
+            {
+              "name": "detail",
+              "selector": {
+                "css": "c-qz7_product-detail"
+              },
+              "nullable": true,
+              "shadow": {
+                "elements": [
+                  {
+                    "name": "modalidade",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Modalidade__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "tipoCotacao",
+                    "selector": {
+                      "css": "lightning-formatted-text[data-id='TipoCotacao__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "origemBase",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='OrigemBaseVidas__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "editModalidade",
+                    "selector": {
+                      "css": "lightning-button-icon[data-id='Modalidade__c']"
+                    },
+                    "public": true,
+                    "nullable": true,
+                    "type": [
+                      "clickable"
+                    ]
+                  },
+                  {
+                    "name": "tipoCombo",
+                    "selector": {
+                      "css": "lightning-combobox[data-id='TipoCotacao__c']"
+                    },
+                    "public": true,
+                    "nullable": true,
+                    "shadow": {
+                      "elements": [
+                        {
+                          "name": "tipoBase",
+                          "selector": {
+                            "css": "lightning-base-combobox"
+                          },
+                          "public": true,
+                          "nullable": true,
+                          "shadow": {
+                            "elements": [
+                              {
+                                "name": "tipoTrigger",
+                                "selector": {
+                                  "css": "[role='combobox']"
+                                },
+                                "public": true,
+                                "nullable": true,
+                                "type": [
+                                  "clickable"
+                                ]
+                              },
+                              {
+                                "name": "tipoParceiros",
+                                "selector": {
+                                  "css": "lightning-base-combobox-item[data-value='Parceiros']"
+                                },
+                                "public": true,
+                                "nullable": true,
+                                "type": [
+                                  "clickable"
+                                ]
+                              },
+                              {
+                                "name": "tipoProprio",
+                                "selector": {
+                                  "css": "lightning-base-combobox-item[data-value='Próprio (Itaú)']"
+                                },
+                                "public": true,
+                                "nullable": true,
+                                "type": [
+                                  "clickable"
+                                ]
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "name": "modalidadeInput",
+                    "selector": {
+                      "css": "lightning-input-field[data-id='Modalidade__c']"
+                    },
+                    "public": true,
+                    "nullable": true,
+                    "shadow": {
+                      "elements": [
+                        {
+                          "name": "modPicklist",
+                          "selector": {
+                            "css": "lightning-picklist"
+                          },
+                          "public": true,
+                          "nullable": true,
+                          "shadow": {
+                            "elements": [
+                              {
+                                "name": "modCombo",
+                                "selector": {
+                                  "css": "lightning-combobox"
+                                },
+                                "public": true,
+                                "nullable": true,
+                                "shadow": {
+                                  "elements": [
+                                    {
+                                      "name": "modBase",
+                                      "selector": {
+                                        "css": "lightning-base-combobox"
+                                      },
+                                      "public": true,
+                                      "nullable": true,
+                                      "shadow": {
+                                        "elements": [
+                                          {
+                                            "name": "modTrigger",
+                                            "selector": {
+                                              "css": "[role='combobox']"
+                                            },
+                                            "public": true,
+                                            "nullable": true,
+                                            "type": [
+                                              "clickable"
+                                            ]
+                                          },
+                                          {
+                                            "name": "modApc",
+                                            "selector": {
+                                              "css": "lightning-base-combobox-item[data-value='APC']"
+                                            },
+                                            "public": true,
+                                            "nullable": true,
+                                            "type": [
+                                              "clickable"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "name": "origemInput",
+                    "selector": {
+                      "css": "lightning-input-field[data-id='OrigemBaseVidas__c']"
+                    },
+                    "public": true,
+                    "nullable": true,
+                    "shadow": {
+                      "elements": [
+                        {
+                          "name": "oriPicklist",
+                          "selector": {
+                            "css": "lightning-picklist"
+                          },
+                          "public": true,
+                          "nullable": true,
+                          "shadow": {
+                            "elements": [
+                              {
+                                "name": "oriCombo",
+                                "selector": {
+                                  "css": "lightning-combobox"
+                                },
+                                "public": true,
+                                "nullable": true,
+                                "shadow": {
+                                  "elements": [
+                                    {
+                                      "name": "oriBase",
+                                      "selector": {
+                                        "css": "lightning-base-combobox"
+                                      },
+                                      "public": true,
+                                      "nullable": true,
+                                      "shadow": {
+                                        "elements": [
+                                          {
+                                            "name": "oriTrigger",
+                                            "selector": {
+                                              "css": "[role='combobox']"
+                                            },
+                                            "public": true,
+                                            "nullable": true,
+                                            "type": [
+                                              "clickable"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "name": "cancelar",
+                    "selector": {
+                      "css": "lightning-button[data-id='btn-cancel']"
+                    },
+                    "public": true,
+                    "nullable": true,
+                    "type": [
+                      "clickable"
+                    ]
+                  },
+                  {
+                    "name": "salvar",
+                    "selector": {
+                      "css": "lightning-button[data-id='btn-save']"
+                    },
+                    "public": true,
+                    "nullable": true,
+                    "type": [
+                      "clickable"
+                    ]
+                  },
+                  {
+                    "name": "fModalidade",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Modalidade__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fSubmodalidade",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Submodalidade__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fImportanciaSegurada",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='ImportanciaSegurada__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fQuantidadedeVidas",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Quantidade_de_Vidas__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fFaturamentoSeguravel",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='FaturamentoSeguravel__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fSegurado",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Segurado__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fObjetoSeguro",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='ObjetoSeguro__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fNumeroBens",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='NumeroBens__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fNecessitaCartaNomeacao",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='NecessitaCartaNomeacao__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fNecessitaInspecao",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='NecessitaInspecao__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fPlataformaAvita",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='PlataformaAvita__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fCartaNomeacao",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='CartaNomeacao__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fSubestipulante",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Subestipulante__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  },
+                  {
+                    "name": "fCongenere",
+                    "selector": {
+                      "css": "lightning-output-field[data-id='Congenere__c']"
+                    },
+                    "public": true,
+                    "nullable": true
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

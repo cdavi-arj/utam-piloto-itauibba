@@ -1,0 +1,63 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "vgGanha",
+  "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+      "TipoCotacao__c": "Parceiros",
+      "StageName": "Apólice",
+      "DetalhesDaFase__c": null
+    },
+    "line": {
+      "Modalidade__c": "PME - Escalonado",
+      "Quantidade_de_Vidas__c": 100
+    },
+    "policy": {
+      "ContaBancaria__c": "UTAM-0001"
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEncerrar",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "set",
+      "element": "getFinalizar",
+      "value": "Ganha",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "set",
+      "element": "getBoasVindas",
+      "value": "Sim",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getConfirmar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getFinalizar"
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Ganha",
+      "timeoutMs": 30000
+    }
+  ]
+}

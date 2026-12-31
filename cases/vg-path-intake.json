@@ -1,0 +1,114 @@
+{
+ "scope": "vg-transicao-cotacao",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "vgAvancaCotacao",
+   "kind": "visibility",
+   "action": "avancar A Iniciar para Cotacao com obrigatorios",
+   "condition": "campos obrigatórios preenchidos",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepCotacao",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Cotação",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "vgAvancaCotacao",
+   "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+     "TipoCotacao__c": "Parceiros"
+    },
+    "line": {
+     "Modalidade__c": "PME - Escalonado",
+     "Quantidade_de_Vidas__c": 100
+    }
+   }
+  },
+  {
+   "id": "vgBloqueiaCotacao",
+   "kind": "visibility",
+   "action": "bloquear A Iniciar para Cotacao sem Quantidade_de_Vidas__c",
+   "condition": "Quantidade_de_Vidas__c vazio",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepCotacao",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "Vidas",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "record": "opportunityId",
+     "field": "StageName",
+     "expectUnchanged": true,
+     "timeoutMs": 8000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "vgBloqueiaCotacao",
+   "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+     "TipoCotacao__c": "Parceiros"
+    },
+    "line": {
+     "Modalidade__c": "PME - Escalonado"
+    }
+   }
+  }
+ ]
+}

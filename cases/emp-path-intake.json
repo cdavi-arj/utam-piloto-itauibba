@@ -1,0 +1,58 @@
+{
+ "scope": "emp-transicao-cotacao",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "empAvancaCotacao",
+   "kind": "visibility",
+   "action": "avancar A Iniciar para Cotacao com obrigatorios",
+   "condition": "campos obrigatórios preenchidos",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepCotacao",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Cotação",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "empAvancaCotacao",
+   "fixtureParams": {
+    "product": "Seguro Empresarial",
+    "opp": {},
+    "line": {}
+   }
+  }
+ ]
+}

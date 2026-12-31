@@ -1,0 +1,22 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgForaPme}}/view",
+  "kind": "visibility",
+  "writes": false,
+  "fixtureFactory": "./fixtures/vg.js",
+  "steps": [
+    {
+      "action": "text",
+      "element": "getModalidade",
+      "contains": "APC",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getOrigemBase"
+    },
+    {
+      "action": "hidden",
+      "element": "getTipoCotacao"
+    }
+  ]
+}

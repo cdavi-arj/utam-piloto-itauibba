@@ -1,0 +1,50 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "patGanha",
+  "fixtureParams": {
+    "product": "Seguro Patrimonial",
+    "opp": {
+      "StageName": "Apólice",
+      "DetalhesDaFase__c": null
+    },
+    "line": {
+      "Product__c": null
+    },
+    "policy": {
+      "ContaBancaria__c": "UTAM-0001"
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEncerrar",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "set",
+      "element": "getFinalizar",
+      "value": "Ganha",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getFinalizar"
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Ganha",
+      "timeoutMs": 30000
+    }
+  ]
+}

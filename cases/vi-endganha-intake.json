@@ -1,0 +1,74 @@
+{
+ "scope": "vi-transicao-endganha",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "viEndossoGanha",
+   "kind": "visibility",
+   "action": "encerrar endosso como Ganha",
+   "condition": "Type Endosso em Apólice com apólice",
+   "expected": "hidden",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/flows/QZ7_Close_Opportunity.flow-meta.xml",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEncerrar",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "set",
+     "element": "getFinalizar",
+     "value": "Ganha",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getFinalizar"
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Ganha",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 4,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "viEndossoGanha",
+   "fixtureParams": {
+    "product": "Seguro Vida Individual",
+    "opp": {
+     "TipoCotacao__c": "Parceiros",
+     "StageName": "Apólice",
+     "DetalhesDaFase__c": null,
+     "TipoEndosso__c": "Alteração de IS"
+    },
+    "line": {
+     "Segurado__c": "UTAM Segurado Sintetico"
+    },
+    "type": "Endosso",
+    "policy": {
+     "ContaBancaria__c": "UTAM-0001"
+    },
+    "anexo": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "dnoUploadAteConcluir",
+  "fixtureParams": {
+    "product": "Seguro D&O",
+    "opp": {
+      "StageName": "Apólice",
+      "DetalhesDaFase__c": null,
+      "TipoEndosso__c": "Cancelamento de Apólice"
+    },
+    "line": {},
+    "type": "Endosso",
+    "policy": {
+      "ContaBancaria__c": "UTAM-0001"
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getCarregarNovo",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "set",
+      "element": "getTipoDocumento",
+      "value": "470",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSelecionarTipo",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "set",
+      "element": "getArquivo",
+      "value": "utam-anexo.pdf",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getNomeArquivo",
+      "contains": "utam-anexo",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getConcluirUpload",
+      "timeoutMs": 30000
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+ "scope": "patr-transicao-apolice",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "patrAvancaApolice",
+   "kind": "visibility",
+   "action": "com proposta aceita e completa avancar Proposta para Apolice",
+   "condition": "Order aceita com obrigatórios",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator (Proposta>Apólice)",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepApolice",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Apólice",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "patrAvancaApolice",
+   "fixtureParams": {
+    "product": "Seguro Patrimonial Rural",
+    "opp": {
+     "StageName": "Proposta",
+     "DetalhesDaFase__c": null
+    },
+    "line": {
+     "ObjetoSeguro__c": "Máquinas e equipamentos",
+     "NumeroBens__c": 3
+    },
+    "quote": {
+     "ProntoParaProposta__c": true
+    },
+    "order": {}
+   }
+  },
+  {
+   "id": "patrBloqueiaApolice",
+   "kind": "visibility",
+   "action": "bloquear Proposta para Apolice sem Taxa na proposta",
+   "condition": "Order aceita sem Taxa__c",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator (Proposta>Apólice)",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepApolice",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "Taxa",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "record": "opportunityId",
+     "field": "StageName",
+     "expectUnchanged": true,
+     "timeoutMs": 8000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "patrBloqueiaApolice",
+   "fixtureParams": {
+    "product": "Seguro Patrimonial Rural",
+    "opp": {
+     "StageName": "Proposta",
+     "DetalhesDaFase__c": null
+    },
+    "line": {
+     "ObjetoSeguro__c": "Máquinas e equipamentos",
+     "NumeroBens__c": 3
+    },
+    "quote": {
+     "ProntoParaProposta__c": true
+    },
+    "order": {
+     "Taxa__c": null
+    }
+   }
+  }
+ ]
+}

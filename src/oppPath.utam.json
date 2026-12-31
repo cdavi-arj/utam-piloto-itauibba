@@ -1,0 +1,97 @@
+{
+  "root": true,
+  "selector": {
+    "css": "body"
+  },
+  "elements": [
+    {
+      "name": "toast",
+      "selector": {
+        "css": ".forceToastMessage"
+      },
+      "public": true,
+      "nullable": true
+    },
+    {
+      "name": "flex",
+      "selector": {
+        "css": "one-record-home-flexipage2"
+      },
+      "public": true,
+      "nullable": true,
+      "shadow": {
+        "elements": [
+          {
+            "name": "template",
+            "selector": {
+              "css": "[data-page-type]"
+            },
+            "public": true,
+            "nullable": true,
+            "shadow": {
+              "elements": [
+                {
+                  "name": "path",
+                  "selector": {
+                    "css": "c-qz7-path-stage-manager"
+                  },
+                  "public": true,
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "display",
+                        "selector": {
+                          "css": "c-qz7-path-display"
+                        },
+                        "public": true,
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "stepCotacao",
+                              "selector": {
+                                "css": "lightning-progress-step[data-value='Cota\u00e7\u00e3o']"
+                              },
+                              "public": true,
+                              "nullable": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            },
+                            {
+                              "name": "stepProposta",
+                              "selector": {
+                                "css": "lightning-progress-step[data-value='Proposta']"
+                              },
+                              "public": true,
+                              "nullable": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            },
+                            {
+                              "name": "stepApolice",
+                              "selector": {
+                                "css": "lightning-progress-step[data-value='Ap\u00f3lice']"
+                              },
+                              "public": true,
+                              "nullable": true,
+                              "type": [
+                                "clickable"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

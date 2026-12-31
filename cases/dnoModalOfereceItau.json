@@ -1,0 +1,36 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "dnoModalOfereceItau",
+  "fixtureParams": {
+    "product": "Seguro D&O",
+    "opp": {
+      "StageName": "Cotação",
+      "DetalhesDaFase__c": null
+    },
+    "line": {}
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getTabCotacoes",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "click",
+      "element": "getNovaCotacao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getAbrirSeguradoras",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOpcaoItau",
+      "timeoutMs": 30000
+    }
+  ]
+}

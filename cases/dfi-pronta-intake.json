@@ -1,0 +1,76 @@
+{
+ "scope": "dfi-transicao-pronta",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "dfiMarcaPronta",
+   "kind": "visibility",
+   "action": "marcar cotacao como pronta para proposta pela tela",
+   "condition": "cotação em rascunho",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/flexipages/QZ7_QuoteRecordPage.flexipage-meta.xml",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Quote/{{quoteId}}/view",
+   "pageObject": "pages/novaCotacao",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEditarPronta",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "click",
+     "element": "getProntaCheckbox",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvarEdicao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getSalvarEdicao"
+    },
+    {
+     "action": "reload"
+    },
+    {
+     "action": "visible",
+     "element": "getEditarPronta",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "click",
+     "element": "getEditarPronta",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "visible",
+     "element": "getProntaMarcada",
+     "timeoutMs": 60000
+    }
+   ],
+   "resultStep": 8,
+   "component": "qz7CotacaoPronta",
+   "recordRequired": true,
+   "fixtureGroup": "dfiMarcaPronta",
+   "fixtureParams": {
+    "product": "Seguro DFI - Danos Físicos Imóveis",
+    "opp": {
+     "StageName": "Cotação",
+     "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "quote": {
+     "ProntoParaProposta__c": false
+    }
+   }
+  }
+ ]
+}

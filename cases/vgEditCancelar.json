@@ -1,0 +1,56 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeProprio}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureFactory": "./fixtures/vg.js",
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEditModalidade",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getTipoCombo",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemInput",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getTipoTrigger",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getTipoParceiros",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getOrigemInput"
+    },
+    {
+      "action": "dialog",
+      "response": "accept"
+    },
+    {
+      "action": "click",
+      "element": "getCancelar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getTipoCotacao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemBase",
+      "timeoutMs": 30000
+    }
+  ]
+}

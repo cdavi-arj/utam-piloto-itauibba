@@ -1,0 +1,37 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "credBloqueiaCotacao",
+  "fixtureParams": {
+    "product": "Seguro Crédito",
+    "opp": {},
+    "line": {}
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepCotacao",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "Faturamento",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "root": true,
+  "selector": {
+    "css": "body"
+  },
+  "elements": [
+    {
+      "name": "toast",
+      "selector": {
+        "css": ".forceToastMessage"
+      },
+      "public": true,
+      "nullable": true
+    },
+    {
+      "name": "flex",
+      "selector": {
+        "css": "one-record-home-flexipage2"
+      },
+      "public": true,
+      "nullable": true,
+      "shadow": {
+        "elements": [
+          {
+            "name": "template",
+            "selector": {
+              "css": "[data-page-type]"
+            },
+            "public": true,
+            "nullable": true,
+            "shadow": {
+              "elements": [
+                {
+                  "name": "highlights",
+                  "selector": {
+                    "css": "records-lwc-highlights-panel"
+                  },
+                  "public": true,
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "layout",
+                        "selector": {
+                          "css": "records-lwc-record-layout"
+                        },
+                        "public": true,
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "generated",
+                              "selector": {
+                                "css": "*:not(style):not(slot):not(link)"
+                              },
+                              "public": true,
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "records",
+                                    "selector": {
+                                      "css": "records-highlights2"
+                                    },
+                                    "public": true,
+                                    "nullable": true,
+                                    "shadow": {
+                                      "elements": [
+                                        {
+                                          "name": "ribbon",
+                                          "selector": {
+                                            "css": "runtime_platform_actions-actions-ribbon"
+                                          },
+                                          "public": true,
+                                          "nullable": true,
+                                          "shadow": {
+                                            "elements": [
+                                              {
+                                                "name": "acao",
+                                                "selector": {
+                                                  "css": "li[data-target-selection-name='sfdc:QuickAction.Opportunity.QZ7_EncerrarOportunidade'] runtime_platform_actions-action-renderer"
+                                                },
+                                                "public": true,
+                                                "nullable": true,
+                                                "shadow": {
+                                                  "elements": [
+                                                    {
+                                                      "name": "lb",
+                                                      "selector": {
+                                                        "css": "runtime_platform_actions-executor-page-reference lightning-button"
+                                                      },
+                                                      "public": true,
+                                                      "nullable": true,
+                                                      "shadow": {
+                                                        "elements": [
+                                                          {
+                                                            "name": "encerrar",
+                                                            "selector": {
+                                                              "css": "button"
+                                                            },
+                                                            "public": true,
+                                                            "nullable": true,
+                                                            "type": [
+                                                              "clickable"
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "flow",
+      "selector": {
+        "css": "div.uiModal flowruntime-flow"
+      },
+      "public": true,
+      "nullable": true,
+      "shadow": {
+        "elements": [
+          {
+            "name": "lbody",
+            "selector": {
+              "css": "flowruntime-lwc-body"
+            },
+            "public": true,
+            "nullable": true,
+            "shadow": {
+              "elements": [
+                {
+                  "name": "list",
+                  "selector": {
+                    "css": "flowruntime-list-container"
+                  },
+                  "public": true,
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "section",
+                        "selector": {
+                          "css": "flowruntime-base-section"
+                        },
+                        "public": true,
+                        "nullable": true,
+                        "shadow": {
+                          "elements": [
+                            {
+                              "name": "field",
+                              "selector": {
+                                "css": "flowruntime-screen-field"
+                              },
+                              "public": true,
+                              "nullable": true,
+                              "shadow": {
+                                "elements": [
+                                  {
+                                    "name": "lfield",
+                                    "selector": {
+                                      "css": "flowruntime-lwc-field"
+                                    },
+                                    "public": true,
+                                    "nullable": true,
+                                    "shadow": {
+                                      "elements": [
+                                        {
+                                          "name": "pick",
+                                          "selector": {
+                                            "css": "flowruntime-picklist-input-lwc"
+                                          },
+                                          "public": true,
+                                          "nullable": true,
+                                          "shadow": {
+                                            "elements": [
+                                              {
+                                                "name": "select",
+                                                "selector": {
+                                                  "css": "lightning-select"
+                                                },
+                                                "public": true,
+                                                "nullable": true,
+                                                "shadow": {
+                                                  "elements": [
+                                                    {
+                                                      "name": "optGanha",
+                                                      "selector": {
+                                                        "css": "option[value='Ganha']"
+                                                      },
+                                                      "public": true,
+                                                      "nullable": true,
+                                                      "type": [
+                                                        "clickable"
+                                                      ]
+                                                    },
+                                                    {
+                                                      "name": "optPerdida",
+                                                      "selector": {
+                                                        "css": "option[value='Perdida']"
+                                                      },
+                                                      "public": true,
+                                                      "nullable": true,
+                                                      "type": [
+                                                        "clickable"
+                                                      ]
+                                                    }
+                                                  ]
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "nav",
+            "selector": {
+              "css": "flowruntime-navigation-bar"
+            },
+            "public": true,
+            "nullable": true,
+            "shadow": {
+              "elements": [
+                {
+                  "name": "navButton",
+                  "selector": {
+                    "css": "footer lightning-button"
+                  },
+                  "public": true,
+                  "nullable": true,
+                  "shadow": {
+                    "elements": [
+                      {
+                        "name": "salvar",
+                        "selector": {
+                          "css": "button"
+                        },
+                        "public": true,
+                        "nullable": true,
+                        "type": [
+                          "clickable"
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "modal",
+      "selector": {
+        "css": "div.uiModal .modal-body"
+      },
+      "public": true,
+      "nullable": true
+    },
+    {
+      "name": "avisoAnexo",
+      "selector": {
+        "css": "[data-utam-avisoanexo]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "carregarNovo",
+      "selector": {
+        "css": "[data-utam-carregarnovo]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "tipoDocumento",
+      "selector": {
+        "css": "[data-utam-tipodocumento]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "selecionarTipo",
+      "selector": {
+        "css": "[data-utam-selecionartipo]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "arquivo",
+      "selector": {
+        "css": "[data-utam-arquivo]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "concluirUpload",
+      "selector": {
+        "css": "[data-utam-concluirupload]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "cancelarUpload",
+      "selector": {
+        "css": "[data-utam-cancelarupload]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "nomeArquivo",
+      "selector": {
+        "css": "[data-utam-nomearquivo]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    }
+  ]
+}

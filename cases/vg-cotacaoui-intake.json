@@ -1,0 +1,195 @@
+{
+ "scope": "vg-transicao-cotacaoui",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "vgCriaCotacao",
+   "kind": "visibility",
+   "action": "criar cotacao pela tela",
+   "condition": "modal de seguradoras",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/lwc/qz7NovaCotacao/qz7NovaCotacao.js",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/novaCotacao",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getTabCotacoes",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "click",
+     "element": "getNovaCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "set",
+     "element": "getSeguradoras",
+     "value": "AIG",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getCriar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Quote",
+     "parent": "opportunityId",
+     "expectCount": 1,
+     "field": "Status",
+     "equals": "Draft",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 6,
+   "component": "qz7NovaCotacao",
+   "recordRequired": true,
+   "fixtureGroup": "vgCriaCotacao",
+   "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+     "TipoCotacao__c": "Parceiros",
+     "StageName": "Cotação",
+     "DetalhesDaFase__c": null
+    },
+    "line": {
+     "Modalidade__c": "PME - Escalonado",
+     "Quantidade_de_Vidas__c": 100
+    }
+   }
+  },
+  {
+   "id": "vgProprioCriaCotacao",
+   "kind": "visibility",
+   "action": "VG proprio cria direto para a Itau e desativa o botao",
+   "condition": "TipoCotacao Próprio (Itaú)",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/lwc/qz7NovaCotacao/qz7NovaCotacao.js",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/novaCotacao",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getTabCotacoes",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "click",
+     "element": "getNovaCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getNovaCotacaoDesativado",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Quote",
+     "parent": "opportunityId",
+     "expectCount": 1,
+     "field": "Status",
+     "equals": "Draft",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 5,
+   "component": "qz7NovaCotacao",
+   "recordRequired": true,
+   "fixtureGroup": "vgProprioCriaCotacao",
+   "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+     "TipoCotacao__c": "Próprio (Itaú)",
+     "StageName": "Cotação",
+     "DetalhesDaFase__c": null
+    },
+    "line": {
+     "Modalidade__c": "PME - Escalonado",
+     "Quantidade_de_Vidas__c": 100
+    }
+   }
+  },
+  {
+   "id": "vgParceirosSemItau",
+   "kind": "visibility",
+   "action": "VG parceiros nao oferece a Itau no modal",
+   "condition": "TipoCotacao Parceiros",
+   "expected": "hidden",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/lwc/qz7NovaCotacao/qz7NovaCotacao.js",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/novaCotacao",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getTabCotacoes",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "click",
+     "element": "getNovaCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getAbrirSeguradoras",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOpcaoItau"
+    }
+   ],
+   "resultStep": 4,
+   "component": "qz7NovaCotacao",
+   "recordRequired": true,
+   "fixtureGroup": "vgParceirosSemItau",
+   "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+     "TipoCotacao__c": "Parceiros",
+     "StageName": "Cotação",
+     "DetalhesDaFase__c": null
+    },
+    "line": {
+     "Modalidade__c": "PME - Escalonado",
+     "Quantidade_de_Vidas__c": 100
+    }
+   }
+  }
+ ]
+}

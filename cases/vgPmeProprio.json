@@ -1,0 +1,24 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeProprio}}/view",
+  "kind": "visibility",
+  "writes": false,
+  "fixtureFactory": "./fixtures/vg.js",
+  "steps": [
+    {
+      "action": "text",
+      "element": "getModalidade",
+      "contains": "PME - ",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getTipoCotacao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemBase",
+      "timeoutMs": 30000
+    }
+  ]
+}

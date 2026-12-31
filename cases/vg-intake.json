@@ -1,0 +1,106 @@
+{
+  "scope": "vg-nova-contratacao-visibilidade",
+  "mode": "execute",
+  "orgAlias": "pocseguros",
+  "allowDataWrites": false,
+  "allowUiWrites": false,
+  "fixtureStrategy": "./fixtures/vg.js",
+  "rules": [
+    {
+      "id": "vgPmeProprio",
+      "fixtureFactory": "fixtures/vg.js",
+      "kind": "visibility",
+      "action": "abrir VG PME com cotacao Proprio e ver Origem da Base",
+      "expected": "visible",
+      "priority": "P1",
+      "authority": "acceptance",
+      "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-01 e CA-03",
+      "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeProprio}}/view",
+      "pageObject": "pageObjects/vgProductDetail",
+      "steps": [
+        {
+          "action": "text",
+          "element": "getModalidade",
+          "contains": "PME - ",
+          "timeoutMs": 30000
+        },
+        {
+          "action": "visible",
+          "element": "getTipoCotacao",
+          "timeoutMs": 30000
+        },
+        {
+          "action": "visible",
+          "element": "getOrigemBase",
+          "timeoutMs": 30000
+        }
+      ],
+      "resultStep": 3,
+      "component": "qz7_productDetail",
+      "condition": "Modalidade inicia com PME - e Tipo de Cotação é Próprio (Itaú)"
+    },
+    {
+      "id": "vgPmeParceiros",
+      "fixtureFactory": "fixtures/vg.js",
+      "kind": "visibility",
+      "action": "abrir VG PME com cotacao Parceiros: mostra Tipo de Cotacao e oculta Origem da Base",
+      "expected": "hidden",
+      "priority": "P1",
+      "authority": "acceptance",
+      "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-04",
+      "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeParceiros}}/view",
+      "pageObject": "pageObjects/vgProductDetail",
+      "steps": [
+        {
+          "action": "text",
+          "element": "getModalidade",
+          "contains": "PME - ",
+          "timeoutMs": 30000
+        },
+        {
+          "action": "visible",
+          "element": "getTipoCotacao",
+          "timeoutMs": 30000
+        },
+        {
+          "action": "hidden",
+          "element": "getOrigemBase"
+        }
+      ],
+      "resultStep": 3,
+      "component": "qz7_productDetail",
+      "condition": "Modalidade inicia com PME - e Tipo de Cotação é diferente de Próprio (Itaú)"
+    },
+    {
+      "id": "vgForaPme",
+      "fixtureFactory": "fixtures/vg.js",
+      "kind": "visibility",
+      "action": "abrir VG fora de PME e nao ver Tipo de Cotacao nem Origem da Base",
+      "expected": "hidden",
+      "priority": "P1",
+      "authority": "acceptance",
+      "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-02",
+      "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgForaPme}}/view",
+      "pageObject": "pageObjects/vgProductDetail",
+      "steps": [
+        {
+          "action": "text",
+          "element": "getModalidade",
+          "contains": "APC",
+          "timeoutMs": 30000
+        },
+        {
+          "action": "hidden",
+          "element": "getOrigemBase"
+        },
+        {
+          "action": "hidden",
+          "element": "getTipoCotacao"
+        }
+      ],
+      "resultStep": 3,
+      "component": "qz7_productDetail",
+      "condition": "Modalidade não inicia com PME - "
+    }
+  ]
+}

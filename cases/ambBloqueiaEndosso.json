@@ -1,0 +1,38 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "ambBloqueiaEndosso",
+  "fixtureParams": {
+    "product": "Seguro Riscos Ambientais",
+    "opp": {},
+    "line": {},
+    "type": "Endosso"
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepApolice",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "Tipo de endosso",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

@@ -2,12 +2,18 @@
   "projectRoot": ".",
   "allowDataWrites": false,
   "allowUiWrites": false,
-  "evidenceTheme": "itau",
-  "appObserver": "./piloto/app-observer.js",
-  "fixtureFactory": null,
+  "appObserver": null,
+  "fixtureFactory": "./fixtures/product.js",
+  "runnerConfig": "./wdio.conf.js",
   "scenarioCatalog": "scenarios.json",
+  "evidenceIdentity": "full",
+  "personas": {},
   "suites": {
-    "smoke": ["specs/*.smoke.spec.js"],
-    "regression": ["specs/*.spec.js"]
+    "smoke": [
+      "specs/*.smoke.spec.js"
+    ],
+    "regression": [
+      "specs/*.spec.js"
+    ]
   }
 }

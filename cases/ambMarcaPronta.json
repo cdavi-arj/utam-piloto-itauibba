@@ -1,0 +1,56 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Quote/{{quoteId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "ambMarcaPronta",
+  "fixtureParams": {
+    "product": "Seguro Riscos Ambientais",
+    "opp": {
+      "StageName": "Cotação",
+      "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "quote": {
+      "ProntoParaProposta__c": false
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEditarPronta",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "click",
+      "element": "getProntaCheckbox",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvarEdicao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getSalvarEdicao"
+    },
+    {
+      "action": "reload"
+    },
+    {
+      "action": "visible",
+      "element": "getEditarPronta",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "click",
+      "element": "getEditarPronta",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "visible",
+      "element": "getProntaMarcada",
+      "timeoutMs": 60000
+    }
+  ]
+}

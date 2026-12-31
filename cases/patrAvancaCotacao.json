@@ -1,0 +1,41 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "patrAvancaCotacao",
+  "fixtureParams": {
+    "product": "Seguro Patrimonial Rural",
+    "opp": {},
+    "line": {
+      "ObjetoSeguro__c": "Máquinas e equipamentos",
+      "NumeroBens__c": 3
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepCotacao",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "sucesso",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Cotação",
+      "timeoutMs": 30000
+    }
+  ]
+}

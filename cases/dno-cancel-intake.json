@@ -1,0 +1,215 @@
+{
+ "scope": "dno-transicao-cancel",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "dnoCancelSemAnexo",
+   "kind": "visibility",
+   "action": "cancelamento de apolice sem anexo avisa e encerra",
+   "condition": "TipoEndosso Cancelamento, sem anexo",
+   "expected": "hidden",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/classes/QZ7_EndorsementAttachmentValidation.cls",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEncerrar",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "visible",
+     "element": "getAvisoAnexo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getFinalizar"
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Ganha",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "InsurancePolicy",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "Status",
+     "equals": "Cancelada",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 4,
+   "component": "qz7CancelApolice",
+   "recordRequired": true,
+   "fixtureGroup": "dnoCancelSemAnexo",
+   "fixtureParams": {
+    "product": "Seguro D&O",
+    "opp": {
+     "StageName": "Apólice",
+     "DetalhesDaFase__c": null,
+     "TipoEndosso__c": "Cancelamento de Apólice"
+    },
+    "line": {},
+    "type": "Endosso",
+    "policy": {
+     "ContaBancaria__c": "UTAM-0001"
+    }
+   }
+  },
+  {
+   "id": "dnoCancelComAnexo",
+   "kind": "visibility",
+   "action": "cancelamento de apolice com anexo nao avisa e encerra",
+   "condition": "TipoEndosso Cancelamento, com anexo",
+   "expected": "hidden",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/classes/QZ7_EndorsementAttachmentValidation.cls",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEncerrar",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "visible",
+     "element": "getFinalizar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getAvisoAnexo"
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getFinalizar"
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Ganha",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "InsurancePolicy",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "Status",
+     "equals": "Cancelada",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 5,
+   "component": "qz7CancelApolice",
+   "recordRequired": true,
+   "fixtureGroup": "dnoCancelComAnexo",
+   "fixtureParams": {
+    "product": "Seguro D&O",
+    "opp": {
+     "StageName": "Apólice",
+     "DetalhesDaFase__c": null,
+     "TipoEndosso__c": "Cancelamento de Apólice"
+    },
+    "line": {},
+    "type": "Endosso",
+    "policy": {
+     "ContaBancaria__c": "UTAM-0001"
+    },
+    "anexo": true
+   }
+  },
+  {
+   "id": "dnoUploadAteConcluir",
+   "kind": "visibility",
+   "action": "selecionar arquivo no upload da tela sem enviar ao DI4",
+   "condition": "envio externo nao executado",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/classes/QZ7_EndorsementAttachmentValidation.cls",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getCarregarNovo",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "set",
+     "element": "getTipoDocumento",
+     "value": "470",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSelecionarTipo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "set",
+     "element": "getArquivo",
+     "value": "utam-anexo.pdf",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getNomeArquivo",
+     "contains": "utam-anexo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getConcluirUpload",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 6,
+   "component": "qz7CancelApolice",
+   "recordRequired": true,
+   "fixtureGroup": "dnoUploadAteConcluir",
+   "fixtureParams": {
+    "product": "Seguro D&O",
+    "opp": {
+     "StageName": "Apólice",
+     "DetalhesDaFase__c": null,
+     "TipoEndosso__c": "Cancelamento de Apólice"
+    },
+    "line": {},
+    "type": "Endosso",
+    "policy": {
+     "ContaBancaria__c": "UTAM-0001"
+    }
+   }
+  }
+ ]
+}

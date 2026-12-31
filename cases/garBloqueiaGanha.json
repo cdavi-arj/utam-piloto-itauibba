@@ -1,0 +1,57 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "garBloqueiaGanha",
+  "fixtureParams": {
+    "product": "Seguro Garantia",
+    "opp": {
+      "StageName": "Apólice",
+      "DetalhesDaFase__c": null
+    },
+    "line": {
+      "Modalidade__c": "Administrativa de créditos tributários",
+      "Submodalidade__c": "Administrativa de créditos tributários",
+      "PlataformaAvita__c": "Sim",
+      "CartaNomeacao__c": "Full"
+    },
+    "policy": {}
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEncerrar",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "set",
+      "element": "getFinalizar",
+      "value": "Ganha",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getErro",
+      "contains": "Conta Banc",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getErro",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}
