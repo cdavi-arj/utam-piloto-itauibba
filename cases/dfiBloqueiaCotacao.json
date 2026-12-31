@@ -1,0 +1,39 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "dfiBloqueiaCotacao",
+  "fixtureParams": {
+    "product": "Seguro DFI - Danos Físicos Imóveis",
+    "opp": {},
+    "line": {
+      "ImportanciaSegurada__c": null
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepCotacao",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "Importância Segurada",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "root": true,
+  "selector": {
+    "css": "body"
+  },
+  "elements": [
+    {
+      "name": "toast",
+      "selector": {
+        "css": ".forceToastMessage"
+      },
+      "public": true,
+      "nullable": true
+    },
+    {
+      "name": "tabCotacoes",
+      "selector": {
+        "css": "[data-utam-tabcotacoes]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "novaCotacao",
+      "selector": {
+        "css": "[data-utam-novacotacao]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "novaCotacaoDesativado",
+      "selector": {
+        "css": "[data-utam-novacotacaodesativado]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "seguradoras",
+      "selector": {
+        "css": "[data-utam-seguradoras]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "opcaoItau",
+      "selector": {
+        "css": "[data-utam-opcaoitau]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "criar",
+      "selector": {
+        "css": "[data-utam-criar]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "abrirSeguradoras",
+      "selector": {
+        "css": "[data-utam-abrir]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "editarPronta",
+      "selector": {
+        "css": "[data-utam-editarpronta]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "prontaCheckbox",
+      "selector": {
+        "css": "[data-utam-prontacheckbox]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "salvarEdicao",
+      "selector": {
+        "css": "[data-utam-salvaredicao]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    },
+    {
+      "name": "prontaMarcada",
+      "selector": {
+        "css": "[data-utam-prontamarcada]"
+      },
+      "public": true,
+      "nullable": true,
+      "type": [
+        "clickable"
+      ]
+    }
+  ]
+}

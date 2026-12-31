@@ -1,0 +1,51 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "garBloqueiaApolice",
+  "fixtureParams": {
+    "product": "Seguro Garantia",
+    "opp": {
+      "StageName": "Proposta",
+      "DetalhesDaFase__c": null
+    },
+    "line": {
+      "Modalidade__c": "Administrativa de créditos tributários",
+      "Submodalidade__c": "Administrativa de créditos tributários",
+      "PlataformaAvita__c": "Sim",
+      "CartaNomeacao__c": "Full"
+    },
+    "quote": {
+      "ProntoParaProposta__c": true
+    },
+    "order": {
+      "Taxa__c": null
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepApolice",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "Taxa",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+ "scope": "fra-transicao-renovsem",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "fraRenovSemAlteracao",
+   "kind": "visibility",
+   "action": "renovacao sem alteracao salta de A Iniciar para Apolice",
+   "condition": "Type Renovacao, TipoRenovacao Sem Alteracao",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/classes/QZ7_SegurosPathStageValidator.cls",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepApolice",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Apólice",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "fraRenovSemAlteracao",
+   "fixtureParams": {
+    "product": "Seguro Fraude Corporativa",
+    "opp": {
+     "TipoRenovacao__c": "Sem Alteração"
+    },
+    "line": {},
+    "type": "Renovação",
+    "congenere": true
+   }
+  },
+  {
+   "id": "fraBloqueiaRenovSem",
+   "kind": "visibility",
+   "action": "bloquear renovacao sem Seguradora Congenere",
+   "condition": "sem Seguradora Congenere",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/classes/QZ7_SegurosPathStageValidator.cls",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepApolice",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "Cong",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "record": "opportunityId",
+     "field": "StageName",
+     "expectUnchanged": true,
+     "timeoutMs": 8000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "fraBloqueiaRenovSem",
+   "fixtureParams": {
+    "product": "Seguro Fraude Corporativa",
+    "opp": {
+     "TipoRenovacao__c": "Sem Alteração"
+    },
+    "line": {},
+    "type": "Renovação"
+   }
+  }
+ ]
+}

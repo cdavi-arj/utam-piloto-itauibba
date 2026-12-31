@@ -1,0 +1,73 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": false,
+  "fixtureGroup": "penrCampos",
+  "fixtureParams": {
+    "product": "Seguro Penhor Rural"
+  },
+  "steps": [
+    {
+      "action": "visible",
+      "element": "getFImportanciaSegurada",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "hidden",
+      "element": "getFModalidade"
+    },
+    {
+      "action": "hidden",
+      "element": "getFSubmodalidade"
+    },
+    {
+      "action": "hidden",
+      "element": "getFQuantidadedeVidas"
+    },
+    {
+      "action": "hidden",
+      "element": "getFFaturamentoSeguravel"
+    },
+    {
+      "action": "hidden",
+      "element": "getFSegurado"
+    },
+    {
+      "action": "hidden",
+      "element": "getFPlataformaAvita"
+    },
+    {
+      "action": "hidden",
+      "element": "getFCartaNomeacao"
+    },
+    {
+      "action": "hidden",
+      "element": "getFSubestipulante"
+    },
+    {
+      "action": "visible",
+      "element": "getFObjetoSeguro",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "visible",
+      "element": "getFNumeroBens",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "visible",
+      "element": "getFNecessitaCartaNomeacao",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "visible",
+      "element": "getFNecessitaInspecao",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "visible",
+      "element": "getFCongenere",
+      "timeoutMs": 15000
+    }
+  ]
+}

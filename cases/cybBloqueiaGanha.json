@@ -1,0 +1,52 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "cybBloqueiaGanha",
+  "fixtureParams": {
+    "product": "Seguro Cyber",
+    "opp": {
+      "StageName": "Apólice",
+      "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "policy": {}
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEncerrar",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "set",
+      "element": "getFinalizar",
+      "value": "Ganha",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getErro",
+      "contains": "Conta Banc",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getErro",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

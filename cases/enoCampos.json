@@ -1,0 +1,71 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": false,
+  "fixtureGroup": "enoCampos",
+  "fixtureParams": {
+    "product": "Seguro E&O"
+  },
+  "steps": [
+    {
+      "action": "visible",
+      "element": "getFModalidade",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "hidden",
+      "element": "getFSubmodalidade"
+    },
+    {
+      "action": "hidden",
+      "element": "getFQuantidadedeVidas"
+    },
+    {
+      "action": "hidden",
+      "element": "getFFaturamentoSeguravel"
+    },
+    {
+      "action": "hidden",
+      "element": "getFSegurado"
+    },
+    {
+      "action": "hidden",
+      "element": "getFObjetoSeguro"
+    },
+    {
+      "action": "hidden",
+      "element": "getFNumeroBens"
+    },
+    {
+      "action": "hidden",
+      "element": "getFNecessitaCartaNomeacao"
+    },
+    {
+      "action": "hidden",
+      "element": "getFNecessitaInspecao"
+    },
+    {
+      "action": "hidden",
+      "element": "getFPlataformaAvita"
+    },
+    {
+      "action": "hidden",
+      "element": "getFCartaNomeacao"
+    },
+    {
+      "action": "visible",
+      "element": "getFImportanciaSegurada",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "visible",
+      "element": "getFSubestipulante",
+      "timeoutMs": 15000
+    },
+    {
+      "action": "visible",
+      "element": "getFCongenere",
+      "timeoutMs": 15000
+    }
+  ]
+}

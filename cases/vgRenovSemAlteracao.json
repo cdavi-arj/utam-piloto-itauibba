@@ -1,0 +1,46 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "vgRenovSemAlteracao",
+  "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+      "TipoCotacao__c": "Parceiros",
+      "TipoRenovacao__c": "Sem Alteração"
+    },
+    "line": {
+      "Modalidade__c": "PME - Escalonado",
+      "Quantidade_de_Vidas__c": 100
+    },
+    "type": "Renovação",
+    "congenere": true
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepApolice",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "sucesso",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Apólice",
+      "timeoutMs": 30000
+    }
+  ]
+}

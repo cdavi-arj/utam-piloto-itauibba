@@ -1,0 +1,63 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "dnoCancelComAnexo",
+  "fixtureParams": {
+    "product": "Seguro D&O",
+    "opp": {
+      "StageName": "Apólice",
+      "DetalhesDaFase__c": null,
+      "TipoEndosso__c": "Cancelamento de Apólice"
+    },
+    "line": {},
+    "type": "Endosso",
+    "policy": {
+      "ContaBancaria__c": "UTAM-0001"
+    },
+    "anexo": true
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getEncerrar",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "visible",
+      "element": "getFinalizar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getAvisoAnexo"
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getFinalizar"
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Ganha",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "InsurancePolicy",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "Status",
+      "equals": "Cancelada",
+      "timeoutMs": 30000
+    }
+  ]
+}

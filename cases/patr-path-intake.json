@@ -1,0 +1,110 @@
+{
+ "scope": "patr-transicao-cotacao",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "patrAvancaCotacao",
+   "kind": "visibility",
+   "action": "avancar A Iniciar para Cotacao com obrigatorios",
+   "condition": "campos obrigatórios preenchidos",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepCotacao",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Cotação",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "patrAvancaCotacao",
+   "fixtureParams": {
+    "product": "Seguro Patrimonial Rural",
+    "opp": {},
+    "line": {
+     "ObjetoSeguro__c": "Máquinas e equipamentos",
+     "NumeroBens__c": 3
+    }
+   }
+  },
+  {
+   "id": "patrBloqueiaCotacao",
+   "kind": "visibility",
+   "action": "bloquear A Iniciar para Cotacao sem NumeroBens__c",
+   "condition": "NumeroBens__c vazio",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/customMetadata/QZ7_RequiredFieldsValidator",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepCotacao",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "Bens",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "record": "opportunityId",
+     "field": "StageName",
+     "expectUnchanged": true,
+     "timeoutMs": 8000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "patrBloqueiaCotacao",
+   "fixtureParams": {
+    "product": "Seguro Patrimonial Rural",
+    "opp": {},
+    "line": {
+     "ObjetoSeguro__c": "Máquinas e equipamentos"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "dfiCriaCotacao",
+  "fixtureParams": {
+    "product": "Seguro DFI - Danos Físicos Imóveis",
+    "opp": {
+      "StageName": "Cotação",
+      "DetalhesDaFase__c": null
+    },
+    "line": {}
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getTabCotacoes",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "click",
+      "element": "getNovaCotacao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "sucesso",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Quote",
+      "parent": "opportunityId",
+      "expectCount": 1,
+      "field": "Status",
+      "equals": "Draft",
+      "timeoutMs": 30000
+    }
+  ]
+}

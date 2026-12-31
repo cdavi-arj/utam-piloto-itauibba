@@ -1,0 +1,45 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "ambAvancaApolice",
+  "fixtureParams": {
+    "product": "Seguro Riscos Ambientais",
+    "opp": {
+      "StageName": "Proposta",
+      "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "quote": {
+      "ProntoParaProposta__c": true
+    },
+    "order": {}
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepApolice",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "sucesso",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "parent": "groupId",
+      "expectCount": 1,
+      "field": "StageName",
+      "equals": "Apólice",
+      "timeoutMs": 30000
+    }
+  ]
+}

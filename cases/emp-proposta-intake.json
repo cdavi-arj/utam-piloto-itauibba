@@ -1,0 +1,73 @@
+{
+ "scope": "emp-transicao-proposta",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "empAvancaProposta",
+   "kind": "visibility",
+   "action": "com cotacao escolhida avancar Cotacao para Proposta e criar Order",
+   "condition": "cotação marcada ProntoParaProposta",
+   "expected": "visible",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/classes/QZ7_QuoteToOrderCreationService.cls",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/oppPath",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getStepProposta",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "text",
+     "element": "getToast",
+     "contains": "sucesso",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getToast",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Proposta",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Order",
+     "parent": "opportunityId",
+     "expectCount": 1,
+     "field": "Status",
+     "equals": "Draft",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 3,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "empAvancaProposta",
+   "fixtureParams": {
+    "product": "Seguro Empresarial",
+    "opp": {
+     "StageName": "Cotação",
+     "DetalhesDaFase__c": null
+    },
+    "line": {},
+    "quote": {
+     "ProntoParaProposta__c": true
+    }
+   }
+  }
+ ]
+}

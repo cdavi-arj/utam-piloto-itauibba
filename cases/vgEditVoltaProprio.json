@@ -1,0 +1,70 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "text",
+  "writes": true,
+  "fixtureGroup": "vgEditVoltaProprio",
+  "fixtureFactory": "./fixtures/vg.js",
+  "steps": [
+    {
+      "action": "visible",
+      "element": "getTipoCotacao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemBase",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getEditModalidade",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getTipoCombo",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemInput",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getOriTrigger",
+      "contains": "Base autom",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getTipoTrigger",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getTipoParceiros",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getOrigemInput"
+    },
+    {
+      "action": "click",
+      "element": "getTipoTrigger",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getTipoProprio",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getOriTrigger",
+      "contains": "--",
+      "timeoutMs": 30000
+    }
+  ]
+}

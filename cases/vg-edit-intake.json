@@ -1,0 +1,171 @@
+{
+ "scope": "vg-nova-contratacao-edicao",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": false,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/vg.js",
+ "rules": [
+  {
+   "id": "vgEditTipoParceiros",
+   "fixtureFactory": "fixtures/vg.js",
+   "kind": "visibility",
+   "action": "na edicao trocar Tipo de Cotacao para Parceiros oculta Origem da Base",
+   "condition": "Tipo de Cotação alterado para Parceiros",
+   "expected": "hidden",
+   "priority": "P1",
+   "authority": "acceptance",
+   "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-04",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeProprio}}/view",
+   "pageObject": "pageObjects/vgProductDetail",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEditModalidade",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCombo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemInput",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoParceiros",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemInput"
+    }
+   ],
+   "resultStep": 6,
+   "component": "qz7_productDetail"
+  },
+  {
+   "id": "vgEditModalidadeApc",
+   "fixtureFactory": "fixtures/vg.js",
+   "kind": "visibility",
+   "action": "na edicao trocar Modalidade para APC oculta Tipo de Cotacao e Origem da Base",
+   "condition": "Modalidade alterada para fora de PME",
+   "expected": "hidden",
+   "priority": "P1",
+   "authority": "acceptance",
+   "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-02 e CA-06",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeProprio}}/view",
+   "pageObject": "pageObjects/vgProductDetail",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEditModalidade",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCombo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemInput",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getModTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getModApc",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemInput"
+    },
+    {
+     "action": "hidden",
+     "element": "getTipoCombo"
+    }
+   ],
+   "resultStep": 7,
+   "component": "qz7_productDetail"
+  },
+  {
+   "id": "vgEditCancelar",
+   "fixtureFactory": "fixtures/vg.js",
+   "kind": "visibility",
+   "action": "cancelar a edicao volta a mostrar os valores gravados",
+   "condition": "edição cancelada sem salvar",
+   "expected": "visible",
+   "priority": "P1",
+   "authority": "acceptance",
+   "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-08",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{config.vgPmeProprio}}/view",
+   "pageObject": "pageObjects/vgProductDetail",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEditModalidade",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCombo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemInput",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoParceiros",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemInput"
+    },
+    {
+     "action": "dialog",
+     "response": "accept"
+    },
+    {
+     "action": "click",
+     "element": "getCancelar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemBase",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 10,
+   "component": "qz7_productDetail"
+  }
+ ]
+}

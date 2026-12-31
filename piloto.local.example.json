@@ -1,7 +1,9 @@
 {
   "orgAlias": "",
   "routeParams": {
-    "segurosAppId": "",
-    "segopsAppId": ""
+    "segurosApp": "",
+    "vgPmeProprio": "",
+    "vgPmeParceiros": "",
+    "vgForaPme": ""
   }
 }

@@ -1,0 +1,43 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "vgBloqueiaEndosso",
+  "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+      "TipoCotacao__c": "Parceiros"
+    },
+    "line": {
+      "Modalidade__c": "PME - Escalonado",
+      "Quantidade_de_Vidas__c": 100
+    },
+    "type": "Endosso"
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepApolice",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "Tipo de endosso",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

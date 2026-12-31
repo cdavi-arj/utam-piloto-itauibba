@@ -1,0 +1,41 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "vgBloqueiaCotacao",
+  "fixtureParams": {
+    "product": "Seguro de Vida em Grupo",
+    "opp": {
+      "TipoCotacao__c": "Parceiros"
+    },
+    "line": {
+      "Modalidade__c": "PME - Escalonado"
+    }
+  },
+  "steps": [
+    {
+      "action": "click",
+      "element": "getStepCotacao",
+      "timeoutMs": 60000
+    },
+    {
+      "action": "text",
+      "element": "getToast",
+      "contains": "Vidas",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getToast",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "record",
+      "object": "Opportunity",
+      "record": "opportunityId",
+      "field": "StageName",
+      "expectUnchanged": true,
+      "timeoutMs": 8000
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+  "kind": "visibility",
+  "writes": true,
+  "fixtureGroup": "vgSaveModalidadeApc",
+  "fixtureFactory": "./fixtures/vg.js",
+  "steps": [
+    {
+      "action": "visible",
+      "element": "getTipoCotacao",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemBase",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getEditModalidade",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getTipoCombo",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "visible",
+      "element": "getOrigemInput",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getModTrigger",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "click",
+      "element": "getModApc",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getOrigemInput"
+    },
+    {
+      "action": "click",
+      "element": "getSalvar",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "text",
+      "element": "getModalidade",
+      "contains": "APC",
+      "timeoutMs": 30000
+    },
+    {
+      "action": "hidden",
+      "element": "getOrigemBase"
+    },
+    {
+      "action": "hidden",
+      "element": "getTipoCotacao"
+    },
+    {
+      "action": "record",
+      "object": "OpportunityLineItem",
+      "parent": "opportunityId",
+      "expectCount": 1,
+      "field": "Modalidade__c",
+      "equals": "APC",
+      "timeoutMs": 30000
+    }
+  ]
+}

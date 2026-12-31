@@ -1,0 +1,258 @@
+{
+ "scope": "vg-nova-contratacao-salvar",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/vg.js",
+ "rules": [
+  {
+   "id": "vgSaveTipoParceiros",
+   "fixtureFactory": "fixtures/vg.js",
+   "kind": "visibility",
+   "action": "salvar Tipo de Cotacao Parceiros grava o tipo e oculta Origem da Base",
+   "condition": "Tipo de Cotação salvo como Parceiros",
+   "expected": "hidden",
+   "priority": "P1",
+   "authority": "acceptance",
+   "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-08",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/vgProductDetail",
+   "steps": [
+    {
+     "action": "visible",
+     "element": "getTipoCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemBase",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getEditModalidade",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCombo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemInput",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoParceiros",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemInput"
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getTipoCotacao",
+     "contains": "Parceiros",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemBase"
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "TipoCotacao__c",
+     "equals": "Parceiros",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 11,
+   "component": "qz7_productDetail",
+   "recordRequired": true,
+   "fixtureGroup": "vgSaveTipoParceiros"
+  },
+  {
+   "id": "vgSaveModalidadeApc",
+   "fixtureFactory": "fixtures/vg.js",
+   "kind": "visibility",
+   "action": "salvar Modalidade APC oculta Tipo de Cotacao e Origem da Base",
+   "condition": "Modalidade salva fora de PME",
+   "expected": "hidden",
+   "priority": "P1",
+   "authority": "acceptance",
+   "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-06 e CA-08",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/vgProductDetail",
+   "steps": [
+    {
+     "action": "visible",
+     "element": "getTipoCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemBase",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getEditModalidade",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCombo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemInput",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getModTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getModApc",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemInput"
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getModalidade",
+     "contains": "APC",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemBase"
+    },
+    {
+     "action": "hidden",
+     "element": "getTipoCotacao"
+    },
+    {
+     "action": "record",
+     "object": "OpportunityLineItem",
+     "parent": "opportunityId",
+     "expectCount": 1,
+     "field": "Modalidade__c",
+     "equals": "APC",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 12,
+   "component": "qz7_productDetail",
+   "recordRequired": true,
+   "fixtureGroup": "vgSaveModalidadeApc"
+  },
+  {
+   "id": "vgEditVoltaProprio",
+   "fixtureFactory": "fixtures/vg.js",
+   "kind": "text",
+   "action": "alterar Tipo de Cotacao limpa Origem da Base",
+   "condition": "Tipo de Cotação alterado para Parceiros e de volta para Próprio",
+   "expected": "--",
+   "priority": "P1",
+   "authority": "acceptance",
+   "source": "docs/demandas/tipo-cotacao-vg-vi/refinamento.md CA-07",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pageObjects/vgProductDetail",
+   "steps": [
+    {
+     "action": "visible",
+     "element": "getTipoCotacao",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemBase",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getEditModalidade",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getTipoCombo",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "visible",
+     "element": "getOrigemInput",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getOriTrigger",
+     "contains": "Base autom",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoParceiros",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getOrigemInput"
+    },
+    {
+     "action": "click",
+     "element": "getTipoTrigger",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getTipoProprio",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "text",
+     "element": "getOriTrigger",
+     "contains": "--",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 12,
+   "component": "qz7_productDetail",
+   "recordRequired": true,
+   "fixtureGroup": "vgEditVoltaProprio"
+  }
+ ]
+}

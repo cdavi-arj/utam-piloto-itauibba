@@ -1,0 +1,88 @@
+{
+ "scope": "cyb-transicao-perdida",
+ "mode": "execute",
+ "orgAlias": "pocseguros",
+ "allowDataWrites": true,
+ "allowUiWrites": true,
+ "fixtureStrategy": "./fixtures/product.js",
+ "rules": [
+  {
+   "id": "cybPerdida",
+   "kind": "visibility",
+   "action": "encerrar como Perdida com motivo e submotivo",
+   "condition": "motivo e submotivo informados",
+   "expected": "hidden",
+   "priority": "P0",
+   "authority": "code",
+   "source": "force-app/main/default/flows/QZ7_Close_Opportunity.flow-meta.xml",
+   "route": "/lightning/app/{{config.segurosApp}}/r/Opportunity/{{opportunityId}}/view",
+   "pageObject": "pages/oppClose",
+   "steps": [
+    {
+     "action": "click",
+     "element": "getEncerrar",
+     "timeoutMs": 60000
+    },
+    {
+     "action": "set",
+     "element": "getFinalizar",
+     "value": "Perdida",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "set",
+     "element": "getMotivo",
+     "value": "Timing",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "set",
+     "element": "getSubMotivo",
+     "value": "*",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "click",
+     "element": "getSalvar",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "hidden",
+     "element": "getMotivo"
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "StageName",
+     "equals": "Perdida",
+     "timeoutMs": 30000
+    },
+    {
+     "action": "record",
+     "object": "Opportunity",
+     "parent": "groupId",
+     "expectCount": 1,
+     "field": "HU7_MotivoPerda__c",
+     "equals": "Timing",
+     "timeoutMs": 30000
+    }
+   ],
+   "resultStep": 7,
+   "component": "qz7PathStageManager",
+   "recordRequired": true,
+   "fixtureGroup": "cybPerdida",
+   "fixtureParams": {
+    "product": "Seguro Cyber",
+    "opp": {},
+    "line": {}
+   }
+  }
+ ]
+}
