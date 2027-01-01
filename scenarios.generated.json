@@ -1,7 +1,7 @@
 {
   "vgPmeProprio": {
     "plan": "vg-nova-contratacao-visibilidade",
-    "entry": "4babab7f3a5c81de8975a8cc68c1df6cdfe53be73b47f450172f0d71719b06ec",
+    "entry": "02b4ad1c3635fcc2ab2a5c822eca07eddd2f4229f3b8494024500aff8a036349",
     "files": {
       "specs/vgPmeProprio.spec.js": "86faca96e48102705e000fee3c55940c05957d4b5a08d1deee65de62228f9da0",
       "cases/vgPmeProprio.json": "05c4b8dccd9c6ef45302271bc39169015e91359877564a1332f6fd1dbd318924"
@@ -9,7 +9,7 @@
   },
   "vgPmeParceiros": {
     "plan": "vg-nova-contratacao-visibilidade",
-    "entry": "0e11ee52c8cc8816a39062b850681a6389e6d8d187fd3956adfc177ab085bff4",
+    "entry": "6a0dc5abc402ca0cbc5abc9047646bc4d35867708dfac6ecf4dd81ed6fc93c85",
     "files": {
       "specs/vgPmeParceiros.spec.js": "426fcc3b19878bbebb20a0d8bc3742e450f78fc5d9c7898e18f2c58510506105",
       "cases/vgPmeParceiros.json": "5be46349b2d8a243b3ae0895bca5e141784c65ad21c512dead1c3091e0d9f83e"
@@ -17,7 +17,7 @@
   },
   "vgForaPme": {
     "plan": "vg-nova-contratacao-visibilidade",
-    "entry": "509ff223f0db681d9aabb707779ed3142f0d082340becc01478349d73e2eeb58",
+    "entry": "c40fa6432267b02c6dbc920176910b97f620fe5c67cda1a0861dc4052cdee9b7",
     "files": {
       "specs/vgForaPme.spec.js": "6329395e158b896d4ffdb6737f8ea099c3ed4001f96d9faafad6cc90b5ebacf6",
       "cases/vgForaPme.json": "1f43e7c7f9df3d92a0c82459d0bc5ad9aa4109cfc90da69083a230d2680adbf1"
@@ -25,7 +25,7 @@
   },
   "vgEditTipoParceiros": {
     "plan": "vg-nova-contratacao-edicao",
-    "entry": "5e4321b2f32f9df62f834fcef2472badd09eb3f07c0606a7eb7e20035236d88f",
+    "entry": "d544e2103617bf536d675b16e00aa1d9e66242ab2ef1332f36c56f844c3373c9",
     "files": {
       "specs/vgEditTipoParceiros.spec.js": "48b1b779e809cc37b68af857fecd77444da0ac07a12646d4b2466a00508bb8a9",
       "cases/vgEditTipoParceiros.json": "8587e7fe66060c5fbdd2337391702716ee5b74ef700ad2f41dca844c733fecde"
@@ -33,7 +33,7 @@
   },
   "vgEditModalidadeApc": {
     "plan": "vg-nova-contratacao-edicao",
-    "entry": "bb7fbe987e7a8e608af9622edcc0a75d848bd8ad4457761d835483692ee9df08",
+    "entry": "b8e6361fd18bc2e0e93ed231672eb22a0ea06239be6879d496a72c2b26a43b48",
     "files": {
       "specs/vgEditModalidadeApc.spec.js": "62e3561c6318716700c2774f049db856a670ade329bbebb3d9c013e8aa50b189",
       "cases/vgEditModalidadeApc.json": "5bbb76923d369a274a8f7f77c1ab0cbd2483201329ab8937f52929df67a682ab"
@@ -41,7 +41,7 @@
   },
   "vgEditCancelar": {
     "plan": "vg-nova-contratacao-edicao",
-    "entry": "128c74f0c9082edf82323812c2e92cb37abb17052469dfd517b44bd056065c97",
+    "entry": "5485ba1894bae6defd27c45d7bcd0ef124c88caada63081f76fe88df0d1ad13b",
     "files": {
       "specs/vgEditCancelar.spec.js": "e89fad18195e2de19bbbc95c97dcfa1bb84a773e64adaae6a5bf81ce84a5410b",
       "cases/vgEditCancelar.json": "254ab2fc1b1805602c5bc359da2f6848bedab490c8ad8265bcf76e849d961a6b"
@@ -49,7 +49,7 @@
   },
   "vgSaveTipoParceiros": {
     "plan": "vg-nova-contratacao-salvar",
-    "entry": "68e77d46244c5d80d67fa83175537376bd61d9e95a9a07841f45fb85527aeedd",
+    "entry": "ff64ffb8b088348416010a6752e7755a927684951ad959a94809c22e0e61e67f",
     "files": {
       "specs/vgSaveTipoParceiros.spec.js": "9d6f73540aacb3496f8a9b6a1b06a3ca364d83f067190e3782e6c65eab92ab4b",
       "cases/vgSaveTipoParceiros.json": "9717dcb487c336e8542eabd0acb706d5b5a90052e8adacd0fa7bf3c077386a8f"
@@ -57,7 +57,7 @@
   },
   "vgSaveModalidadeApc": {
     "plan": "vg-nova-contratacao-salvar",
-    "entry": "c393cbd9dfd8fe3820af8e84c8211033ff96b6c11eb701a0aa1506483c96d941",
+    "entry": "226fdfd3e0626caa126535cf36f5da75596ba8c58d2447aea1c5eeddb376eed5",
     "files": {
       "specs/vgSaveModalidadeApc.spec.js": "085300ed4a61c565e756703922a8f87e892c3ac0783d163a1b52231ba9678c0a",
       "cases/vgSaveModalidadeApc.json": "ccf53dd4b1422a9359283a7e0c27632598efdaef89315656f2ead53221f2ef46"
@@ -65,7 +65,7 @@
   },
   "vgEditVoltaProprio": {
     "plan": "vg-nova-contratacao-salvar",
-    "entry": "956c7dda4fd7746243042f0a04a1e97b4b388bbbfd7564daeea3c95809697679",
+    "entry": "dfdca086d6d5bb7d3e80022b9b70d2f67352a37e24d5fc97b9d5b90f6b6fbc4e",
     "files": {
       "specs/vgEditVoltaProprio.spec.js": "68d3fa1ae15076c757271e457eb26fe839b62e04ea5fba43e75bbc3fcb4ddc36",
       "cases/vgEditVoltaProprio.json": "c32b2d3098637bb59f8f847b5037ade9dfcd84318c119eacf53221555a10e541"
@@ -73,7 +73,7 @@
   },
   "vgAvancaCotacao": {
     "plan": "vg-transicao-cotacao",
-    "entry": "69ee4dca1fa7cd671214f4952cbe5967acb2a6798479a00f2ac87957ba5e7a85",
+    "entry": "99a14493680758daef2e165933a07d7f61e46b965da1d7e0cfa700d5f9178f61",
     "files": {
       "specs/vgAvancaCotacao.spec.js": "25d19793fd42eb599c354aab27a460892b04ddaf2db568e00b5d9c175eb1eef1",
       "cases/vgAvancaCotacao.json": "a34846434a24eca72a2b4ec087ff298474fb00a2c8ae123362154ffae7d983b7"
@@ -81,7 +81,7 @@
   },
   "vgBloqueiaCotacao": {
     "plan": "vg-transicao-cotacao",
-    "entry": "d3c9d29a8147355ab3105eadf57614fc1be6338e902e45c53062b7c15b6243c9",
+    "entry": "b7aa81ceffba6a9887b64f1563a9a4f9e2d1275ccb1d28115d0635441dcde4ff",
     "files": {
       "specs/vgBloqueiaCotacao.spec.js": "4a3ed1b4de0d5cd7b0de0b35a6117e2ae64266b27833a2739153d4b21d111f9d",
       "cases/vgBloqueiaCotacao.json": "1c6415d859dde2fcb92b7025c057f85d9a82638d80aa373bb2fdff5f283d6b3a"
@@ -89,7 +89,7 @@
   },
   "garAvancaCotacao": {
     "plan": "gar-transicao-cotacao",
-    "entry": "0ec585ce5a6b58da17af4a2929aa266acefe5961b788d00915a5ebea6dd4489a",
+    "entry": "d24597e1ab75b5584adc4973e5ffb9d27950011ce071bf23b16675fdc657b7d2",
     "files": {
       "specs/garAvancaCotacao.spec.js": "e6d47115e3c00e8a528ceafb5cc46bd858d944cee0cd5f4221d0f912bc4f0791",
       "cases/garAvancaCotacao.json": "2ededbcf3fda6d2387305f32381aa846edb3696d4ece6d6f204efbc0ec09a5d7"
@@ -97,7 +97,7 @@
   },
   "garBloqueiaCotacao": {
     "plan": "gar-transicao-cotacao",
-    "entry": "6980cb07fef204e07743c697059c0227ab1fb90f1053a43d335136c7d91fe156",
+    "entry": "afdf2f12b1fb3183a91ade0d0bd6903b6e4a8f14b167487d8a7e7361942762b8",
     "files": {
       "specs/garBloqueiaCotacao.spec.js": "c11d9f271dc051f40e92dccb4834f5199608081be3974b07bb23ac6cb5ed2064",
       "cases/garBloqueiaCotacao.json": "5c5e44ee67ab144b87408c128e1cb0e4e44e1a318fa81c50453291818b7241b1"
@@ -105,7 +105,7 @@
   },
   "credAvancaCotacao": {
     "plan": "cred-transicao-cotacao",
-    "entry": "26599f46223dfd202120d9c5925e4063051de0dd600d05ccf71a89ce51a4cf95",
+    "entry": "6d942cd91cadb56a12721010e487f0e8479a070745019c4b207792cf79bf43b0",
     "files": {
       "specs/credAvancaCotacao.spec.js": "8d10bb3e14bb0af2c64a4ea21cef79edbab4e615432361e750130b9641e374ed",
       "cases/credAvancaCotacao.json": "cf8e1e82c50a497ede9579cde97237db58a58488d24c5559099d47a4c5fd0f95"
@@ -113,7 +113,7 @@
   },
   "credBloqueiaCotacao": {
     "plan": "cred-transicao-cotacao",
-    "entry": "3ed67af8fd8e092b34326945dd14df703a6fc27b4c7cf0111902468e9c2df003",
+    "entry": "fdb09eb56f00609358878390957a9d06dc2dd0bb4b31078bf55965e2c97c0872",
     "files": {
       "specs/credBloqueiaCotacao.spec.js": "93b4490d6342123b8e4c68f3ee0b2eff8742a41b8798ae1a82bd0159de595c03",
       "cases/credBloqueiaCotacao.json": "1d9acdf233b4228f7503fc48cead3757e21944c52ccaa7534119d09c16e73c05"
@@ -121,7 +121,7 @@
   },
   "dfiAvancaCotacao": {
     "plan": "dfi-transicao-cotacao",
-    "entry": "90128b54844ec13c8b3081b4c2895af1f04a19d7015a3e4f95721151082fa2d8",
+    "entry": "66a596ac58b6a09cf384a767985de491fe8eaa30a64e79546749e30fc14a8862",
     "files": {
       "specs/dfiAvancaCotacao.spec.js": "efe747eee628b7630094a1fbfb4c7f86533c27b206875b27c080f8c15bff32ab",
       "cases/dfiAvancaCotacao.json": "dfafbc5c8506e82e433842efe945ab25809f40b1ad0b39a81ce13a85967b4744"
@@ -129,7 +129,7 @@
   },
   "dfiBloqueiaCotacao": {
     "plan": "dfi-transicao-cotacao",
-    "entry": "0429d9142cec1bfa9b6deed002b67bf5d7369a636cec7314ec484879648d795a",
+    "entry": "537956e3082c912291d3ac36f11f8527f2b535a461fa0892d59a37a7c55c7307",
     "files": {
       "specs/dfiBloqueiaCotacao.spec.js": "12158cf655e99ce0c7126e194491c2ecf80c2787c689a878bf9af2704db4b501",
       "cases/dfiBloqueiaCotacao.json": "85e8b513e4124de58afc7a31e92b2b1a16c9a65eb88edf707e632bf7e7e5f921"
@@ -137,7 +137,7 @@
   },
   "viAvancaCotacao": {
     "plan": "vi-transicao-cotacao",
-    "entry": "805228c67114d089dbe762ff607123dc528477b926cf81c461aeca3405ed6dcb",
+    "entry": "a16cf3c2e052ca9203bc5c9ae222a58913ca693f7ab0ee03f15ea89c341f8d5f",
     "files": {
       "specs/viAvancaCotacao.spec.js": "afb21b31039cb0ff405439ca14dbd20cf92df50134b522f1197885638bff0b73",
       "cases/viAvancaCotacao.json": "5b91adaf365769c96331d17b03ae31764dc8fe8e8f5d022d3caddc0eccbfa7ed"
@@ -145,7 +145,7 @@
   },
   "viBloqueiaCotacao": {
     "plan": "vi-transicao-cotacao",
-    "entry": "8c6698474542f971cc254e1f3f892fefac0eba223a2b3efe611b9686853fb81b",
+    "entry": "90ad78363b16f194ba4968a0511ce277431c43157aeea9ea8d1f18c7bee19bad",
     "files": {
       "specs/viBloqueiaCotacao.spec.js": "6b3cf5d46687c9cd855b3d4a0d7ef31e827e61913b3f1d8bccba6719a4716c92",
       "cases/viBloqueiaCotacao.json": "5aac55f4c952b48f8cb098c519885feeb0aee2eaf8a2594c09a868598b406a2d"
@@ -153,7 +153,7 @@
   },
   "fiaAvancaCotacao": {
     "plan": "fia-transicao-cotacao",
-    "entry": "b8ed69ba4b210544925feea5a3f0b5cd4f4bfd3188e25dcf6e3f19faa0053dc4",
+    "entry": "68f4e90d30702b4517805dd4bcbe07b76e96b922eadbedcd2f81a1ddb295e26c",
     "files": {
       "specs/fiaAvancaCotacao.spec.js": "ff3ddc8e14d7150373bb7d1864ff5f293db0c0673eecea43374d06353f605a9b",
       "cases/fiaAvancaCotacao.json": "a8feea99dba50762eac6fe5ac2024a159986ff502e442b0086f4241d37ef2d9d"
@@ -161,7 +161,7 @@
   },
   "dnoAvancaCotacao": {
     "plan": "dno-transicao-cotacao",
-    "entry": "f6d87ae2a9e57a1a9b57a38c0abce5aef0653e8f53aeb8d663832f7d1fc87cd6",
+    "entry": "b6b4cdea000a725b7d54c6911012c8f5ceaed819fdd09cae1cd666bf6a067a04",
     "files": {
       "specs/dnoAvancaCotacao.spec.js": "95ed56bf32043b4996623d1b62eca615c1fe3f4627c4d537edb27d91712560bf",
       "cases/dnoAvancaCotacao.json": "a9aa4f444550378ae6d87b8bbad986e08fdc2bc15a4d3070764235837d84232c"
@@ -169,7 +169,7 @@
   },
   "enoAvancaCotacao": {
     "plan": "eno-transicao-cotacao",
-    "entry": "ff4bb24c454f9cdcdbe2e0b35115659587a240023565607d5a755e80e001b95c",
+    "entry": "acde09e5a7e4b467c32e4e5c2872ccc738bc9e6c9fe9113776f13303e7e4175d",
     "files": {
       "specs/enoAvancaCotacao.spec.js": "c6b100db41b1924164131ad2ec32aa95c518764df7cfac0a397884e54c63713f",
       "cases/enoAvancaCotacao.json": "8e73e28cfbcd68c51ada6bb96e0433fbcbc4b450a41906d2eb81585fc9c51f3c"
@@ -177,7 +177,7 @@
   },
   "cybAvancaCotacao": {
     "plan": "cyb-transicao-cotacao",
-    "entry": "d2dac5bc570c0b36ec09ab091aeb48e5c387d69c8b967b3fd2a00dc3b6ad9c9e",
+    "entry": "2ef2c035e0009330001b6ee27fcff2fab5fcb4eb78dc26069073a7e18128938c",
     "files": {
       "specs/cybAvancaCotacao.spec.js": "9ae3ad86f4cf48ecc758875d1f0edb3b4bfc521bec190a07bde94fd369dd663e",
       "cases/cybAvancaCotacao.json": "c6a9a9ba5f73afd9536d78843f2ba46828e123bf18fb9dba6ea4b97a42f3a139"
@@ -185,7 +185,7 @@
   },
   "fraAvancaCotacao": {
     "plan": "fra-transicao-cotacao",
-    "entry": "2088c5de63c8dab2cb312e43298002f0c290c59fb02cd7778aafb98397ed7036",
+    "entry": "45934a1d63ccc3dfff51dfe01dbd11d27e011d89f02e22c5b3e8e5f30f8cb9fb",
     "files": {
       "specs/fraAvancaCotacao.spec.js": "69b71af1940245f8272d244b49ae8b1c59abebfcab1ea76f1e2dd64845d2fd72",
       "cases/fraAvancaCotacao.json": "d10278cebb92888fbdff919d05b365337e0ae4b765bd4913fbf3bcfd2e8e052a"
@@ -193,7 +193,7 @@
   },
   "rcAvancaCotacao": {
     "plan": "rc-transicao-cotacao",
-    "entry": "5a5afa74ac60492ab0389f1cc982b1b41ea7a500d4dd01653c1b7a0966902ecf",
+    "entry": "6835df888da022debc72fc5e6e947497b4224dad10fa29e5dbc65833996fdc24",
     "files": {
       "specs/rcAvancaCotacao.spec.js": "97a1411704e637f39998027752cd35f78a60f0e7a06ee89e1603f30dc7ed420a",
       "cases/rcAvancaCotacao.json": "a4e0f727826f10f77929e61e292563e558a550040aa6d71bf90ea32d5da5b361"
@@ -201,7 +201,7 @@
   },
   "ambAvancaCotacao": {
     "plan": "amb-transicao-cotacao",
-    "entry": "4793bf4e736cde46437f41d17a8dc2994b034dcc6bd3295fdaefc004180c2962",
+    "entry": "e62732faa71e97218bbb233de8cff206e2cc7ad081d9917e431d916802714274",
     "files": {
       "specs/ambAvancaCotacao.spec.js": "734f6f88904f0158ed90557a1fdb3a06b2f0edc092fa8a5dc433bcce2294a1e3",
       "cases/ambAvancaCotacao.json": "7d76cfe1a9bfc069c0f3c09911aa08289e33eace9ea10762b24f4fba7f22e644"
@@ -209,7 +209,7 @@
   },
   "patrAvancaCotacao": {
     "plan": "patr-transicao-cotacao",
-    "entry": "b4c4bbe2303495453a1e26451b8685ed8509f8053a4784fa7eab754232e78dd8",
+    "entry": "896849da4f9aa308247be33a694fa843ea0bd2a948eecf2753987ab3a63b9b10",
     "files": {
       "specs/patrAvancaCotacao.spec.js": "6b6ec954a4973886beb899451b9a0e4a38020979e3f96aa18cd51fa6b042a61f",
       "cases/patrAvancaCotacao.json": "5e516e9b10202b1bd3a96a9094cdb9ab8bb5f8d50dde02e451267f7ecd7c0489"
@@ -217,7 +217,7 @@
   },
   "penrAvancaCotacao": {
     "plan": "penr-transicao-cotacao",
-    "entry": "670ac086091ff3b2c7ee1328f0f360e876cb11e3786cf30c9512d0475a94c8ef",
+    "entry": "1e8e9d0416532dc58e18946b01f8072154f6df0b8985c9b2af305e74745bd06d",
     "files": {
       "specs/penrAvancaCotacao.spec.js": "20a627de9244c586bd74026a397e823c88e237d9180c3508ce3da2f6b82feeed",
       "cases/penrAvancaCotacao.json": "2e0826dc3eb74592ad88ef08f66f23e84d99d005f5be833edd8bf25f061d0b96"
@@ -225,7 +225,7 @@
   },
   "empAvancaCotacao": {
     "plan": "emp-transicao-cotacao",
-    "entry": "ddc6e736d10c0b4c1cb60abba681d27ddb7efb2d0224067b37f1014d9f379261",
+    "entry": "1d0bea4be0009e8d24ad04422861edc840eba875e7cb9ea0241e3c36f1dd981d",
     "files": {
       "specs/empAvancaCotacao.spec.js": "7b4867f8abc35196e5b867506004ea9e4a481cd1e5aa013885398779b2d8e4ae",
       "cases/empAvancaCotacao.json": "35a4c2c4fbc383bab0a21f5b19615888411af1175c5f944db92146dab6ba0de2"
@@ -233,7 +233,7 @@
   },
   "patAvancaCotacao": {
     "plan": "pat-transicao-cotacao",
-    "entry": "dc2cf673d334aa35230077b61a637020b7ac6fefc7a46decf74249a668e5c1bf",
+    "entry": "e809c6d50944af9c538e0e038b4ec0bff87d0b0a5460b6b0ee8487435dafa1c2",
     "files": {
       "specs/patAvancaCotacao.spec.js": "74df5506fbcfc864aa3bcdf7a6624c070d1294e0d43c3b9199b65efabe1d7853",
       "cases/patAvancaCotacao.json": "317994ac522f8029c8d4a2bf45cb0207d8c5b1c3ba679f6ca7b13b4ba567899d"
@@ -241,7 +241,7 @@
   },
   "fiaBloqueiaCotacao": {
     "plan": "fia-transicao-cotacao",
-    "entry": "07038719e0ea8e30ce8157a1db640646063114135ec751a293fe11a886a2131b",
+    "entry": "cb67b144b11b1a6b22da31add7d7d43391d47d7174b7cc79c52752e9de55f727",
     "files": {
       "specs/fiaBloqueiaCotacao.spec.js": "6dd38da947653f1642742e38323399a81ec966519e47504aceafcc6f9212637d",
       "cases/fiaBloqueiaCotacao.json": "65a3b73b289a8e56c146b55ede96a8302607a38cbd647ad471062d7949a1b695"
@@ -249,7 +249,7 @@
   },
   "patrBloqueiaCotacao": {
     "plan": "patr-transicao-cotacao",
-    "entry": "2bde464e5f8e8112277bbff24764ead068ba59e0126757e966c53d65e1f243c6",
+    "entry": "83104b13586b20dcea2cdd101a6ed61208796e24fa5dea1130b43e7e9e41529e",
     "files": {
       "specs/patrBloqueiaCotacao.spec.js": "83997a1a17cea25f286b52f6024fc149263dcbd50167ee723d42acab1d63721f",
       "cases/patrBloqueiaCotacao.json": "c43f8a38c9a7980f557bb7728c87245efa412ed90d2be32083ac5bec1889d7db"
@@ -257,7 +257,7 @@
   },
   "penrBloqueiaCotacao": {
     "plan": "penr-transicao-cotacao",
-    "entry": "aa5cbb5225b2e541635def00dd0e445d4edf6025d1121ebf3c76f85c599bca0f",
+    "entry": "b212eded96f37067e8c8b88984b8e2ae0cebf0dcfe0d0ae84fbfa38801c03089",
     "files": {
       "specs/penrBloqueiaCotacao.spec.js": "fea15075de50f4a1167f34c43d7dfdea0047adba5aa08783bb9f53a74316500a",
       "cases/penrBloqueiaCotacao.json": "b31ec711053a050014bce45ef30192c2ccb296d8a87e4764c1c36002f0457394"
@@ -265,7 +265,7 @@
   },
   "vgAvancaProposta": {
     "plan": "vg-transicao-proposta",
-    "entry": "9eb4dd7d4cfe4747560fbfcc2dc3e118b24399293342d3d9b4100b16d72d349c",
+    "entry": "28704707768eb24d62ddf8c665eddbeed190408d9b00894308a48f81239dccc3",
     "files": {
       "specs/vgAvancaProposta.spec.js": "5208afd388a89610721db75cd00452482d5a98edb8b261aeca29a58eb2c8e8e1",
       "cases/vgAvancaProposta.json": "c88447492a5a3df22fccba57e047439ae815143ac96a08b268bb4e7f76aaad61"
@@ -273,7 +273,7 @@
   },
   "garAvancaProposta": {
     "plan": "gar-transicao-proposta",
-    "entry": "b636571c8990f473919f76cc7f0853c9ced99ebae727f48ae4b19f1262949b2d",
+    "entry": "a8366a3c0eaa095786f6f9b5c2d1f6a6811275c553a1d7a32d3a4d795a800e4d",
     "files": {
       "specs/garAvancaProposta.spec.js": "a4006f3a0f121ae6b6e04339d4afaef9aab47302f4051e1c2bccab5e16c51d2d",
       "cases/garAvancaProposta.json": "e1d378fb9bc50df64aeadea27ccfca1f957872484ac96d5960e8392ec3161d89"
@@ -281,7 +281,7 @@
   },
   "fiaAvancaProposta": {
     "plan": "fia-transicao-proposta",
-    "entry": "7f0c456c437a874ac7a13519a864f3c8a710d9198f75508f36c9aaa04f260baa",
+    "entry": "9df5e142821db40aacef5236316adbaf4548165e7c725b9f7a0708ef2a5350d1",
     "files": {
       "specs/fiaAvancaProposta.spec.js": "c9618dce0d02bf7048896121293503bd30ce0fe0bba57b0bcc0e651047ff9f41",
       "cases/fiaAvancaProposta.json": "a64741ac6b1221a91ca7ec92a468b8cb7a7feabbeba67514c2e4d05cbd0fe874"
@@ -289,7 +289,7 @@
   },
   "credAvancaProposta": {
     "plan": "cred-transicao-proposta",
-    "entry": "f241e09f4e7a7764806d66173481baea1e42b37cef8e49cb511f1fa8b71dbe4b",
+    "entry": "d89f655e8b1b4eb74f61e4b5fde8244008916b9d0fe66b6022e029f484f29497",
     "files": {
       "specs/credAvancaProposta.spec.js": "65a018db2eb1e332e36f4b983566b1af86d8c08bbc80d84203c5bb0d0b5f9691",
       "cases/credAvancaProposta.json": "89cfd072f7e98db4f15b03a77f52ea8c42cebb3c37f27308afbe4144010ac129"
@@ -297,7 +297,7 @@
   },
   "dfiAvancaProposta": {
     "plan": "dfi-transicao-proposta",
-    "entry": "456b4b7ad5ab39b5a270a8bc79f9ec116cf37c43bc02a95ddbfa7750b48ddbf9",
+    "entry": "13d8b96236b506b5237a93f6465adf202b260ebf9c441019dd84e38a68ebce97",
     "files": {
       "specs/dfiAvancaProposta.spec.js": "bec87df41418a75ec18d6b590f97f249eb0fc5f61f35777ca78701e4f2278f38",
       "cases/dfiAvancaProposta.json": "b98f3c87c8c0684fb0a9601010caa1c59d3e6b723df4ca73e1812d8838e56f83"
@@ -305,7 +305,7 @@
   },
   "viAvancaProposta": {
     "plan": "vi-transicao-proposta",
-    "entry": "1e71c74887ec00fbeaf5621fe94f4938fcebf3cd7654cd0a3a72a3aa70f0fb5a",
+    "entry": "4e7ef3642a84d31911f3bfbdcbe30058809d248455562a9e8391078e7d12d8a0",
     "files": {
       "specs/viAvancaProposta.spec.js": "f770fb4ceb187f0857ec03b30fef8a1bb163a9c396070364114e0bf889c4196e",
       "cases/viAvancaProposta.json": "fa3c3241edc9734793381ae85d9074e3b3a0118f0c4e8cc3552b0450106f619d"
@@ -313,7 +313,7 @@
   },
   "dnoAvancaProposta": {
     "plan": "dno-transicao-proposta",
-    "entry": "8f90af92266ff4d5ef410d765de0d0c9bc0882b7d46f583a04744c4cd326a84b",
+    "entry": "f17aae79282dc5a41e27ba0b1bf3b90e4b571374566feee06605dfdbbd4b9291",
     "files": {
       "specs/dnoAvancaProposta.spec.js": "592e1f13a0a2bf829c470ddb7aaa3086cd5439929036003213ea8567568b6dc3",
       "cases/dnoAvancaProposta.json": "29d050d060b49cf0bb8f251d9cb5daedd2e6208f1cf32305b12dafdcc77ab51a"
@@ -321,7 +321,7 @@
   },
   "enoAvancaProposta": {
     "plan": "eno-transicao-proposta",
-    "entry": "cc81817af13a6bca1543e80e46757b3dd07fff2945850e497b937d2dafac7baf",
+    "entry": "b88edb79c505d206cff865c877fe6fbe17a49187ea1965e4111ea64e2b8fb8af",
     "files": {
       "specs/enoAvancaProposta.spec.js": "54fb88ac105c53cbf6b9c0c37b6696476e81bbacfad8ad349c7f380236eb601c",
       "cases/enoAvancaProposta.json": "152851930afe40c07d14694a5d2db6ea26b71688356eaae75c7fa2b896498d28"
@@ -329,7 +329,7 @@
   },
   "cybAvancaProposta": {
     "plan": "cyb-transicao-proposta",
-    "entry": "14f05951ea2c29800c1eed5fee89511af3b9ebccbe583965bbd51b81c43819f0",
+    "entry": "234f4a5c8f8a6a87a46acdb0114800aa541254a4abf4989f3727d5a2cc84227b",
     "files": {
       "specs/cybAvancaProposta.spec.js": "54c8b56546dd65b88b151c924405d696dfc2ea9883d08376c8c24822bfcde4b8",
       "cases/cybAvancaProposta.json": "f4a6500ec102462972aa5f6f2944a5aa2f8292a776eac631d61235b3308a5250"
@@ -337,7 +337,7 @@
   },
   "fraAvancaProposta": {
     "plan": "fra-transicao-proposta",
-    "entry": "d358035bd82c3c76db471c1b271761e0fbca87d6b7bb6c6b7bbd4224f0163408",
+    "entry": "c0e8e246874754d44c606ca31e1d9dc0958168423bf872bceed5e3fbd72df772",
     "files": {
       "specs/fraAvancaProposta.spec.js": "5d999fc473ee85070b6605ef1366febcd7fbc6ab2810877940d6de23930b1185",
       "cases/fraAvancaProposta.json": "8242af31e021925a7ce249e9d14d0f31058f5b51fb4e70a58782fa3facd998a5"
@@ -345,7 +345,7 @@
   },
   "rcAvancaProposta": {
     "plan": "rc-transicao-proposta",
-    "entry": "db0a73e425c6706d176dcf2fc1dd0c12d76f455cfeae6ae0cef80f1f766ffc02",
+    "entry": "395c61808ee894bf93f57369a43b6dd56f0d601173c0c537281364bff3c5e936",
     "files": {
       "specs/rcAvancaProposta.spec.js": "ec10f8a7f8b64218f1fdf5b59716845ca953a5c179500d31bc0e75d321c1d2ce",
       "cases/rcAvancaProposta.json": "c0dadf12fc551b6f75366e9405af9e1ac218e61c951600ec135a611dcfc10d6a"
@@ -353,7 +353,7 @@
   },
   "ambAvancaProposta": {
     "plan": "amb-transicao-proposta",
-    "entry": "8664f7fe2ecae8a2ecbe867155e71a7d32f331c326fd12b28eee4d605c77ef90",
+    "entry": "11242bf6988be6473c6bd4782968f9488bb17c0b3b8dec80c746821ce2cab210",
     "files": {
       "specs/ambAvancaProposta.spec.js": "00e742ede7a1029877fb31381e5ef5e2ed5b5ef9884478d30a0d8abac1b8f5fa",
       "cases/ambAvancaProposta.json": "48dc17cb4a20e6c7b8f6c3ed39c624921814da2193053713bb56664915ecfb09"
@@ -361,7 +361,7 @@
   },
   "patrAvancaProposta": {
     "plan": "patr-transicao-proposta",
-    "entry": "c87e0ddb363411f0ba57d8676df35f1df3f3e0077328de540a4a6ed2d515b0cd",
+    "entry": "98ae5be1e054f5705c5fa7c1214c84cf710acd782c399160ab487b7561e1cf74",
     "files": {
       "specs/patrAvancaProposta.spec.js": "c604a2dd262fbf9bc1fb1c6f21ba5bdc5f861cc45dc18bc6756257eb61498ad2",
       "cases/patrAvancaProposta.json": "39b3a0dfee728e34ffa29f1d19a15d6daf1c8952d979c08ee1f41437c2d7568d"
@@ -369,7 +369,7 @@
   },
   "penrAvancaProposta": {
     "plan": "penr-transicao-proposta",
-    "entry": "dafdb9d898620c4e9d1ee79f7461c393c55ecf1d0f771325818d0182c597c216",
+    "entry": "8749dd1b49fd8ccb674ce9f6bc16465e07149d6b21fb5b4dc8fca95fb1ba631c",
     "files": {
       "specs/penrAvancaProposta.spec.js": "a1a3c9b4c35b596c9f157ebbb77e9aefa7124b3432e7978a6757ec83b0913c05",
       "cases/penrAvancaProposta.json": "949a35d7e2ff91d58def2c05669eae75449700e2d193fec1793bf952f7c4ca24"
@@ -377,7 +377,7 @@
   },
   "empAvancaProposta": {
     "plan": "emp-transicao-proposta",
-    "entry": "1525dc1f3bf7a5f05360577b7389b877122ad7a767b0aa248688ee0aef1ff27b",
+    "entry": "14af351ba9ffebaa5dcf0706ac4dc301e9551e9e903de13fbc41cb18eb541b3a",
     "files": {
       "specs/empAvancaProposta.spec.js": "75fb5ece3171fae1f1a82642915ce59b9a424f333e3627ebfcf9fe369b068e15",
       "cases/empAvancaProposta.json": "c8a9f507561807e2a432cd094f28dd5bfb33262b71f902b9c1b94c9b39734387"
@@ -385,7 +385,7 @@
   },
   "patAvancaProposta": {
     "plan": "pat-transicao-proposta",
-    "entry": "fcc5349d615c2dac6f24539807915d167cd04df4f3b6e1b80ade43f89aa8b49b",
+    "entry": "632ccb18e26822fbf7ba49fc1fd22ccfb0e23687234278057b4848e2dca9b103",
     "files": {
       "specs/patAvancaProposta.spec.js": "9f557a159f7eb66f542075bd0ec33a304cad13930bfb27f797a4108d5e22caca",
       "cases/patAvancaProposta.json": "acfdad43d565960878ab27adacf3a33e658bd989d008b4069b39d7654a8baac7"
@@ -393,7 +393,7 @@
   },
   "vgAvancaApolice": {
     "plan": "vg-transicao-apolice",
-    "entry": "60d8927060ec7d3f4ce62edf96784e740d37c4b7d6473744cc5bf34d13dae803",
+    "entry": "6a61afe880d3924d72720a0b9d5feb72deb759846dbedf14a002ede22157d8af",
     "files": {
       "specs/vgAvancaApolice.spec.js": "3ff34e333a3bd91bd3fc87b68355bd0936e3e4b8c39cb130f0e5c474350687db",
       "cases/vgAvancaApolice.json": "7bd5cc0173754c2f9cd78d46d33da0632417da1d92247d9e58373bc6f556bd9a"
@@ -401,7 +401,7 @@
   },
   "vgBloqueiaApolice": {
     "plan": "vg-transicao-apolice",
-    "entry": "99afd615b8a6c0bcb30ee3539590bee33cbf5841ea2c274bf80c16f13ad388b8",
+    "entry": "b7da53d1f8d1153aced6fd515005a2d66506918dc526facf680e4c26252e99e5",
     "files": {
       "specs/vgBloqueiaApolice.spec.js": "d94207ae1616bf018210d3471cd14bca45523661fe2ad4d7938b029545af6590",
       "cases/vgBloqueiaApolice.json": "f3545f593b16f031d297da0072db791607acda521ab200314ccb18c907214e9a"
@@ -409,7 +409,7 @@
   },
   "garAvancaApolice": {
     "plan": "gar-transicao-apolice",
-    "entry": "385198b3339d7384015ee32ce25167316c737fbc4fae717412a6a02fb91483b8",
+    "entry": "5d89059b235e024f25cd91eca7888043f76c100f3e3945853416e4d9e7881129",
     "files": {
       "specs/garAvancaApolice.spec.js": "1a814ab0045e183b7fca642ae6cab4ae7a55c6b99741fa4163b6a28654976ece",
       "cases/garAvancaApolice.json": "e115eb9143467a488c97bb5a76e4f35c40ecf0e9dd867aa90e996b6e585014d1"
@@ -417,7 +417,7 @@
   },
   "garBloqueiaApolice": {
     "plan": "gar-transicao-apolice",
-    "entry": "dbb62e5a904f56db2902906db9b230455543cc9ab03be29a27b263fa5f7f5ac5",
+    "entry": "26f3b62d59d0977585a1486c1b1fdbd5319b18461f0281b22c2d2d1072b57f9a",
     "files": {
       "specs/garBloqueiaApolice.spec.js": "28f68c6c10881702d067fcc3eb9e33f3cee219ec4dc487677d4afa0455dca8bd",
       "cases/garBloqueiaApolice.json": "495eb1fa3040404fd7555d768134a0d1193584c34f374019952ef1213070df45"
@@ -425,7 +425,7 @@
   },
   "fiaAvancaApolice": {
     "plan": "fia-transicao-apolice",
-    "entry": "3bf6046d4de67d575c9c82e346c3417617db543494b7bfb13fcc6db6dd09b2b9",
+    "entry": "51a4771ae62b22f894efb008fe969ced0be9313ffeabed8d308ff7b2047c4d44",
     "files": {
       "specs/fiaAvancaApolice.spec.js": "65e46254507a0e1151370d2c35a2d880d4d3cfb047271f2fecf895186639e6cf",
       "cases/fiaAvancaApolice.json": "a6621b289b7bf8c3c70bf07fa0d313af23437801ebed64e3c5b10839e26448bb"
@@ -433,7 +433,7 @@
   },
   "fiaBloqueiaApolice": {
     "plan": "fia-transicao-apolice",
-    "entry": "a43a64ca3b07a10fa69e37d58747c27bf54ff950bb683643a528e9365ba5a2e0",
+    "entry": "8d7ea67e5719f647fc3b01e3ee6e321edd7959ffb24815f7681685e5e556a986",
     "files": {
       "specs/fiaBloqueiaApolice.spec.js": "59c21dbc726da77e5afd7551e6d1445e51686f47ac4306ab9cf1751fcf218946",
       "cases/fiaBloqueiaApolice.json": "5a5ad8818fa52310c818d3f85f9b8c8c2f196bc59347feeee23fdb3e45b4201d"
@@ -441,7 +441,7 @@
   },
   "credAvancaApolice": {
     "plan": "cred-transicao-apolice",
-    "entry": "60e5848ffbda1951e4609717929f15481befc49d7d399b922c93255919ae1ee3",
+    "entry": "1b0134fb46aed19d4afa820f1257fdf0adf53215610098eea221ba98a3149bd0",
     "files": {
       "specs/credAvancaApolice.spec.js": "2f9428023d5098a540a5489ecf12dfe9a17dc162b5886f547a7c22c5b7839556",
       "cases/credAvancaApolice.json": "25f745eb09f78fc8af0362f8508bf4e95606c77de7df7fdadd2d69b1459801ee"
@@ -449,7 +449,7 @@
   },
   "credBloqueiaApolice": {
     "plan": "cred-transicao-apolice",
-    "entry": "77dd573f7932f7ab1f8b3715666384fbf9972739b274f3e9b930a987502ac696",
+    "entry": "685d48c8bab3fa6cbb163f588ab89a49a244e0d2d667ca81f4ecc6af640d19f6",
     "files": {
       "specs/credBloqueiaApolice.spec.js": "c27fd69615842bce65ba31d298a0921368341072307a6d8f40b06a83c79688bc",
       "cases/credBloqueiaApolice.json": "6986135651695f6b8d8d0986774306dd71818778b03bba49b970a592485e685a"
@@ -457,7 +457,7 @@
   },
   "dfiAvancaApolice": {
     "plan": "dfi-transicao-apolice",
-    "entry": "79b1631dc0bdf9876e9d3fb68017fcc68da6774137cf563304e1581862565b75",
+    "entry": "465832e48d5ef570df02690fdf2740e3a97cdf6423629f7ea541f52f9aa519e6",
     "files": {
       "specs/dfiAvancaApolice.spec.js": "8f79c2352e392ce299965d1734466ca25f5690db0e9aede9604cdcc4615937c6",
       "cases/dfiAvancaApolice.json": "71adb54b3981c6399b94caaf018d7cf67f01566fa9e8a599ac82db83ba20b80f"
@@ -465,7 +465,7 @@
   },
   "dfiBloqueiaApolice": {
     "plan": "dfi-transicao-apolice",
-    "entry": "c0950dac5def91323b56dc8f992222f4f2919be3682390b785f41dbd04d81244",
+    "entry": "0af2cebafa3382aca1fd22a505ad94148e0f6d9f1a807e9ab8ce13a29323c1ec",
     "files": {
       "specs/dfiBloqueiaApolice.spec.js": "8e91a058031ab9390c3d127cf3a9f449cc3fbad7d7cf077b41065a8b0faf292d",
       "cases/dfiBloqueiaApolice.json": "f74e95765b288062e5aa36adf78d81805a83608acea79f398f89662c88006d05"
@@ -473,7 +473,7 @@
   },
   "viAvancaApolice": {
     "plan": "vi-transicao-apolice",
-    "entry": "7a64665075e98dcc74d7bda92fa0ec24c6f7e90fa555fef289abe5fff1e10f94",
+    "entry": "5fdd10c08274f0d878e0a021e59e06605b9d0bb584898de331276d0b6fc5c312",
     "files": {
       "specs/viAvancaApolice.spec.js": "271b5497aa5ee434d0ffa0f334fd7a188aaff1a61934f64b165329878bca539b",
       "cases/viAvancaApolice.json": "4a802163f2252be39cc1d96ceaf700533625e50a6324cb66a4e8d2f74bec5224"
@@ -481,7 +481,7 @@
   },
   "viBloqueiaApolice": {
     "plan": "vi-transicao-apolice",
-    "entry": "f6ea81a7f8c3171a1450b266e4dc3c9023928f07ebd797b41da22ca9767e28bd",
+    "entry": "fd764fa6014b3e9825bf1519a4dc8bc0f11133f2e1db33c83f67d1559bc7193f",
     "files": {
       "specs/viBloqueiaApolice.spec.js": "92b06594837ba5cdc1290d97e97505aae9e9cb317885c726f813820d497f84d4",
       "cases/viBloqueiaApolice.json": "af6462bb2a14bdcea503206f0d41b6aff16000c853636ffa33e5e21ac991dc37"
@@ -489,7 +489,7 @@
   },
   "dnoAvancaApolice": {
     "plan": "dno-transicao-apolice",
-    "entry": "8fca4b0986e31ad2ee13181d84887d8be7195d0763af67e83539de84d19ce195",
+    "entry": "dbe332537385318f9ef76c86c7534d5b2563bde6697ecac93e54ddbfd2c3542a",
     "files": {
       "specs/dnoAvancaApolice.spec.js": "133f2e53a69b1fe61fbb3048515e9c69b625fd07d33a3ac6bb979503c17c0b4b",
       "cases/dnoAvancaApolice.json": "611e78bdd0d2d3aac217d40410c91baaac4bbb7cb82c59dd062666783a8cc45c"
@@ -497,7 +497,7 @@
   },
   "dnoBloqueiaApolice": {
     "plan": "dno-transicao-apolice",
-    "entry": "3ab08651b7eb1c65762693aebfc9664c2a1d2ccf787be0e73d881680e97e8e27",
+    "entry": "2102d3c04190266c8bc3302f361637663c5d73edb1ad0bd374762d4228f0ebbd",
     "files": {
       "specs/dnoBloqueiaApolice.spec.js": "093440e9e5393a959a4ee18f2ba0326cb85f98b85051f212367e3209df6569ea",
       "cases/dnoBloqueiaApolice.json": "c73dddba2bc67e7459c3a78519010d658c05a8d0de163f610ef1bc7897bcb49d"
@@ -505,7 +505,7 @@
   },
   "enoAvancaApolice": {
     "plan": "eno-transicao-apolice",
-    "entry": "1c2c3641ebb814136291d59c0be2d8a130b38830e0797e529e3dfa1127b6e6b7",
+    "entry": "e8a5b54fdf26e547440ba18d63eb9d85d4e09d520f46f1dc311566ae83ebc554",
     "files": {
       "specs/enoAvancaApolice.spec.js": "b163ac1a4084987e5653058394232638650e98c945644dcaab1a252d271f1436",
       "cases/enoAvancaApolice.json": "ad8a674464963953287fb762a3c7296f81f43b7a5c2615f313b4ad2dc19cd03f"
@@ -513,7 +513,7 @@
   },
   "enoBloqueiaApolice": {
     "plan": "eno-transicao-apolice",
-    "entry": "26ac871bb9baf365532103830e0968a71fd9624930c0f2091e3abe2bbf62b6ff",
+    "entry": "8b4ef63198d79323b5915ad04882b28a019fe5103ea7f5bc9ebc788a4a67f975",
     "files": {
       "specs/enoBloqueiaApolice.spec.js": "008bfa66688cbc9e2ce7693c6199b33c06892318c6b318dfdd0eae47f44cfe96",
       "cases/enoBloqueiaApolice.json": "20c01a995dce02baa63867466be58e1346b7f08af7303ae454732de3272468ba"
@@ -521,7 +521,7 @@
   },
   "cybAvancaApolice": {
     "plan": "cyb-transicao-apolice",
-    "entry": "966d4b39f716ed03eccb27ef3da1a9adc2d72b23654a217b5a515dc1a5ef3f53",
+    "entry": "44044f0667d8a27958e9d1199b0f0fba03c152f3d5b77a54448c298ad1e3f561",
     "files": {
       "specs/cybAvancaApolice.spec.js": "a9ce2fa6d6b0fe749e59ea095cf5117c090a37e1d718818a122b4d6f39dc9095",
       "cases/cybAvancaApolice.json": "22398dbce30bdd3030ac69bed2729edd15978d328ef976f85be0ecb73b764cff"
@@ -529,7 +529,7 @@
   },
   "cybBloqueiaApolice": {
     "plan": "cyb-transicao-apolice",
-    "entry": "feeb6df4544c94e7e2504a9a78e9559f3076c6d8ce47aeb6efe3845600d472d7",
+    "entry": "a00efef462e11acaad60d893ba098a4093c4aa1e1ac108a460dc198fe74915de",
     "files": {
       "specs/cybBloqueiaApolice.spec.js": "3eceedea80e6d9e33d4614389f60704b11ea2f283a5a933ac44670324c9f0cc3",
       "cases/cybBloqueiaApolice.json": "694c986ae3687253c24bd773a9b242efed1f1079e694d11d23de8567f2480870"
@@ -537,7 +537,7 @@
   },
   "fraAvancaApolice": {
     "plan": "fra-transicao-apolice",
-    "entry": "009afb8b960871a0b4e886f5fcdaa0d829d34022ed971d269e58007e33986cea",
+    "entry": "722edbb583ced346837c951947b2b36e5aa81503c0a39ab82ae29ec22335d864",
     "files": {
       "specs/fraAvancaApolice.spec.js": "2234151c856f741d23b86b117c5d408e08e2018cb90962e3c4ab37e1a3182556",
       "cases/fraAvancaApolice.json": "737d0fca61ca4c2ada5ad716cea9694b29c4c4aa2db85d375d6fc8337202a6d2"
@@ -545,7 +545,7 @@
   },
   "fraBloqueiaApolice": {
     "plan": "fra-transicao-apolice",
-    "entry": "0c680d2b527c46fa89a434409f24dbe70002e0bf3fb2cd3739d2e336ef3080c5",
+    "entry": "07d1c6ffc9fa5ca853a594c1901128d6cd3bb482278a32f2bdd4b55089eb099d",
     "files": {
       "specs/fraBloqueiaApolice.spec.js": "5f4039aca59d5307b4fa9b78058b342456ba88321f8e29f9aea498afd5e1157b",
       "cases/fraBloqueiaApolice.json": "36acbb7faf26c7adc447b8b9bb1581b198c4b18dc1d1b2469f5c8504e3033d09"
@@ -553,7 +553,7 @@
   },
   "rcAvancaApolice": {
     "plan": "rc-transicao-apolice",
-    "entry": "d8a799eb57a66f3ae9a48e8654972e8ffa65fd98a4878c2e895c7285d73e961f",
+    "entry": "bbddb84c2ce987256412d4574210edadd048a20bcc2c5a070309730a1a44e5c1",
     "files": {
       "specs/rcAvancaApolice.spec.js": "429d69c63ee0a6366e344dc5114e1aa711277900ad7d6e4cf02ed00ff4c8a2e7",
       "cases/rcAvancaApolice.json": "40e7cf3c81a0fc2a3261e64cf4e40dd718c6526e0d2f691f311934b163eb8c57"
@@ -561,7 +561,7 @@
   },
   "rcBloqueiaApolice": {
     "plan": "rc-transicao-apolice",
-    "entry": "082fcc11698083d90e47fbdba7dd103dbbb1c42331f646d3bf7b4c62201a07f1",
+    "entry": "cbc5a9cf563ac813c593650b93760b76caa825d8e817d9b2d8b07fd13657f88c",
     "files": {
       "specs/rcBloqueiaApolice.spec.js": "567b5316b40c7405e6602fd0fd4dce23958745a9d0b7ced87c52367b4465b04a",
       "cases/rcBloqueiaApolice.json": "dc3cdb0f1e45cd2317624b64ddc6facfcbb4cd7830e5a1fb1c7886c1ebbf8f59"
@@ -569,7 +569,7 @@
   },
   "ambAvancaApolice": {
     "plan": "amb-transicao-apolice",
-    "entry": "1546d17c0a38596d450c7cf6120b6ce45b3009a0e7465d14827ccd46819b2637",
+    "entry": "211a8abebfed1f27f67f7e1284859beaccf78bcc3262dbf484233261c64f08d3",
     "files": {
       "specs/ambAvancaApolice.spec.js": "3efa3e57b582a2fe4ea5e0e815d9fea00930da512627d8e7ca3c6695b1b11d1d",
       "cases/ambAvancaApolice.json": "e8faef4be92f83c47b0ae02485955fc0539fd508bd66d6a86c2c8539b747a553"
@@ -577,7 +577,7 @@
   },
   "ambBloqueiaApolice": {
     "plan": "amb-transicao-apolice",
-    "entry": "2d2890a468a5ef4f51608fd4e561c6d6a69977f37a913d2a8f20be5ac86bb5c4",
+    "entry": "19dcc2eb7f244e3a37121aeac342200f967452eeb751fa0f147d3fcf85ab6019",
     "files": {
       "specs/ambBloqueiaApolice.spec.js": "dfde050b1a1d6102ebfea701ef5875fed6cf1de14c3f270e52e0f3faea3570fe",
       "cases/ambBloqueiaApolice.json": "84cb5ed284864db941e2c5a91127f9d5936700c3882adf5454b922f748261cd4"
@@ -585,7 +585,7 @@
   },
   "patrAvancaApolice": {
     "plan": "patr-transicao-apolice",
-    "entry": "035a1982c5947889d494bf249f7850a8ffb93aedcd01fe0daae50cdfe929eb69",
+    "entry": "2affd0986f7f662e15602d3ed4dcf53650cee812f050c32cc1c8b3bb92b321a5",
     "files": {
       "specs/patrAvancaApolice.spec.js": "fc592b442b762c8642ce105e64a5c5869b0c940eb5424ba1397913e35099928f",
       "cases/patrAvancaApolice.json": "7484412a62b18f05b54e9725f18d6fddc3f01534733372e56663aa7d9d058dd8"
@@ -593,7 +593,7 @@
   },
   "patrBloqueiaApolice": {
     "plan": "patr-transicao-apolice",
-    "entry": "b82f840aeb5c3550686d9f59148c93ba0f1c0fe4ec76165661af8e372a5f7bd0",
+    "entry": "8a89cdb684264fcf59c581c6394416f7c92b36343cc3d9f860223699cd60780a",
     "files": {
       "specs/patrBloqueiaApolice.spec.js": "dc03fa2ca3ca617c34d2bd3f59ffd144a3fb1151cf7dc7ab15d0b9bdfd530bd9",
       "cases/patrBloqueiaApolice.json": "ecdd0b77fd8365df85dd3860bdb84689894e1ac6a48e022a178a0a9094e8ce18"
@@ -601,7 +601,7 @@
   },
   "penrAvancaApolice": {
     "plan": "penr-transicao-apolice",
-    "entry": "e193738b2a2f1af1971e930dea5f741ef5fae953727e9526e8f7b6829e463507",
+    "entry": "55ce4dcf2d46c80d116553a9050d5a3f30c2a610f20f8fd6d05ca9b34efd59bd",
     "files": {
       "specs/penrAvancaApolice.spec.js": "e8531ed53bdbb84a71af9f371b73fb6682d49d067419774e6133fbdd79ad7126",
       "cases/penrAvancaApolice.json": "069fb90b7a3c3698dcf9082796b393d1d8635d0ccc77eeb8afc64c9c73d43d3c"
@@ -609,7 +609,7 @@
   },
   "penrBloqueiaApolice": {
     "plan": "penr-transicao-apolice",
-    "entry": "64dc823819bb24868b8e3bb4e929fe224ce1cf3ffdba9cc8e1c0365b60f8200a",
+    "entry": "53786dfe79c3c7fa73b1c1ef55e0bf24647071a62891519da0e4ca0904c60ea1",
     "files": {
       "specs/penrBloqueiaApolice.spec.js": "89dd63df07b9cd6619dba1e4eb3c5fb1b02ff24157ac52a8bfd23a86d1f548f4",
       "cases/penrBloqueiaApolice.json": "cede0cd1667e9a8d8e382f4b7fe91e69122bdd39c46fad13758a44a9f0af97a9"
@@ -617,7 +617,7 @@
   },
   "empAvancaApolice": {
     "plan": "emp-transicao-apolice",
-    "entry": "2981c40072c8647bbd1a0bf586ec8acccc4a16c7b78490d2f753276cff9742f2",
+    "entry": "47d10f11a2fe102cf8efac9bac9d72e5f0eee69b4f85bf747b2542fffb0f9355",
     "files": {
       "specs/empAvancaApolice.spec.js": "f59c70f96c399af9c9953c614f3c4c7e2937cd3117d9cb56d3bce7ad1f3422dd",
       "cases/empAvancaApolice.json": "3cb8c2013a0917544c131f7acf8ec43cb46fd68c4f8680bac8d8bdc6b88abebf"
@@ -625,7 +625,7 @@
   },
   "empBloqueiaApolice": {
     "plan": "emp-transicao-apolice",
-    "entry": "a3133d4fe4ee88e7a616930b0519b23e179152ed605923ed3c69c6beb90aa140",
+    "entry": "e4961f5a4760249901a97912522eff15f1cb7c8f45bd82f76bcd2279477762e5",
     "files": {
       "specs/empBloqueiaApolice.spec.js": "27eaf39e49831bcbaf18dc0c76976b9ab7efb097c2cc575fb25479b72417602e",
       "cases/empBloqueiaApolice.json": "098a12db4583e5263f1242d16d07599aa88b3181cbf6649b1d8eb67b98deb769"
@@ -633,7 +633,7 @@
   },
   "patAvancaApolice": {
     "plan": "pat-transicao-apolice",
-    "entry": "90b07025854dd4e8ae5e88f7530f0a098c0f2df9766e5ace95b4a6285a09681a",
+    "entry": "b221991096a60a03211e0fa865a2b9ee3e74834c249f885312d87bea4ebe630c",
     "files": {
       "specs/patAvancaApolice.spec.js": "7008cdec78bf6279165b27546f210a80db4972bc84732debb01c33b946da38ba",
       "cases/patAvancaApolice.json": "948c1d9aab8a4d9e328187672eb0d17fdb8ee865bf7dd3e193d69b5ad34fafb0"
@@ -641,7 +641,7 @@
   },
   "patBloqueiaApolice": {
     "plan": "pat-transicao-apolice",
-    "entry": "53c7dc3632abe3412b5d2c31918a73c34227bfdbe504b0bb6b295fcdf798afd8",
+    "entry": "f4be25e1d38d3efa6328fd369f9ab68a66a3c612c506afd104082e1050f4c891",
     "files": {
       "specs/patBloqueiaApolice.spec.js": "1168e75ff65cf41cf5b7058a38e8c23377f0c779493dc8edc9b5f870f01cb6b1",
       "cases/patBloqueiaApolice.json": "366192a3ceb3353a2aa8b79af982a884c250dfeb4102e722c9ec7a406fb296ba"
@@ -649,7 +649,7 @@
   },
   "dnoGanha": {
     "plan": "dno-transicao-ganha",
-    "entry": "61f8548ad12fc1417a09ce711d28bfceae9ff9ce2d6533eb66ed2ebde9b2968a",
+    "entry": "67a9d424d17167b4f350c65ff1c0a3b1b918f73514f83f54d7b2a74ad942c922",
     "files": {
       "specs/dnoGanha.spec.js": "764c73e63cb9d550feca0c6afe919b96a4d5f1426b18e21802e13db21888ac1c",
       "cases/dnoGanha.json": "0d4f3498d9f9876dc63c35609a5ba0f125ea1c562811deb39fd0a2380306cd0a"
@@ -657,7 +657,7 @@
   },
   "dnoBloqueiaGanha": {
     "plan": "dno-transicao-ganha",
-    "entry": "36ba8374fc4790838b98b795495abc9fe00085944492f60551e390b2c8d8d7a4",
+    "entry": "d8f0bcc2e23467e6d03ba6e13e7b13752e48ba528096eda83a1c6b3dee50b641",
     "files": {
       "specs/dnoBloqueiaGanha.spec.js": "1bda24251edb44b81ba80bec2a32221376744669ee127951d3baa25766e54127",
       "cases/dnoBloqueiaGanha.json": "3103c1bc04f48794ccddcaca3f439ed06cb49e86ff5023ad6eb68b3f17b0741b"
@@ -665,7 +665,7 @@
   },
   "vgGanha": {
     "plan": "vg-transicao-ganha",
-    "entry": "796bf4610e613fac0d3d91e1e90265f879e67ecc52199a7f60a1d5ad7418d9a0",
+    "entry": "ac952f9b9c26258d3a71af6deee3fb793b1f47cb667d4b0fb79a634d699443d0",
     "files": {
       "specs/vgGanha.spec.js": "5c818286e88ffb421c14234a420bd681d4eb42dad764f9a398ca96ce05cd5a28",
       "cases/vgGanha.json": "0624f5bd46cd4c1d8fd22f88e84b836e18976b4ae7df8bf810da4ad5e5326eef"
@@ -673,7 +673,7 @@
   },
   "vgBloqueiaGanha": {
     "plan": "vg-transicao-ganha",
-    "entry": "7d3e1f68ae679742555bec1cef3f8d9e1542e2b40b4044c4b94b83a45bac303d",
+    "entry": "eee07d911400d9142ddf4feade05cee079fd73b4a6f2ce1087fc10e1406b626f",
     "files": {
       "specs/vgBloqueiaGanha.spec.js": "ebaca45651b7dbcb424cd9f034101b5731e501f783ebca50c887b3791db78819",
       "cases/vgBloqueiaGanha.json": "c9f7c472b989e992daa60baade48ca9cd9315c77a2be30b7c137ce8d867ad6f7"
@@ -681,7 +681,7 @@
   },
   "garGanha": {
     "plan": "gar-transicao-ganha",
-    "entry": "88e0a221903b072c177fb415a6731c780534ac1763843d8d00a95c535b6573ca",
+    "entry": "5d17694d171d081bafd93fe5b87f4ae191ca1b4e94922ab5f3af97e6376f513e",
     "files": {
       "specs/garGanha.spec.js": "e9b8c696e1321c540e59200ed0db63a953557d25bb35c6591a7c06e6415456dc",
       "cases/garGanha.json": "c882e6beb337f82d5fe72ca4a3ec5d9ce4a555172c5f8c4dc9d355427d92b4e4"
@@ -689,7 +689,7 @@
   },
   "garBloqueiaGanha": {
     "plan": "gar-transicao-ganha",
-    "entry": "2637390935acde0130e20d760e3446bb1d9de644e37b9f0ab65854ff2bbc903b",
+    "entry": "e24c2aae869ce5eda487ec08e6981210022153f2146d968933e604c6bc07916e",
     "files": {
       "specs/garBloqueiaGanha.spec.js": "7c5c986d11adae94c4949fb04b0c58bdf4bb905bc6b84ac801308368abef7ebb",
       "cases/garBloqueiaGanha.json": "7b633377a168684bce6a7c6140a4a1ad807e15e251d38391127986923bef36e4"
@@ -697,7 +697,7 @@
   },
   "fiaGanha": {
     "plan": "fia-transicao-ganha",
-    "entry": "6b37b05bfe51a5582fa0afba3fcfbda23b5785fa336a3506db709ba04b5f1602",
+    "entry": "e5473e757901f29bdd37abe9b58288694dc4c46f734968cfe3205bbfded20114",
     "files": {
       "specs/fiaGanha.spec.js": "456a2b25909db8fb5879ca498801b1d3ea283939517cb857777a9d5f8da59ad9",
       "cases/fiaGanha.json": "be8e45b433e0f2fcdd8d78dbcdb986c82c0201494ccdd4fd2e9fa07cd8724e8e"
@@ -705,7 +705,7 @@
   },
   "fiaBloqueiaGanha": {
     "plan": "fia-transicao-ganha",
-    "entry": "b8d85ce6581384e272b0cc358a9f77673a2b97de995cbce9695d1aec73bab77d",
+    "entry": "1db902070ac697a6df068487eb031ffb1b1f4a0c21558f25ab0512224050415c",
     "files": {
       "specs/fiaBloqueiaGanha.spec.js": "e1da8d00758aa3959d1aa6b5b60a02597220c560d19eeaa99ef57f4cf2dce6ce",
       "cases/fiaBloqueiaGanha.json": "3251916ec49d493f7922fe62030ef1082dfe43e9350aa52fe46221b3ba753b0e"
@@ -713,7 +713,7 @@
   },
   "credGanha": {
     "plan": "cred-transicao-ganha",
-    "entry": "6b9a45603d744de84a325092e18e83e98518bff5728cb463300cd9a10d88fd67",
+    "entry": "7aac632cd4607d0c966e1627a5b2421384fdc46894da7df4a5213be29a3a8bb0",
     "files": {
       "specs/credGanha.spec.js": "6ee7d77ebcde675daa225f31afb3543814c4a01b7aba25ca8aef648b65551c50",
       "cases/credGanha.json": "3a24e8979fd37719b3f957a0df82588c6a487f38e5c67c61cd685854ba35706d"
@@ -721,7 +721,7 @@
   },
   "credBloqueiaGanha": {
     "plan": "cred-transicao-ganha",
-    "entry": "6dd155f89a34d07ee78cfd416f6d5ecc34c79503df94d9e53e4eccce61022f19",
+    "entry": "b9b343143295e854835b945f56f3a2caefcfc8f5fa4b224a7527a762ebf5fb10",
     "files": {
       "specs/credBloqueiaGanha.spec.js": "ca0d97aa2641eb7b5d07c14b7f42e2e56fa31562fc1850f79d1821b10f7d2701",
       "cases/credBloqueiaGanha.json": "6c92a964e02eedb5034da1588828abacf8985bc9c554f482ac9622087f0bfb2d"
@@ -729,7 +729,7 @@
   },
   "dfiGanha": {
     "plan": "dfi-transicao-ganha",
-    "entry": "8f1e20f6f974475b3f1f34ddecb352e7ac478a0830d1e9395c66a6cd25bc5984",
+    "entry": "1bf6e26cdf434fce3400b4d102607ca01af3a92ad0183cdd250f5578e295b06d",
     "files": {
       "specs/dfiGanha.spec.js": "c11264258b1cecec18b696c43550533daee832f1f1eb4c8eeac12bde58f777eb",
       "cases/dfiGanha.json": "63636bb1cfb2b705741051c848a6da722468b9e88a6c9fa86654e76f19ecf120"
@@ -737,7 +737,7 @@
   },
   "dfiBloqueiaGanha": {
     "plan": "dfi-transicao-ganha",
-    "entry": "67e18fdb28da6ee52157917ea03be9a3662ad4966797f9e137f43c25e8b088a1",
+    "entry": "f6bd0cfc18d94040fe31dec5e15a588448b15dd5ee369f0667eeebd11cd95275",
     "files": {
       "specs/dfiBloqueiaGanha.spec.js": "c668b8ee98ed4c414a9e8504edb9accd224b7218cc66608c4095b57977e8c499",
       "cases/dfiBloqueiaGanha.json": "3c5e90a073a863ed7b50e6530dfe96fa033d9b8d116f7ffb536ba1e4c871a1cc"
@@ -745,7 +745,7 @@
   },
   "viGanha": {
     "plan": "vi-transicao-ganha",
-    "entry": "c26197a4e52a768c14b82daddfbfe22b47625cd0ac0f842d9675d98e86a5acc0",
+    "entry": "69ef932846a241e0c49afe4b775accab39bd9b2a7b07181e83e7850f2da9eb7a",
     "files": {
       "specs/viGanha.spec.js": "93753cbd31cb2cbfa84e72a4ff8611263defbe8a473ecea18d69a066a8036295",
       "cases/viGanha.json": "b303157c10b220878c8a818445beb18bd66da7f7eee21f377d0f01127ab714d4"
@@ -753,7 +753,7 @@
   },
   "viBloqueiaGanha": {
     "plan": "vi-transicao-ganha",
-    "entry": "4cd5385a667e9296f9f781fb137b50fe061db1217e52e43e7a19079809b9b875",
+    "entry": "0120272d294dc4d53e865d3c1c453f0aa2c094eb7b25e256c7136a2ae9133e5c",
     "files": {
       "specs/viBloqueiaGanha.spec.js": "094098b1c8c5620f9070c632bdeead1b3a87c3b967182c08cb621f02e97b302f",
       "cases/viBloqueiaGanha.json": "5da3a883a8adb584fb17b42ae7203b04f0a4acadfc8b3dd8dec84d0f3cbe5792"
@@ -761,7 +761,7 @@
   },
   "enoGanha": {
     "plan": "eno-transicao-ganha",
-    "entry": "daf846fc1dd286ffb0dc5a4e2328816183248d7028ab36ed8090792bc30a5e33",
+    "entry": "8124a008c45d545e0e7bce6f5bf0fe6413e60e4e3d891bf5a498717d5ade9c6e",
     "files": {
       "specs/enoGanha.spec.js": "da3719836a7f8a6b90d6a3bc4f6c4f3d1e517014803fde1a0ed00886627e2b08",
       "cases/enoGanha.json": "608bb0a78b85fe92389b5632aa936da5d5993784a7b894af3c36675d1cbbe97f"
@@ -769,7 +769,7 @@
   },
   "enoBloqueiaGanha": {
     "plan": "eno-transicao-ganha",
-    "entry": "dc75db578754f854bea16920ba928c8a0ac60a2b8ddbdf83e4fdb5ad1f6f38ca",
+    "entry": "b27b8bd42bb841a6db3b5b9ebbb797c1e3d4981402bf6b2fdaf518281e6ec1b0",
     "files": {
       "specs/enoBloqueiaGanha.spec.js": "4a38d0052285279b67bc7c607d398cfe992bffa5b28be257d00619a8eb222fac",
       "cases/enoBloqueiaGanha.json": "03d789a3747b54c37cc3dfcbc2ebd84bfde864487d9e70b19e38cecac2b94db4"
@@ -777,7 +777,7 @@
   },
   "cybGanha": {
     "plan": "cyb-transicao-ganha",
-    "entry": "0daf7c8e9130e7eed1ebc44925ea4f2fc826c7bc9f346c3d0306c8ea748f6d4b",
+    "entry": "3672ddde89e1f8763d27543b577ba83a09b8fb35a7084cf6c3dc35e5cf388502",
     "files": {
       "specs/cybGanha.spec.js": "979ffd29df9ae14f81d04cd7642dae904d9a353a2a78a0a31dc31bb7fb60b679",
       "cases/cybGanha.json": "dffc9e0fc36ea8cd8d654559b4f34a0a44d98a67e04a0795ddb76936755e0906"
@@ -785,7 +785,7 @@
   },
   "cybBloqueiaGanha": {
     "plan": "cyb-transicao-ganha",
-    "entry": "0a6715153dcdb626b3099e1c978a660a338281347f2efa23a93f87dd73a66a38",
+    "entry": "c05211d39c7ad7f7212f5fd23e556575c737cbd07c664f240171cee5612a79de",
     "files": {
       "specs/cybBloqueiaGanha.spec.js": "8dcbb6cf1456c9342c656d0e1d2368fe5407aced16073f43563b7371eb94f2d9",
       "cases/cybBloqueiaGanha.json": "54bef6768d896808a952f2b438f9b3344aa7b44205db4614880e4d77e1526751"
@@ -793,7 +793,7 @@
   },
   "fraGanha": {
     "plan": "fra-transicao-ganha",
-    "entry": "ddd1be937f3c185297bd88fd3da2f43eb5e4daf16d1044713acd82b21abd974d",
+    "entry": "2d81f6b2a91c4bdc4640dda4b189e4955aabc03fc64842d6da7a8a8b9e841cbc",
     "files": {
       "specs/fraGanha.spec.js": "546947b8e71591c278158bca69b344e3d84d169adafc08cee7146ebd26654080",
       "cases/fraGanha.json": "3b49cef9eef4f2d6550aec9876d950eb59c9855dec05e69efffe24bba9f6c159"
@@ -801,7 +801,7 @@
   },
   "fraBloqueiaGanha": {
     "plan": "fra-transicao-ganha",
-    "entry": "a033e613665c843dc449ba71b6a6af2652e51c5b31b724d41554075027af9638",
+    "entry": "059d2a19ad561cb283e2ef79c572c1c88230b7da49628dfc6c9e04b458c52ce6",
     "files": {
       "specs/fraBloqueiaGanha.spec.js": "a448493c4d4c753a46dbc3c2166d77239596522ab841d7c283d3cec12974e659",
       "cases/fraBloqueiaGanha.json": "98c8bdcf56a9a5c0714b0fc68f25ed8667f92572a3d0ef8cc682e220113f1505"
@@ -809,7 +809,7 @@
   },
   "rcGanha": {
     "plan": "rc-transicao-ganha",
-    "entry": "0b24f4be2b7389a5b11e169eb958465675bf5ea66dbf8796f910ce3077c25830",
+    "entry": "3cc2d8df54fc6012c130327f842e5e426b76a1d2d16fc80647b5b80f7aa54c0b",
     "files": {
       "specs/rcGanha.spec.js": "ac0e241d12eb02f0d3085befe39edb8ebadc5d6f05bc0da3662995365dc05c94",
       "cases/rcGanha.json": "924421c27a290400621ccfc1ac4eda6042212c893035f10fad5cfad98b6e4a5e"
@@ -817,7 +817,7 @@
   },
   "rcBloqueiaGanha": {
     "plan": "rc-transicao-ganha",
-    "entry": "5bb393c413f03c7587fd8598000dc6947fc5856945d5d516dd67b72c0cc63daf",
+    "entry": "5aa04e04e90e8d43d0e7f911d9c26042a1618061caeaf03826ac61f0b6acf4cb",
     "files": {
       "specs/rcBloqueiaGanha.spec.js": "2ec422d8cdfe88049fdeb6821804f9508dc5f79b0be0cb638c618a56d40a53bc",
       "cases/rcBloqueiaGanha.json": "50993697a1a3a4b86f4474943e53c363fd7c9dafe3521e450212a3a35c9135a2"
@@ -825,7 +825,7 @@
   },
   "ambGanha": {
     "plan": "amb-transicao-ganha",
-    "entry": "f95642c87ffda9a5b2f5b55d3d29b0d46e86ca18af72bdd042241e426ddf13cd",
+    "entry": "807cba1b3517b9cca8d8df38f1422b8546d380dd2678a25652b43c88b2ef20f3",
     "files": {
       "specs/ambGanha.spec.js": "6514230f1f2b67136b9368086163e1a0d910ba4c774d93e8d9eaab934cf3c8a4",
       "cases/ambGanha.json": "97031952939aad820773eb14f85375c7979144ce833be483f9096ba2d88c7230"
@@ -833,7 +833,7 @@
   },
   "ambBloqueiaGanha": {
     "plan": "amb-transicao-ganha",
-    "entry": "2417a2790c3be163108eb4109b2bc3c2287619c39bbb7a7bb9974e4b18ea03fd",
+    "entry": "36079592e63b9ed36610ee475eecbd0f05dbbbd1828db12f49fe8e71e6652969",
     "files": {
       "specs/ambBloqueiaGanha.spec.js": "5ff3fd76808649e75a2e095349fa7224f20f28b7bbf6777795c66932731d0625",
       "cases/ambBloqueiaGanha.json": "d28c8bdbc441a12d853b8c6bbcb18cab303ad326a3ea9bb1295e1a8aa8677cbe"
@@ -841,7 +841,7 @@
   },
   "patrGanha": {
     "plan": "patr-transicao-ganha",
-    "entry": "9725057cfc4268fa706326bf8dda784d522bd9bb58d37e409bc758e5f8fbf255",
+    "entry": "f89c1f954a1af027a1abaaf33a7f9d58a601dd4b2aabfab12225d54a3aa836da",
     "files": {
       "specs/patrGanha.spec.js": "2d27c8d5a6ba25a6f71c35ee4bb1ced69353abdd085dc62c439bd71623f7cf0b",
       "cases/patrGanha.json": "8f888a68b2c745c0f7e1d8421ca9935443943bf57060a3a6a2b52b78ca70966e"
@@ -849,7 +849,7 @@
   },
   "patrBloqueiaGanha": {
     "plan": "patr-transicao-ganha",
-    "entry": "1a381a00bcfc157a6249b72f887e6d82e22b68466f9ba785d298ce8252cd26b4",
+    "entry": "fc24d6522145515cdd6f54d0e5c111d44c8024f0f9c03af5c19cbf342a4fdc69",
     "files": {
       "specs/patrBloqueiaGanha.spec.js": "f4520c7d10a39a7679ea6a0c711b1a929802c6903be321e8e58fcb0673759ff0",
       "cases/patrBloqueiaGanha.json": "4153ac217d74149ee2c4daa3fc462a80b443e05763d12c1f6b8af49352e1ad9a"
@@ -857,7 +857,7 @@
   },
   "penrGanha": {
     "plan": "penr-transicao-ganha",
-    "entry": "36dd2a2268d915cecabe053d1258dc8c5fd573f2eacbf855c3ca51678916920b",
+    "entry": "caf874663c710798358391131177b4243eb8d5523f79a051d9af088e7453a319",
     "files": {
       "specs/penrGanha.spec.js": "411624a9203c6e2eb51df7a2fbbd5fa938a2f0d6d05983a2a8db6b7076d2524d",
       "cases/penrGanha.json": "48f47d99e83ab7a6a62b2925a76c3dfeb649b5ac70e0ddabc7299bfa39f4d081"
@@ -865,7 +865,7 @@
   },
   "penrBloqueiaGanha": {
     "plan": "penr-transicao-ganha",
-    "entry": "7aa1c13a4aa198c059c0bf2684d2392b16ead3378bdf7191f6de40cffbe3c455",
+    "entry": "9c7cff92de19ea0195916c687985d3334d3dc8636262f6ab36cc3210c059932a",
     "files": {
       "specs/penrBloqueiaGanha.spec.js": "6e8fecf3177588ce362b872c614a5d82d3ec863732bbdaf3b5d0fc4bfb63be80",
       "cases/penrBloqueiaGanha.json": "b0e11a7e286fb0fb0ae18fe3086b9381675b7df808fc58e5e1d336baf7c430cf"
@@ -873,7 +873,7 @@
   },
   "empGanha": {
     "plan": "emp-transicao-ganha",
-    "entry": "ee2100ef381d24b949a86635dc38becba44c7b0c9beaff0e31b67ffe5081b115",
+    "entry": "099af607b0745b0f73534a7d33414c1ce2eba44c57715cde9418c7021f102fed",
     "files": {
       "specs/empGanha.spec.js": "81fe8cc1a2de0aa3e8a37b7a58ab99a53a3693775fb72e98fba960c6781ba9d7",
       "cases/empGanha.json": "37a4649d366f85cc4de732aa3e5f13edd4fdc078697276ca6f661c95037cf779"
@@ -881,7 +881,7 @@
   },
   "empBloqueiaGanha": {
     "plan": "emp-transicao-ganha",
-    "entry": "d4fa700890cf1cb805d9dffcea05c033f72345db68892c08298a2a91939c8daf",
+    "entry": "027e58380f5fd262046e9dedf72f30655b5f720407227e5d739c9484c07a84de",
     "files": {
       "specs/empBloqueiaGanha.spec.js": "57e4ec9b9f0d7af803623acd8c9f9c838e0e93f81931fda558b6c04d0e52e687",
       "cases/empBloqueiaGanha.json": "a8729154b072aea975925732c483ce3388255889b9b8f4d8b3f9c6aeeb6b6d2f"
@@ -889,7 +889,7 @@
   },
   "patGanha": {
     "plan": "pat-transicao-ganha",
-    "entry": "b9fa1af3b6c798ca01f3d28b37605fcfb1e647b3bd1682b1d5a160612ccb1677",
+    "entry": "d25b057f83a2f9bc5d921a2dc9d079fca8536dfafbbbb3dca35d82d002d60e81",
     "files": {
       "specs/patGanha.spec.js": "2d9fd213dfc611f1ef8f1678580c5bac9862d320246678f927f8cedab66485af",
       "cases/patGanha.json": "551c658b09166b24324aa1562789ab28d93702384371ecee5ac0424ba4dddb9f"
@@ -897,7 +897,7 @@
   },
   "patBloqueiaGanha": {
     "plan": "pat-transicao-ganha",
-    "entry": "776ad4c5fa9e1fb995fdfbc168804a25c146b09df2de02326bcacd6924d14223",
+    "entry": "5aa0e9a0c2a8dbb1436a172e79b00e3091a0339bef52cbcacc08408bafc5e832",
     "files": {
       "specs/patBloqueiaGanha.spec.js": "e455c276f236b8f41bf644cfc6b0c2408b47eaa2739a4d02f8b7398fcdc2493d",
       "cases/patBloqueiaGanha.json": "94f73feaa2effba36d793f2eaa5e95c38adc3face1c936282f50595af452dc4d"
@@ -905,7 +905,7 @@
   },
   "dnoPerdida": {
     "plan": "dno-transicao-perdida",
-    "entry": "19b9870fc2a39a8c8a3e9db976c38edaf10d4eafbd84c3e68056215d886074bb",
+    "entry": "bc9a48a3416dc08674e8529f84dda5e2a5aee808d34a7e8d6a65f440e5d50415",
     "files": {
       "specs/dnoPerdida.spec.js": "8f4170e25db120a3b45a81ae52d44401ea67ee4df9686aec0b834696653a03b0",
       "cases/dnoPerdida.json": "7155ea1a4d845a05a0ea12aebdf8691fef77251178a52455ef80c2334b067aef"
@@ -913,7 +913,7 @@
   },
   "vgPerdida": {
     "plan": "vg-transicao-perdida",
-    "entry": "57d8e1fd002e8a29740b5964840019909624a302dba95b56ceb510209b066c84",
+    "entry": "9ab6673ac5cef3c5e6990c7bed42fb94300ab0da4ed77554be43447e3f3bb6f1",
     "files": {
       "specs/vgPerdida.spec.js": "19b80bca9b5c4ee39d55f8faf13d8c8946c39d80032a4e0dbc2101b8d292ce1c",
       "cases/vgPerdida.json": "0235345e5146be20035803cbe3be921b0839ab4a14ae76aa2cf81def3f37103d"
@@ -921,7 +921,7 @@
   },
   "garPerdida": {
     "plan": "gar-transicao-perdida",
-    "entry": "bacc180e5c99ad64468ef558fc6fa3f36feaed12584baa763bae5d25938a449e",
+    "entry": "cc2432934e824a0829e05312bd12fe0ca51254e99d1cd2633a6206a85d8dbde2",
     "files": {
       "specs/garPerdida.spec.js": "a98a51babccb5bca5d145ff5b8883743e816788e4b75211c5eb5fd770cb61838",
       "cases/garPerdida.json": "ff8618af373730b8ab12d38cfd987a2fc0bf401aa6f66f7b55db846eb2001378"
@@ -929,7 +929,7 @@
   },
   "fiaPerdida": {
     "plan": "fia-transicao-perdida",
-    "entry": "2cf3f4094a2c1cae84412412afcf1f3202923afd6aff8771048cac2617a932e7",
+    "entry": "fc661c633e89f505dfe23c0a7364480ad361b002045f16b94eef65fb35762809",
     "files": {
       "specs/fiaPerdida.spec.js": "c043e9c37cffc61fce4262284731ee9348b48e1922ff35b066703947c05f341b",
       "cases/fiaPerdida.json": "8ab6bbdfe95e828fbcb1a25b76e839e4faae36f8bded294869c54d8a6303b49e"
@@ -937,7 +937,7 @@
   },
   "credPerdida": {
     "plan": "cred-transicao-perdida",
-    "entry": "edffded237ac944afef2bb105ef9aeec3229263ae1e93f94d0ecf3374bbd7dbf",
+    "entry": "f747f0f0146d9e4d40009a165b5ff56d7f44864b0dc7d421b060d862019ad5be",
     "files": {
       "specs/credPerdida.spec.js": "c6bac4c6b5259db9acef61f25a7cd607c02e4638532b7dd8709ee8076ebf2883",
       "cases/credPerdida.json": "81fa343e9b864930a38c1630ba6909633065d9dc1244a2924a3de056a9b18dff"
@@ -945,7 +945,7 @@
   },
   "dfiPerdida": {
     "plan": "dfi-transicao-perdida",
-    "entry": "df237e2fdcd309ec9ac3bf95294c335f6b75eee95151546a3248d4548c3d19f8",
+    "entry": "8cef4391eb40c698f18c0d899c6819f48826374560940f0bccc0b650f8193416",
     "files": {
       "specs/dfiPerdida.spec.js": "8ac91cbca464eaec2ce55a47f56b2934da1f0e27cd5ddc11e861774044513854",
       "cases/dfiPerdida.json": "1b01f968f4a63814932988bc960fac95ca706d7b7b0cef5ffc9feb09edcbbf97"
@@ -953,7 +953,7 @@
   },
   "viPerdida": {
     "plan": "vi-transicao-perdida",
-    "entry": "514fd77b9e38fe1664c1e0c76265f0fa08523054a446e3f21167fde67f94cd83",
+    "entry": "e48f32b7c5f52d62cc11347b54034698ee0ea9c0764b6b0c98b4e474e1bb9139",
     "files": {
       "specs/viPerdida.spec.js": "303455155d8a7e8673973b6c31639ae645b10465b89c0a6f7d81eea8b25c48cb",
       "cases/viPerdida.json": "4590cbdb093267e555667be7a0c7348d80d9df8b1157b77d8085f9c64eba9eec"
@@ -961,7 +961,7 @@
   },
   "enoPerdida": {
     "plan": "eno-transicao-perdida",
-    "entry": "5c5f49c5505132ec62e3438f5123efbb14d8605c3af9791983477f2fb84d1cfd",
+    "entry": "189a2fdce4e619bf9d77598cb855cfbffa6cfed688031686758b3d337667441d",
     "files": {
       "specs/enoPerdida.spec.js": "ef2fa9e69eb4609f5c7aca67739e6f94026b438628b5c698583c88421483140e",
       "cases/enoPerdida.json": "1e00df82e025c160b5665ca5f2b11aaf222d17e00d2a930cd2add90da1b21f9b"
@@ -969,7 +969,7 @@
   },
   "cybPerdida": {
     "plan": "cyb-transicao-perdida",
-    "entry": "b1df51ec44618adb916d1c85b44113f570c1505879bf732ef5e26b6ca116c12b",
+    "entry": "730e4930b49ce0d872b81c3540e58655dbb9b151a53313dc10ee872c76489629",
     "files": {
       "specs/cybPerdida.spec.js": "ad0f719dd5f271280e2d1824b1bbf3066a44fd46f686117cd3c5f8082128ca69",
       "cases/cybPerdida.json": "45ad941af80a01bf023442277be02708cdc3fcc8ffaa4eade8bc00cd01f667fa"
@@ -977,7 +977,7 @@
   },
   "fraPerdida": {
     "plan": "fra-transicao-perdida",
-    "entry": "e910a05468fc503f7308acb543b4c5295a81724b6d9b473daab51a6b68f7a4b3",
+    "entry": "4d8adccded1d1e10b982e34c5171637e9f6b7686b556a9d135e58f6a082671fb",
     "files": {
       "specs/fraPerdida.spec.js": "6c2075486f7fdd9c71137ace1d9c43303fbc57e7ce83ca6546a355ba8173b86f",
       "cases/fraPerdida.json": "ac9c99566eb8e181ab8fafc51c7bfded4933c1178a9b3dcac798fca9e8d01d19"
@@ -985,7 +985,7 @@
   },
   "rcPerdida": {
     "plan": "rc-transicao-perdida",
-    "entry": "b19664dd9defd4c77a1eeab77a85b6da2e934351bce9f9ac5d191a1980cd55ec",
+    "entry": "bb271f41713d7874c17934ce6ba8b46548362bfd0cd37272965cce4638149698",
     "files": {
       "specs/rcPerdida.spec.js": "0718b7e88d36bd67d2af98814eb2b0a14f4b58b295747ce193bbba3ccf7ce65c",
       "cases/rcPerdida.json": "535e5802f52fc2661ecdbebc5a9ec30fe4f031bb00da23683d925201954fd71b"
@@ -993,7 +993,7 @@
   },
   "ambPerdida": {
     "plan": "amb-transicao-perdida",
-    "entry": "7e37e7aefad71fc1522fa0bc78433fbe0406c1e85eaf2e5efa1ba435db37c047",
+    "entry": "c6495bf3a6abe3688e63200ea4542fdf07c68a3f0e205459827a127ad1a23ef6",
     "files": {
       "specs/ambPerdida.spec.js": "2b1ef95cf1a98e47f34aa2d2236cc9483f3aa8385761405ed3a9bcc0b9bd90ef",
       "cases/ambPerdida.json": "ab2fa3a41fdb5a53134ad6b38ca361768fab5fd9d0bc509d031ef8cddf578faa"
@@ -1001,7 +1001,7 @@
   },
   "patrPerdida": {
     "plan": "patr-transicao-perdida",
-    "entry": "c06825af7fd02b521c27996d4e6a0835ac3aac173b877916a933b7be4eaeb0d8",
+    "entry": "9836643d525e67afbb8ba19738c5188585a008b5d863e5fa2714b33973cf998f",
     "files": {
       "specs/patrPerdida.spec.js": "751936877475c2305cb9c35b95e7ac913768146850ae1111c0093cf9bc2e9dfe",
       "cases/patrPerdida.json": "141a6a58c836a5c91a441da5d04afcb89883b4287845560d958ebff99e82fb7b"
@@ -1009,7 +1009,7 @@
   },
   "penrPerdida": {
     "plan": "penr-transicao-perdida",
-    "entry": "491de5e2a2cbda58e1321fa3fa272b8b1ed885ab4e68a21733f7bae178ec0581",
+    "entry": "1a8a564b94bfb388c28101e32cb6899214359ef0ee8f6aa0cfa7a70066bd9cd9",
     "files": {
       "specs/penrPerdida.spec.js": "8f09cbe82deb76aa71f4319ddfc393063a8beffa617862edd5cf121e8efbd278",
       "cases/penrPerdida.json": "b6fdeb76dc6b66980257c81c09e1b159fdc443a2686f40d3d73466ba12efef1f"
@@ -1017,7 +1017,7 @@
   },
   "empPerdida": {
     "plan": "emp-transicao-perdida",
-    "entry": "e0efb32c96f0d2e6031c9fcdf0c9ff1bc73742e87c6c248c7372f4cd92aa23d4",
+    "entry": "059931fd7eb17fd67252af479ca4b8ba1794e4e95621be3e28e74e3654192539",
     "files": {
       "specs/empPerdida.spec.js": "e2ce1b16e733d2f031900dfe6f703e7e76706f510cf6d3241df2b8f6c9ab6558",
       "cases/empPerdida.json": "b9d807408604218d96a265c9765e689989b838d73f0894a89347cc7112673a96"
@@ -1025,7 +1025,7 @@
   },
   "patPerdida": {
     "plan": "pat-transicao-perdida",
-    "entry": "a5efb1e0ca5abf766dad9601c8aa66dbc1d121e579345ff3c00d05afd61d30e5",
+    "entry": "cd9fb5f6fd1df982308c9d0fcc3de19aef36481f9b93b0861134fb7e632bf4eb",
     "files": {
       "specs/patPerdida.spec.js": "7d74f5de4501dc43f6ca07d71d9ab857730ff0c04cd2f11d90a00eb1345fb28a",
       "cases/patPerdida.json": "b7d6850271416a206c7e9038393d74e3f5b75cf5584f7ffb70e6389d5c818689"
@@ -1033,7 +1033,7 @@
   },
   "dnoEndosso": {
     "plan": "dno-transicao-endosso",
-    "entry": "2b9b2d1062162cdcff4fa30eb5e4229dbfe5612868ef978e5b7218618d6d7de4",
+    "entry": "2db00234ab8de6886b1de82bf13867458aa2f919207b2fcb9368d52e3107cca9",
     "files": {
       "specs/dnoEndosso.spec.js": "3d244bc8f54f26135cd8eb8c15b69119062263000cfa2cb7d4bd5669697da25a",
       "cases/dnoEndosso.json": "909c76e17ea9736a6237abeb79c9618b7ecf8477b981b8252c2eebd6f6faa442"
@@ -1041,7 +1041,7 @@
   },
   "dnoBloqueiaEndosso": {
     "plan": "dno-transicao-endosso",
-    "entry": "ad0f8a4f9180f41cdd102f0f9015b0b4a98752866bd22e8c8d797c20d4e522ee",
+    "entry": "206244a721c65b685c9579185606655e3c34c7e4dd71f48c80a6213c7e796ba8",
     "files": {
       "specs/dnoBloqueiaEndosso.spec.js": "f94c6212841666ebc369b88fe61da1a0bb03343ae5335c4c08b86cef68b14837",
       "cases/dnoBloqueiaEndosso.json": "df0a829915ba96ecee832e77a10e30eec269a91f488dc810575eb5ed81adb5d9"
@@ -1049,7 +1049,7 @@
   },
   "dnoRenovSemAlteracao": {
     "plan": "dno-transicao-renovsem",
-    "entry": "cdfb3fb766ef1467c371e6e206504adab9ebffeed5936aa37e7ee4dd6ee738d9",
+    "entry": "be6e6a39eec0cc8dcfe4bde19b552de7922c2705eb90e649706383794f3272e1",
     "files": {
       "specs/dnoRenovSemAlteracao.spec.js": "ea794d741dad2dba40a27e09a59cea636632ea10bc355078b980e38640968e47",
       "cases/dnoRenovSemAlteracao.json": "c1b9c02011a284a3105718e0d9535a227883f5712c901906e09f72fb855bf88e"
@@ -1057,7 +1057,7 @@
   },
   "dnoRenovComAlteracao": {
     "plan": "dno-transicao-renovcom",
-    "entry": "63e7537900594176438bdf4f645606a4ebc8012f2f1ea86b2a7ceab324d2c914",
+    "entry": "d15c9376c1520d37e122fb71008b7348f9f557b746a6a5e2d20ce38fa4918551",
     "files": {
       "specs/dnoRenovComAlteracao.spec.js": "f6a2bae1bd1ebb357a2b6d36195107cab417b8358bb5c921d9a8fd1ed1648d66",
       "cases/dnoRenovComAlteracao.json": "da0bd203d985e024a63b02edb9b4ab94887f56a7ba4be24371d5541bb946c8f2"
@@ -1065,7 +1065,7 @@
   },
   "dnoBloqueiaRenovSem": {
     "plan": "dno-transicao-renovsem",
-    "entry": "423405f90d5041c515844338c60157e5127593fa217e24f6301dbb4e4668815f",
+    "entry": "12e1f6c4fbba0852c3c5ff4f3d4abc5ee02b902715cfc7fa1bdbaf56c12ca64f",
     "files": {
       "specs/dnoBloqueiaRenovSem.spec.js": "bfa3780f6e1528aab7a0808a66a99cee66505042ae16931b048029958361497a",
       "cases/dnoBloqueiaRenovSem.json": "41f64d04669debcf7738dfadc28effdcd6dd966df4940bc2e9db9f0bd99bde41"
@@ -1073,7 +1073,7 @@
   },
   "vgEndosso": {
     "plan": "vg-transicao-endosso",
-    "entry": "01197066c828deafb69e12c19601a9de49385df3139ef9aa59b0af41628e0739",
+    "entry": "42603c7e5311fced570143ae7f1b53ed76f5412bb987849db3b9b3c1588bc207",
     "files": {
       "specs/vgEndosso.spec.js": "5af4c79f14c4d49528204a16dbfefdcca53fa0cebb636a7eb005631aae57cbbf",
       "cases/vgEndosso.json": "eac93391dd1de8e0b75083a143ddeb4c32b6c013578da34204798fa200f19ca7"
@@ -1081,7 +1081,7 @@
   },
   "vgBloqueiaEndosso": {
     "plan": "vg-transicao-endosso",
-    "entry": "3ccd02fcc4a5bd35a891094cc40dd62a0254f33e04d7960772a59f3a46460d04",
+    "entry": "e4c061786c943e043248429ee4c1461dd31c8904525219acafc3e5e2eef8c92d",
     "files": {
       "specs/vgBloqueiaEndosso.spec.js": "67b004821805abf72fa85de0a1939c0ae63e3427249d48e901952ae84ed144bb",
       "cases/vgBloqueiaEndosso.json": "06e52a925add741e32e757f09ef9cd79384a306ece8d3687ddbf554c16b74f82"
@@ -1089,7 +1089,7 @@
   },
   "garEndosso": {
     "plan": "gar-transicao-endosso",
-    "entry": "552b904c1e852bb85654d4705787f97e22808aa7652415b6a2c9fdaa7b15b119",
+    "entry": "fd7698ed44484ee723c22a06846a30a1fedfe6c630041179729a421359ffe4f0",
     "files": {
       "specs/garEndosso.spec.js": "2e3137e5931af4996a1cc219d48dc6bd98665e9e02ae96ab4220ba52144fb647",
       "cases/garEndosso.json": "73e6d8730024e6c7ace57dbe32770b8eaf0c128f2b0d735dbec01dc25a5f2b1e"
@@ -1097,7 +1097,7 @@
   },
   "garBloqueiaEndosso": {
     "plan": "gar-transicao-endosso",
-    "entry": "a9f293c3059d72707d01f7c22090433a9b48b37bd952eb584f7eeda90635b91b",
+    "entry": "24d00305521c858528df31ebcf3f0369a5dfa4354f52ab669531487280017f4a",
     "files": {
       "specs/garBloqueiaEndosso.spec.js": "ea02eb718059beab65e0936f3aeb5efbccbf532d916620d7d147cf3e7e6fabdb",
       "cases/garBloqueiaEndosso.json": "a860861bebeb3874ba81211bdef1638d0e83f4372283dc907137b65b9ce6f3dd"
@@ -1105,7 +1105,7 @@
   },
   "fiaEndosso": {
     "plan": "fia-transicao-endosso",
-    "entry": "6abada931df5e72f3edc53214a0cf081b6924e4245d3aa0e2e713c32fd033806",
+    "entry": "51e4625b73ca81c14a67b0f7988c2487a4b61339f16a9ef909a6f20a8d037466",
     "files": {
       "specs/fiaEndosso.spec.js": "7560d2813ca64ab123d55ddfe18903298f8992a2dadb6f4f703e085fa943ef22",
       "cases/fiaEndosso.json": "330d1ce058ceb89bd2583fcb66c178a2ff56b08c3e475edcb36a12426ae90964"
@@ -1113,7 +1113,7 @@
   },
   "fiaBloqueiaEndosso": {
     "plan": "fia-transicao-endosso",
-    "entry": "89cadba143cf4b79eb76baf8fd3ca766674a941135545f6541ed292d7208315f",
+    "entry": "ae1b052981a07a620317d6b92903780f4f7be1e88a98da712dca5aacb7621dee",
     "files": {
       "specs/fiaBloqueiaEndosso.spec.js": "ac32f1236248a8d64ad976dbd94acc81f8a6f7a8dda5d543cdee897640729b7f",
       "cases/fiaBloqueiaEndosso.json": "412d7c4ba7dc9f524099a4efba94116212d04efa40f8fe50325fe01e148c8f92"
@@ -1121,7 +1121,7 @@
   },
   "credEndosso": {
     "plan": "cred-transicao-endosso",
-    "entry": "800a9f2c4a485a65a286bf542fbc0354e3f637c90244b8e214cf6cd41a5e5d56",
+    "entry": "2b35c2e8d45a9b7ac5e051b77b0ad45db7c58d18bb5d3987a52b5ad6a85f8889",
     "files": {
       "specs/credEndosso.spec.js": "00af9bd39577dc328d389730acbc9d1a77b27b2ec1f3c4e30d657535f6a75868",
       "cases/credEndosso.json": "f2c4275dc94b8120f87e876ff8b6abd150f4c956a4d716b16604773a8fe281c7"
@@ -1129,7 +1129,7 @@
   },
   "credBloqueiaEndosso": {
     "plan": "cred-transicao-endosso",
-    "entry": "1a1413fb9812d3d1ff2384575b76f500a2ae1e3eed306efc5f1c6fab99eb5f0c",
+    "entry": "33c2f3085a47c507d643ae2079cdf354313ecf355c1578798a0df3727b7bf9fa",
     "files": {
       "specs/credBloqueiaEndosso.spec.js": "8d8e8ea9792e340b8f3b532f0dd186a1d321eb282d05b3ed0c3dfa258774d375",
       "cases/credBloqueiaEndosso.json": "ee4a9b07d956151717eebb26d98c2bd429338a8b57363b1414ce21b974460a7d"
@@ -1137,7 +1137,7 @@
   },
   "dfiEndosso": {
     "plan": "dfi-transicao-endosso",
-    "entry": "e3b61d75b821b03a8edf25d2260db1ce995e1a5304b6c65b2a5de2c010794cb6",
+    "entry": "a6d3c4e6844481775793de1624ff99616ec2907b7e8fea39d23e8b0c3cdbf766",
     "files": {
       "specs/dfiEndosso.spec.js": "9e0bc36827f2138841e5d55a26fa8ea0e0cac235c93b51924e6a87e1d699234e",
       "cases/dfiEndosso.json": "24ebd85b20bceb631df607aaa44b4540fb25d4d5daf052e7fdc9b0cf5926322d"
@@ -1145,7 +1145,7 @@
   },
   "dfiBloqueiaEndosso": {
     "plan": "dfi-transicao-endosso",
-    "entry": "e63df46078678c9c417cc68c851413e40957df4159bc323961d2905f25e55b7d",
+    "entry": "3b9628f9dfb8a0c7f7c0b11249c7bf5e06945995881ed503fd8b0622c6e66b96",
     "files": {
       "specs/dfiBloqueiaEndosso.spec.js": "162032196464d5873cdc0a1650a9b48955d67a87ee08649976eb9c92c0fd98e4",
       "cases/dfiBloqueiaEndosso.json": "e95a0cda6ecb3d7388ff346cd2abb9988796632511a74a8353b06d7ec818fb4c"
@@ -1153,7 +1153,7 @@
   },
   "viEndosso": {
     "plan": "vi-transicao-endosso",
-    "entry": "e448cc573559bbbdb20c5f7c22b8d6d78a1962782f2cef6c0f143311406de37d",
+    "entry": "d0a69e2b3cc3b4298a85caa7435d8c8d7f3443910d8711d8d067d560c9bffcff",
     "files": {
       "specs/viEndosso.spec.js": "97c537e1c3400618776ac80b9c76f3b9dba555f2da2f55447fd66502e274f0e9",
       "cases/viEndosso.json": "3ef48e18b78bdd55f2684fe0600b6546030c30db98830676a7bf3ad118daec01"
@@ -1161,7 +1161,7 @@
   },
   "viBloqueiaEndosso": {
     "plan": "vi-transicao-endosso",
-    "entry": "f6ccff7b9dd9911f9b20cb0f72c20bd44e82c4d7458cc8b40b380b64b82cb719",
+    "entry": "0c10dc2bb7a262f1c25d20962608200b659a441b207da42d7711d8a405169dad",
     "files": {
       "specs/viBloqueiaEndosso.spec.js": "4fdfd48653bc1d219cc3b3805c0e52236ca378aa4cd97486d5e8db70ae80a354",
       "cases/viBloqueiaEndosso.json": "6a381e2f9baf17516fd69320cd7759eb9189da93bbb1d9b01b72b1bdf0d5a620"
@@ -1169,7 +1169,7 @@
   },
   "enoEndosso": {
     "plan": "eno-transicao-endosso",
-    "entry": "cb6e5654cfd0c60875559081e76db09fc627c5890724c7700c172a6775ec64a3",
+    "entry": "98b0f4f07abb704aeb90762371443b5a5e4ee228fec569c1b633f4bfeab0306a",
     "files": {
       "specs/enoEndosso.spec.js": "301c5559f56e4d62b51d7b5ab453236b91a4b64932ccb8924128fa89f8887b5d",
       "cases/enoEndosso.json": "6ac9ecf71b3018513a0b88e4b61d29219f59be6bf8e4165699357e846e1801c6"
@@ -1177,7 +1177,7 @@
   },
   "enoBloqueiaEndosso": {
     "plan": "eno-transicao-endosso",
-    "entry": "3f82fd79e35fcf61ee023369776c785517aaebd92570c0380b3084601c8a4494",
+    "entry": "ddc62ba5b6e0c4e984587aa8d5e78733500a69a4c0949a76436affacc37f0e7f",
     "files": {
       "specs/enoBloqueiaEndosso.spec.js": "6c5cfda9f5be4bc8f7b9cf8d653564ee4286e5749dceb14e24539e97ae72c4d9",
       "cases/enoBloqueiaEndosso.json": "bea3eb63d56d3e03ea45da388b847d2e22c06925aa296c5ddc43580712706cfd"
@@ -1185,7 +1185,7 @@
   },
   "cybEndosso": {
     "plan": "cyb-transicao-endosso",
-    "entry": "5aabd79987ff8e07beb27478d403497cca1d0b7d0831dafb3d52cead2a2523ed",
+    "entry": "107b9a29fb2c68b42c1ecd27e6993a19b4e10b99793b2e39b002a9f8391d8a13",
     "files": {
       "specs/cybEndosso.spec.js": "e7b316d63472fe7754266bfafd4d7bd5e9c92ea82d71a1ed74041a6d61fc48d3",
       "cases/cybEndosso.json": "d7893ef7749484439eb9a9564fdc19cff55ee387d989d45564c19fd4ca71d4b0"
@@ -1193,7 +1193,7 @@
   },
   "cybBloqueiaEndosso": {
     "plan": "cyb-transicao-endosso",
-    "entry": "6641efa5a2d0491bd8df74c5503002ffb2d41e14ffee7c1811f5b89bf8db1f73",
+    "entry": "93c5351b68ab8898ad521860dbdaf2c8b52b763d210e8034ff4ad0134d845d41",
     "files": {
       "specs/cybBloqueiaEndosso.spec.js": "5e5799652890c9d194d2563bb54d7a0d1648c130ff3c52db0cdeb91634a24b55",
       "cases/cybBloqueiaEndosso.json": "86cb0b72c8a91e8da45a85fc1ea3a62f4c4adb26b4bfa1d45dd4b5b7ad1d35d7"
@@ -1201,7 +1201,7 @@
   },
   "fraEndosso": {
     "plan": "fra-transicao-endosso",
-    "entry": "0b35a23f76397126ac084c78b1aae6333a7a62b38eb0906ee3797a3d1375ae2e",
+    "entry": "b843eef8c359b4a1d35eeb37b2fcaf087e34496ad3f46a2572eacb4c85aae36b",
     "files": {
       "specs/fraEndosso.spec.js": "daa04a64b045891f54c0c7eb50d77ec3b5c131dbd7e039c1e5d8ddd6e6c96a9d",
       "cases/fraEndosso.json": "29cb3027989e8f03f17a1d84609e4d6cacca2b353d2a4351c1c2bfdf868b1292"
@@ -1209,7 +1209,7 @@
   },
   "fraBloqueiaEndosso": {
     "plan": "fra-transicao-endosso",
-    "entry": "6a88c9fe8b4016258e72e926f239de2184ee030da2423ed8e83d25bef7685821",
+    "entry": "aaf8163fab2b2b224584c28e643981e9d2b2eeba1a0e4dde9a7e281d4b84883e",
     "files": {
       "specs/fraBloqueiaEndosso.spec.js": "6f99f3d80a3fb82831baf9cf423d15936aabe96bcd959cf696cd893f1a363f1e",
       "cases/fraBloqueiaEndosso.json": "e24bbf707f3a42f779c768c6e0e36dc45eda87db86fd20ba0fd48546d7623782"
@@ -1217,7 +1217,7 @@
   },
   "rcEndosso": {
     "plan": "rc-transicao-endosso",
-    "entry": "fe1b808aa1cdff3b7bf258ed81f679275535f02655c5bb362d07c92c1fd611fa",
+    "entry": "5baf3579a291964c700cb82e0e15d8c6ef9098693dde5e439b1ad198442d852c",
     "files": {
       "specs/rcEndosso.spec.js": "fab76b0405bedd44681829af5734a6be45b176922a89f1e6ed2c21b1730cb10d",
       "cases/rcEndosso.json": "1b2cf2d15dacf2ac9f7714ecee00f7750badabdd2bfd9cc92d7081291b5288ad"
@@ -1225,7 +1225,7 @@
   },
   "rcBloqueiaEndosso": {
     "plan": "rc-transicao-endosso",
-    "entry": "687dd9720087fb46e60b8b470a94174d46771d4c777e2f86a7b39be99ec192f4",
+    "entry": "a415538235baf49e5b287b0fef229041998829a2e84c32dd1691a093250db2d1",
     "files": {
       "specs/rcBloqueiaEndosso.spec.js": "c6f061dcc6a7be58091b94f7f1bec6056c75844f50c8acf4f269e49a20526a0d",
       "cases/rcBloqueiaEndosso.json": "12ae89a6fdfb84762f5d9162590c5710a9d88b8de255535561efcd3f4ff1741a"
@@ -1233,7 +1233,7 @@
   },
   "ambEndosso": {
     "plan": "amb-transicao-endosso",
-    "entry": "04a81402bc0cb0fdc990df22660cc1b4176655ba5272fb2aad2c4c1733367f72",
+    "entry": "545595316ef0d0f11441fd2d1e759a4e71709320266b3003226cc65a620ee90d",
     "files": {
       "specs/ambEndosso.spec.js": "6aab4d9a60aff8887ec765ce7c39d4fa6335ab76b9113aa97e9cf932199f30e1",
       "cases/ambEndosso.json": "e20d3eec598f06cb2da1aeba54145f1cab0174e920b74b5a89240d53a9e924ec"
@@ -1241,7 +1241,7 @@
   },
   "ambBloqueiaEndosso": {
     "plan": "amb-transicao-endosso",
-    "entry": "9900cbb9388ed74e576a60830b83dce875d780b9816070208e39da49ee9d779d",
+    "entry": "2c2a3350f9ce669fc8ad0a860fc2337378176e3a1e5733c36f408f1ecd1402b1",
     "files": {
       "specs/ambBloqueiaEndosso.spec.js": "75878e8bd04ae505542920051a1f2a29d3d498395661addd040254d0658e8c51",
       "cases/ambBloqueiaEndosso.json": "4211f675101af46f1d123621371fee3d8213f48687ade29aa8c8b64aa09db727"
@@ -1249,7 +1249,7 @@
   },
   "patrEndosso": {
     "plan": "patr-transicao-endosso",
-    "entry": "892ea284eeef4d7a69a4289541fbf3dc5a4f65788b3b12feb384bd7c06389905",
+    "entry": "3030a43ebf4fba0a93c304d298a6773e275cf63d0b81adb66a0b29d1b15f87ee",
     "files": {
       "specs/patrEndosso.spec.js": "8071952defa4e0650087df6af3ae9a507f5e10bc851faf15087408445c8f0b63",
       "cases/patrEndosso.json": "97ef43949c825a947aca1649a8e34bd5148548892607296b3a6b74b7aa105fa2"
@@ -1257,7 +1257,7 @@
   },
   "patrBloqueiaEndosso": {
     "plan": "patr-transicao-endosso",
-    "entry": "39584eacc11c7012d9b4c49cf0290a3452f43eb0e2b99e18b1f69e3f2c650cfd",
+    "entry": "3b954c44a88d2bbb3be714f517b21eebe47f3b3cdb7d2950d22cd08b949d80ea",
     "files": {
       "specs/patrBloqueiaEndosso.spec.js": "b144c9d9e0ab8f89e98de932f67baa904200a51d85f60c6166ac4e2db3eefe3f",
       "cases/patrBloqueiaEndosso.json": "3cdcea0c0b2545945031798637a94c4507518a35410a15461968fc7882072b4e"
@@ -1265,7 +1265,7 @@
   },
   "penrEndosso": {
     "plan": "penr-transicao-endosso",
-    "entry": "0b2d31b2f0bdc3060e570d58efefd628a60ae161c45680327052c2b8b59c8255",
+    "entry": "910b209610721f8db787d7362c5282fc2ab75a7e1d398ea4887e8be3f1442e67",
     "files": {
       "specs/penrEndosso.spec.js": "b351456b32ee007683d1240a498461ce700c2b03d94297f34f8d0983268b9607",
       "cases/penrEndosso.json": "ad17943679f5f130f90c0107a516e53db054f119690ad98e6256615706d24b2b"
@@ -1273,7 +1273,7 @@
   },
   "penrBloqueiaEndosso": {
     "plan": "penr-transicao-endosso",
-    "entry": "676966c32f5b0fe0e3c46af11234beb54a4d309d403264483734aa17da367033",
+    "entry": "d3ec756ef9f7bc2fca98caca33225d1791d370070e2f89e91eb79faa35718b20",
     "files": {
       "specs/penrBloqueiaEndosso.spec.js": "d2f32e9cfdd6ac45c38b95627e9560c6def9ffc7f64f235ea521e5bc9c792435",
       "cases/penrBloqueiaEndosso.json": "6aaebbc9a38212719590a5c66479715844a06a6413c0359a4cac4c3be94e360f"
@@ -1281,7 +1281,7 @@
   },
   "empEndosso": {
     "plan": "emp-transicao-endosso",
-    "entry": "ad90aa0e80fe51ead910f2e96f9cd56c176a0256f5dcab7d8989e0e26306a958",
+    "entry": "c1161858c301e590e274f619dba57a613c3d38b0acbaa861ffac048d07ea7196",
     "files": {
       "specs/empEndosso.spec.js": "40487dcbac1e1e2a8a0870dab9921aea47336f77322d1966fd78adfff2f39792",
       "cases/empEndosso.json": "54e245224bbf15f9e3e2ff2db4150368f8801f464cff8dccfffcf573bd0be1d8"
@@ -1289,7 +1289,7 @@
   },
   "empBloqueiaEndosso": {
     "plan": "emp-transicao-endosso",
-    "entry": "cd14393eb634c5fa1e8262415e40bbf26ca15e667143b72323e0b6f89f15e3c1",
+    "entry": "dd0373bc6f78282eba98c5b304de6ea27dbc14d84314c2c98ce2780a2c045b54",
     "files": {
       "specs/empBloqueiaEndosso.spec.js": "af67a77573c33e95e0afe2352c2eb39c1c9bfa727b4139185a381649dabcb4ed",
       "cases/empBloqueiaEndosso.json": "93071036341d186e6b0bbdd1d153ab7affdcf8c237346799ba6415082ffcd4d5"
@@ -1297,7 +1297,7 @@
   },
   "patEndosso": {
     "plan": "pat-transicao-endosso",
-    "entry": "171ff686fbcb9c6c011167a2e9177c429e6608837625619312ef40430538ab65",
+    "entry": "c9d815c64bb90cede2329d7eb30f0750802f3d9ea5f28730879ccab0c6e80394",
     "files": {
       "specs/patEndosso.spec.js": "9eeb39effc65aad79264e9b60ecf1b3be6226e60a2cecf833f540438e043db12",
       "cases/patEndosso.json": "a6ea567dc198816d76d41cfe6f3cfcad57371782dd63761b9def0b918db82320"
@@ -1305,7 +1305,7 @@
   },
   "patBloqueiaEndosso": {
     "plan": "pat-transicao-endosso",
-    "entry": "01b7cc224b47cbe7d9f2b5004c504359fce8bf590f602b63ccc15c9c98cb89e8",
+    "entry": "c49a4489933a1f06226b8e36949cd346bc48d7165eb08fab1294645d7997c8c7",
     "files": {
       "specs/patBloqueiaEndosso.spec.js": "c5040611a96af6a90d090847fc2021b8f40b4a309d2b6a3f70e25581da7fb7f3",
       "cases/patBloqueiaEndosso.json": "c59d18412d17e0f781be351624c16a9d6aea48dfa9e9bc8add60f922d525487d"
@@ -1313,7 +1313,7 @@
   },
   "vgRenovSemAlteracao": {
     "plan": "vg-transicao-renovsem",
-    "entry": "9b12a85983387e616cd268e6afff7fd7782fe9f94db377eb722da13a20dab10e",
+    "entry": "afd1574910e9601fcb1a7577f52ba493c291bba096d654ae5fb2823a21455dc3",
     "files": {
       "specs/vgRenovSemAlteracao.spec.js": "e94617671839e2cb01527fc52a97dc1d05dabbe79582bc6c193eafc31612e63a",
       "cases/vgRenovSemAlteracao.json": "6edc2d07a5d7d3ef016ac8c53746359e628176e271fb12fca1e0dc2e7978451f"
@@ -1321,7 +1321,7 @@
   },
   "vgBloqueiaRenovSem": {
     "plan": "vg-transicao-renovsem",
-    "entry": "c522df0f8e795d097779436c40517d7354f682d9324c41723e143ae61cc9c6f3",
+    "entry": "0022e7047db1da7096e0d1481128e8daf4fb1c5af5e94ee5c571f376b3959590",
     "files": {
       "specs/vgBloqueiaRenovSem.spec.js": "08aaa429bb3a49c5d1e82887974538ff8158924c0fc9c88360440fda332466ae",
       "cases/vgBloqueiaRenovSem.json": "198fbb90e91141176dde1e393835ba789cd51622af476eede276a3506cc6389d"
@@ -1329,7 +1329,7 @@
   },
   "vgRenovComAlteracao": {
     "plan": "vg-transicao-renovcom",
-    "entry": "6160b2186e2d94f79ffba5494a90598313fbd22f23f8bf418950c06ee38420bc",
+    "entry": "90124de7f32cd3af1eb516c53521cc10665711a434c40eb0348c949a69811ddb",
     "files": {
       "specs/vgRenovComAlteracao.spec.js": "a846a1e505242a03d0cf70cca6b91ecdc745b93210f52eb579e9b14516f255a8",
       "cases/vgRenovComAlteracao.json": "14040ce92e5811ec32772dbc41e63065f34e429aaff8afdb71010e67e01f0434"
@@ -1337,7 +1337,7 @@
   },
   "garRenovSemAlteracao": {
     "plan": "gar-transicao-renovsem",
-    "entry": "4f62c8f1ad7a17b64b5dad44456acdb2a05e58c410260a9c4404e9c3ea3dbeed",
+    "entry": "fe8252ae3520e486962825ba34ce0f31969f18da82756f3da274470ccf3fa49c",
     "files": {
       "specs/garRenovSemAlteracao.spec.js": "6c687de47882cf13fd250b6897c64a98668a663bcc16da7ee5aa93c4b657d86e",
       "cases/garRenovSemAlteracao.json": "819ea59b1bc379f4b54b1c828ef0a188ad1aaba418fe2e3b193db583f9647bb6"
@@ -1345,7 +1345,7 @@
   },
   "garBloqueiaRenovSem": {
     "plan": "gar-transicao-renovsem",
-    "entry": "07b738e5dda72b38f187d39ada2940f691bce64f10f109fdfc1ce8a138ea37a5",
+    "entry": "e3d9e22969f0f0fb3bcc7de034b45b1ae67b136cb0fbc6059729d8aeb3e88e42",
     "files": {
       "specs/garBloqueiaRenovSem.spec.js": "9b6f6d00d8f289662a70a8f5d1510c9235ab859ddeaddece96864a15bca46af8",
       "cases/garBloqueiaRenovSem.json": "f29125306d4e26ea67d273776bbe54eaba01b258e88e860c4023903db73b4837"
@@ -1353,7 +1353,7 @@
   },
   "garRenovComAlteracao": {
     "plan": "gar-transicao-renovcom",
-    "entry": "74d084a676a3e6bd6190d14359c590b49bda873f52e398f2d23ebc4d4c6a1890",
+    "entry": "f5cc94792960ce3c009322de56dae355d34e86b1a6053a8bae8ba2080c43f2c5",
     "files": {
       "specs/garRenovComAlteracao.spec.js": "daf85ba65ae1eb508878321a8f160219b6cfcabf7ed7d165b22e7e8126dab1f8",
       "cases/garRenovComAlteracao.json": "b45c7124710d19d1c3680ec63302558c0a6f9423a23c852d0fc3d432f7d70292"
@@ -1361,7 +1361,7 @@
   },
   "fiaRenovSemAlteracao": {
     "plan": "fia-transicao-renovsem",
-    "entry": "75b579db9079238de584eecb2925fa085ce7c0d98395bbc5cec5d3260b780e57",
+    "entry": "810fa7cb7cfb752df92da873cdef3a090a57d010c10d73b106f2369b62bfb203",
     "files": {
       "specs/fiaRenovSemAlteracao.spec.js": "dc9fe1e59c27fec022fc7bda6d92607a79dddddf0780e86dc14bceaaa3c8f602",
       "cases/fiaRenovSemAlteracao.json": "2b71b42199eb693dbad14d80cc0984320cc2da6f559f33be4d15cf693e38976e"
@@ -1369,7 +1369,7 @@
   },
   "fiaBloqueiaRenovSem": {
     "plan": "fia-transicao-renovsem",
-    "entry": "99e3d0cb69dd94f9b8f1383fa57a3ccc9497a6c4e028433156bb973cebc3740c",
+    "entry": "79e2811d9f73beb69b05355ec9ae8f7fc36f3d25006a5c45d6f1dbce5bdef741",
     "files": {
       "specs/fiaBloqueiaRenovSem.spec.js": "e37e926fbccf05c4fad147799655069afd9e9e80a32eb51c3c3b4e3147121653",
       "cases/fiaBloqueiaRenovSem.json": "442b2ccbe241be37f8df91531419cea3ebf38ccde9ae12fb08823e469276f232"
@@ -1377,7 +1377,7 @@
   },
   "fiaRenovComAlteracao": {
     "plan": "fia-transicao-renovcom",
-    "entry": "d85a5bd2c43ae3e4bafcc187585b6dc0b5f0352f2a2cd6da94ad8b807e2b2192",
+    "entry": "21c3524d1d528e7cf9453b0125fe764dff4fa7c20d89ddf0a252109b5bc87a6f",
     "files": {
       "specs/fiaRenovComAlteracao.spec.js": "cbe5fc9a44ba33179850f6aa419deec1435b0a5053a5948bb838ce13dc2202cf",
       "cases/fiaRenovComAlteracao.json": "54f489ecda8f6f2b53d91e2ef6f4ddd477162eb1e99463f4462031cb37446adf"
@@ -1385,7 +1385,7 @@
   },
   "credRenovSemAlteracao": {
     "plan": "cred-transicao-renovsem",
-    "entry": "dfaff2c13c798a2ec275c434659f330b04c04bdfd02f822c767188128b6faed5",
+    "entry": "bbf2d8f9cd584b1139b7cf539872d6289fd06fbac28f4483e620c1b90bd5fa4c",
     "files": {
       "specs/credRenovSemAlteracao.spec.js": "1829da81361c1239b90c789d26e75d7b7aa82487a239d27520dc0b76703b456d",
       "cases/credRenovSemAlteracao.json": "6fc9642f36dba6930c127bd26381c90450592e453f5e215015eddb40ed2dba6e"
@@ -1393,7 +1393,7 @@
   },
   "credBloqueiaRenovSem": {
     "plan": "cred-transicao-renovsem",
-    "entry": "c056a1795ab79bf52622e26a72ca629ea9f1eaaf5c2c41681b9eabf4c496bd71",
+    "entry": "d60175d32b8105cd34bc55f5c63e6007e62ccc2d873dc810c9079638277b3b73",
     "files": {
       "specs/credBloqueiaRenovSem.spec.js": "320fe73333d662f579c94943bccf70131c2e06773777e9d001cd306e39b716b8",
       "cases/credBloqueiaRenovSem.json": "7e3c7f3d23e6f75c1c47e726f00f85f9bbcce70abbafd1fb0cf06d64c29cd468"
@@ -1401,7 +1401,7 @@
   },
   "credRenovComAlteracao": {
     "plan": "cred-transicao-renovcom",
-    "entry": "35e7cd28c8768952a90a83ad876e4b0c20d5f0d6828868b42ca3d820c29d054d",
+    "entry": "42ff5f9ce5c12e322a502cdc5f7330f124c632a5e4a63345a8e9e3d99175fe6b",
     "files": {
       "specs/credRenovComAlteracao.spec.js": "7ca242a857c544b6115ac211b5a2d23cd220845a5b127531dea6ba7aa895637f",
       "cases/credRenovComAlteracao.json": "8d9ac91f7f9f3bd18970f28ced067f7640c00f5b858a9abe7b98ce61e29793e0"
@@ -1409,7 +1409,7 @@
   },
   "enoRenovSemAlteracao": {
     "plan": "eno-transicao-renovsem",
-    "entry": "78c37d3e47510d45acc894d31f75de81ed30284156875f2e52fb97da852aeac0",
+    "entry": "d602228f704a4f65d9dda07e75cb01d183e76bd2b69d51322630288b8cb145c4",
     "files": {
       "specs/enoRenovSemAlteracao.spec.js": "ed0eb40cdbda26ffa4f3e4f7981f72248ad9d217aa06c8631d722a76826c94ea",
       "cases/enoRenovSemAlteracao.json": "188cbe4425720bea28999ff240e9e37ef2ba9c94f2dba4302a2eb0afce44e818"
@@ -1417,7 +1417,7 @@
   },
   "enoBloqueiaRenovSem": {
     "plan": "eno-transicao-renovsem",
-    "entry": "d11bbab04e7863cad50e2ffb944765e8983f65cd3ccb48659a8483792e081a73",
+    "entry": "8c6ac29d0439f2432acb087d017ebc1c2685ab008dffbde75cc8b524cc6943ae",
     "files": {
       "specs/enoBloqueiaRenovSem.spec.js": "aa9c92472bf9bc888d1ac95892b07d6a98f89dc1ea5ea66f4f329bf7d2407b13",
       "cases/enoBloqueiaRenovSem.json": "0c49c4ecd06816306ee16bdc6138bd87528148f742c149f5f358947625b54a62"
@@ -1425,7 +1425,7 @@
   },
   "enoRenovComAlteracao": {
     "plan": "eno-transicao-renovcom",
-    "entry": "9a39c453168c2fe04ce6c4bf3899313acacaa4ec1917ad3b1766498d10e981ef",
+    "entry": "5e7550f8d9cc25693099dfcd946e3cfe1528eeeb37d0c965e3177418cd1523f6",
     "files": {
       "specs/enoRenovComAlteracao.spec.js": "c11f0c9ac5910b35e34aea6d1edf4d62d4c9a794dc6192e1cc2c3fbaf1e3ca16",
       "cases/enoRenovComAlteracao.json": "cb89578385334eba549aad659489d1246ac26478ee60c233c391477fa35a458e"
@@ -1433,7 +1433,7 @@
   },
   "cybRenovSemAlteracao": {
     "plan": "cyb-transicao-renovsem",
-    "entry": "de715a69d9c723d4f54dd89def0040b7a0553353f8ba42687e53319be200c2ea",
+    "entry": "14266458c0b22198a8a696946e456ca45fb5b631b1ac7e895e858a1784c4b52b",
     "files": {
       "specs/cybRenovSemAlteracao.spec.js": "9e936d425c6fc52421b0c8cf27d643501fecd8212b67f174d11ddca28fb15afd",
       "cases/cybRenovSemAlteracao.json": "adb4093d13283d43197872db4dbbc96cf18d1488a6ba37db0efc9817f289ddeb"
@@ -1441,7 +1441,7 @@
   },
   "cybBloqueiaRenovSem": {
     "plan": "cyb-transicao-renovsem",
-    "entry": "9e1735c6ea44fa35455a0a38832ca10468d9795eb70bf285e1f5d7712f3b768f",
+    "entry": "92048cb540319aec119af77d7f3eafc04a61dea4088f45d5ca28790c9ed5691a",
     "files": {
       "specs/cybBloqueiaRenovSem.spec.js": "209fc55518fd4e62f26826888c26414212df4b72141698082f9f81ca0a2335de",
       "cases/cybBloqueiaRenovSem.json": "2cb7ebd9428f23078f387c1776c14977601061bd16c074fe75d2a3f029507700"
@@ -1449,7 +1449,7 @@
   },
   "cybRenovComAlteracao": {
     "plan": "cyb-transicao-renovcom",
-    "entry": "0653c7eb40747c7bc6ae559642c095e6d413d5a99c4cbc9324477e866ef40c6f",
+    "entry": "67543a8fdf9315d60db2feec9ae0544774838e7af51295a552c02257bb8dd2a0",
     "files": {
       "specs/cybRenovComAlteracao.spec.js": "d83c5f93ec8accd30af4bb4f2ab25ba31742ff01745c3787feb6ba191a4b369a",
       "cases/cybRenovComAlteracao.json": "3e4e4a1a2f80747b7275da473409562a97062aa4f870205bd04b637446d3dcb5"
@@ -1457,7 +1457,7 @@
   },
   "fraRenovSemAlteracao": {
     "plan": "fra-transicao-renovsem",
-    "entry": "df59021f8528f077542045d3785ec4593f6e7714f8914154f00378d0dc52c662",
+    "entry": "219a981f8d41381541ba7d36a44f8702a38dc3f3e2c7f5e0035bf7d2e1b88455",
     "files": {
       "specs/fraRenovSemAlteracao.spec.js": "05f0d248d2779b102399c277dfbddf0212ff1873533cfb7a72a1625d559f3e84",
       "cases/fraRenovSemAlteracao.json": "00dd655a04d1dc64048c1f6c8f271f99d8d542e1912c0a2803ac316b7d23c61f"
@@ -1465,7 +1465,7 @@
   },
   "fraBloqueiaRenovSem": {
     "plan": "fra-transicao-renovsem",
-    "entry": "c64d16e868755b10d82b76c981dd720e608f00e857fff6640f45cca8db1b38a2",
+    "entry": "64685e81d4954d69d3ecb6d47dfe54011f488c9d33244c611201ffa60a4030be",
     "files": {
       "specs/fraBloqueiaRenovSem.spec.js": "fcc3ef11994e94c081afdd0b4a6bb7204fa0f258de7f50070b3185d9ba2fe874",
       "cases/fraBloqueiaRenovSem.json": "899ca4b5b894021634d48a256d9bcbc6c2837f3d0a78a5a18fc1bd700ca9dc9d"
@@ -1473,7 +1473,7 @@
   },
   "fraRenovComAlteracao": {
     "plan": "fra-transicao-renovcom",
-    "entry": "0023c26aaf872b910a7c22548d559842cc273adaf23e32aab23a1ed5efd00948",
+    "entry": "623a5b17b0e5e85960bbaa58126cb623a3b546075b74bf418fd8ae035c6e5619",
     "files": {
       "specs/fraRenovComAlteracao.spec.js": "e86a2fc94c0e30c39daf05627c948bc8fb20eaf9566ee0fb88d5728a52a909b8",
       "cases/fraRenovComAlteracao.json": "429f960dd6687146251c690a92648d31f76209eb8f3bc03af3614bf297d290df"
@@ -1481,7 +1481,7 @@
   },
   "rcRenovSemAlteracao": {
     "plan": "rc-transicao-renovsem",
-    "entry": "6835092d200270d569514e1f81ae864404c2860fb46b04d944ef3354124c3ef9",
+    "entry": "0f651e058aba17e1df5ad3d27da5ae93f31f01915efc0b339b506622d6b0402b",
     "files": {
       "specs/rcRenovSemAlteracao.spec.js": "d9c8011a1e67b7c831880ad0c51e7f7d86fd779889c702a4259e1bc54c97beda",
       "cases/rcRenovSemAlteracao.json": "3d874e0f3afaae88bda17c360a13cf6534f7dc11af9b6d9144fb7822f5bf923c"
@@ -1489,7 +1489,7 @@
   },
   "rcBloqueiaRenovSem": {
     "plan": "rc-transicao-renovsem",
-    "entry": "86a98aa3afe6ba6c4e7198da992ebdf503cc27659152c7a73ced90abd7dc1eec",
+    "entry": "919ec6e7b47935f5ad20630a195c08174b6998be5e6bcf1d5671119b7e6820c4",
     "files": {
       "specs/rcBloqueiaRenovSem.spec.js": "5b99b9a6174b11fb16df95142f1321d49065a348131c77a7bfe7e75ff7fde93c",
       "cases/rcBloqueiaRenovSem.json": "b043ba7cde191e78e5edb66f1d4bd46f1f27cfe8e9fff2d765ea5940ff4b82e7"
@@ -1497,7 +1497,7 @@
   },
   "rcRenovComAlteracao": {
     "plan": "rc-transicao-renovcom",
-    "entry": "56482c25babf79ae65d45cb4ccf57ed918bf5fa4205b110c2f2a45002d4f6b7a",
+    "entry": "78f27ace8b1afdadc649aebb74e6a2f5c0a42dad36defa4f1196889950947cdb",
     "files": {
       "specs/rcRenovComAlteracao.spec.js": "6749a33f8af15a4f0d958476964872a45c89f47f934996cd42c2519816b33674",
       "cases/rcRenovComAlteracao.json": "19fdd2b4130eacec1406c14abf1674ca81814a994d365d6f8d4a978af33275d0"
@@ -1505,7 +1505,7 @@
   },
   "ambRenovSemAlteracao": {
     "plan": "amb-transicao-renovsem",
-    "entry": "58568f293862a370d2c05aff5c5009b2b7be9650c4a62dd376f6a368734fa9e6",
+    "entry": "4b0783ee732cc2a05b301f8100755c9f9ea3e3bf425bfd9954a8fc2316bb9183",
     "files": {
       "specs/ambRenovSemAlteracao.spec.js": "4fafdb3c0a617c39acb8ee28389ff4569c0934542eb43540bd3b69932da09153",
       "cases/ambRenovSemAlteracao.json": "0c675bf9ecfbb7378c6e7cd737b773d0c068b3ac7b18f780b38d3e0049f6c20c"
@@ -1513,7 +1513,7 @@
   },
   "ambBloqueiaRenovSem": {
     "plan": "amb-transicao-renovsem",
-    "entry": "cbec0f714d9fac47b605b7859f6b4157d56da8d25aecae35ff98d9d2f862aae9",
+    "entry": "2dc337d649bc9b55465973b48c9c4449cccd5738b4dbd1f259e188689b8a771b",
     "files": {
       "specs/ambBloqueiaRenovSem.spec.js": "d012a545577900ec7f1c70d98a7f4e4c538981e46040a2ff205c38abadc0db65",
       "cases/ambBloqueiaRenovSem.json": "514ec432f94b5f44ae754f7010e3f41d92591c3bc034923ca26370e81940400b"
@@ -1521,7 +1521,7 @@
   },
   "ambRenovComAlteracao": {
     "plan": "amb-transicao-renovcom",
-    "entry": "053b3206a988bf80d83f3566624e07567facf8c3e5d7c3c2da2e9e5a65ef0746",
+    "entry": "2d4f4f96c4b900366e00a468f349a99d19f4db44a3b74f540f93b6af18eeedb8",
     "files": {
       "specs/ambRenovComAlteracao.spec.js": "7ed1c78363b8c3278ee7452e8a58a75361b8ecca9134f892d2b304ec047c92b3",
       "cases/ambRenovComAlteracao.json": "7573e302abedb1bcd7537cff2410953e1c1e2e42bc1f4a571b4fb6dd8292aaba"
@@ -1529,7 +1529,7 @@
   },
   "patrRenovSemAlteracao": {
     "plan": "patr-transicao-renovsem",
-    "entry": "026f84d460d43ed44bef764f7be911ecb31cada7268608d4453ff84f131d1c86",
+    "entry": "78796e790d82c9d3fb08896b1edc7284f461b37eb61e20aae685b0c972f2af3d",
     "files": {
       "specs/patrRenovSemAlteracao.spec.js": "76398dcc54b1a6f98fb6d2bcacdb3ddf12745151670c60ad484926c05a7569d5",
       "cases/patrRenovSemAlteracao.json": "3ef2aac8976eac0f4f3e047e16ad39a8b422a83bee615af803217b2341ecfedd"
@@ -1537,7 +1537,7 @@
   },
   "patrBloqueiaRenovSem": {
     "plan": "patr-transicao-renovsem",
-    "entry": "b75ad21616880be4fcec1eeec843cfbf71f6d52f4386b893d22fa3667b006784",
+    "entry": "d89a76a0f5e3cb62ae163c3fc7a626e62d2bc98b82c89e2aed95cbb0e2325ec6",
     "files": {
       "specs/patrBloqueiaRenovSem.spec.js": "44d062d981c46af255ad3ca0408a57c10fb334ecbcb18d19e14ce0e004b68e1d",
       "cases/patrBloqueiaRenovSem.json": "62f69ce1e55568ec61dede72cfb00f1e48b31e096937ae1b7989391ead007925"
@@ -1545,7 +1545,7 @@
   },
   "patrRenovComAlteracao": {
     "plan": "patr-transicao-renovcom",
-    "entry": "58e7ba0d005c6e7e345d48294b167d8617d2a78aeb4ffacd76409267ad16e319",
+    "entry": "232c70b017b7890d34e19dcdc4291dbd5187f6878b7079b30dd9a01731aace8c",
     "files": {
       "specs/patrRenovComAlteracao.spec.js": "290de48a17a91faa50cf8c4461523ebe0390ccb5d615cbfb7e8eaa120b449a23",
       "cases/patrRenovComAlteracao.json": "061432d0a50824b17ccf40ca7de708f5884e525dbed85f5b2ee303ec316ee07b"
@@ -1553,7 +1553,7 @@
   },
   "penrRenovSemAlteracao": {
     "plan": "penr-transicao-renovsem",
-    "entry": "4389af608fdc75b245e0f64d2dd4212d9f0024f0493e75f773f6243656ecd718",
+    "entry": "dd26856556fe90cc6115db2509606aa9cbf522763c2cc2d38ff474c8cfd86e75",
     "files": {
       "specs/penrRenovSemAlteracao.spec.js": "a66bc87006face6b26e7d8a705aa46ff2dfd332cf4b51489f7ebdf0475322848",
       "cases/penrRenovSemAlteracao.json": "e2b0b4de6687984cba593b0657a372fdace16dd317f8f4174f2ad9858bea1640"
@@ -1561,7 +1561,7 @@
   },
   "penrBloqueiaRenovSem": {
     "plan": "penr-transicao-renovsem",
-    "entry": "b3ea451660ac86bc90001d586280bf358b281a8524fe8b974b4f43f688041b93",
+    "entry": "483fd40acbf70f9c376123f5959385f5fce4e4a7fc5c1ed4d483154ad798b2e7",
     "files": {
       "specs/penrBloqueiaRenovSem.spec.js": "004bf3f5bae0783a3de62fcead0b12b4f31f2d3c795913f53ec7a614528095d2",
       "cases/penrBloqueiaRenovSem.json": "3a02647c289dd53d9e43949d1ae27973da19ef2423d7dc28497600e5de4d372c"
@@ -1569,7 +1569,7 @@
   },
   "penrRenovComAlteracao": {
     "plan": "penr-transicao-renovcom",
-    "entry": "4ca55a186a67d28623ed879b2c04412953f23a79abf3119c260251f5be4fa279",
+    "entry": "551a8355a24e5749be2d958a119a296eee074507f6b01b38c40af93ed3860c1e",
     "files": {
       "specs/penrRenovComAlteracao.spec.js": "02555ca82ca7d244d52b597cfad4d935e9d633dd606cb2b70c31806054849db7",
       "cases/penrRenovComAlteracao.json": "672ba017e145fb0597ef69e6106eda097c5aa71a2adfa31b9a20500f0cc4fd6d"
@@ -1577,7 +1577,7 @@
   },
   "empRenovSemAlteracao": {
     "plan": "emp-transicao-renovsem",
-    "entry": "263c661e2a790d8124093fd7148107202a756280790442965e719c85d2ae2765",
+    "entry": "270b3390baf79c08cd7b33a4d4ca35246f885ff6ddeafda5e3e2f4c692c3b35c",
     "files": {
       "specs/empRenovSemAlteracao.spec.js": "ec2e825e2656a2f66f90a29656ed92cdd5b4515441cfea16dba79b2eb091f61e",
       "cases/empRenovSemAlteracao.json": "f361b18100f4cfa50c37de0faaedad28d88fccb7d879bd2d19b0f9922eb1632a"
@@ -1585,7 +1585,7 @@
   },
   "empBloqueiaRenovSem": {
     "plan": "emp-transicao-renovsem",
-    "entry": "a6fef673e6f1504ac8b594aa85fa43b3e37234efc8ed3781c85172ff0ba630c6",
+    "entry": "4306583489935cdef2add5b83c5487d5433dd7f0b8ff92b488bf3d37107bb776",
     "files": {
       "specs/empBloqueiaRenovSem.spec.js": "c50ce4ff1caab72810acdcd09d625f738b8405b597b6db4f6db6d0fd98ea0204",
       "cases/empBloqueiaRenovSem.json": "6842ddf0d80bae4b6882609e0732c81c284597c25b0ad3ddd721753c0cdf4d6f"
@@ -1593,7 +1593,7 @@
   },
   "empRenovComAlteracao": {
     "plan": "emp-transicao-renovcom",
-    "entry": "e516baf5064ee6e778f950366a15f939d9c98f9c96c43739068a11526455a116",
+    "entry": "bcab594b56dd3d73196fd542f3464625b3a584e5d3e29a7539e74ba8a8f3b361",
     "files": {
       "specs/empRenovComAlteracao.spec.js": "e644361d69b699e2f7a655c28106e3566f8fef094e2ae335d50e740fd14a37a9",
       "cases/empRenovComAlteracao.json": "7088b6c517878cd1d681a259155b786bcabb3536671966d2bdcace466626b06c"
@@ -1601,7 +1601,7 @@
   },
   "patRenovSemAlteracao": {
     "plan": "pat-transicao-renovsem",
-    "entry": "c463f72993feb0bca0e60367aea4b5a0f46353fe9f908bb8a12ee1a693b37847",
+    "entry": "1536b09399230ed1742b8251f49cf836a96e8630a112a9a70849d255695c7865",
     "files": {
       "specs/patRenovSemAlteracao.spec.js": "578dfaa5b681d136f25c73699cdf003407253f16f1f65c377624d5c8f1ce8156",
       "cases/patRenovSemAlteracao.json": "f052643f66526fe2c893a0f8d27a75c17d94a272749267f6e9d5256d279e489f"
@@ -1609,7 +1609,7 @@
   },
   "patBloqueiaRenovSem": {
     "plan": "pat-transicao-renovsem",
-    "entry": "f79876d2887533a4855eb84083056855f71e832b6e572d2c98c8806138e3c5de",
+    "entry": "c4ecd63e17874f6d69d2bbe6cc17d5a2ec7b66bf668f247e339dfd4e70bf5069",
     "files": {
       "specs/patBloqueiaRenovSem.spec.js": "f1d8b103e7b3ea16aaf129513797ebfd504832b4c76b32055627c3f6473cea5b",
       "cases/patBloqueiaRenovSem.json": "f195daf7e7287f85476d2fa2f00a755a67317111a9e2e20344ffd8cc6ebbcc88"
@@ -1617,7 +1617,7 @@
   },
   "patRenovComAlteracao": {
     "plan": "pat-transicao-renovcom",
-    "entry": "2f020d62e99fbabb4d7bc50855edb2171230eae27d13615d189b3cd0c5796860",
+    "entry": "29e2a1f4e60c4f5f22b22dbf1bce8f0a72deb67729a0e8a70377f7d33fdad052",
     "files": {
       "specs/patRenovComAlteracao.spec.js": "b343fb7b9130dd79e4acd3fbcb00a91f73fcefd9f84da81567ee8f21e73e1e41",
       "cases/patRenovComAlteracao.json": "b0a020df7b8d61b9a193341fe4111616407a652530ef662c2dd5ace9cb10bedc"
@@ -1625,7 +1625,7 @@
   },
   "vgCampos": {
     "plan": "campos-por-produto",
-    "entry": "9b60d5135808fce2f64cdf207388854538324ceb0308a90be52f5fb926ccbbec",
+    "entry": "4c6583563c960856167d84cfb8434975d1732d3abf436809f2096c3e493b237c",
     "files": {
       "specs/vgCampos.spec.js": "b48fc93e493a7c2ebf32cae7451915490c474fb7997040e55f803ca4c95a8002",
       "cases/vgCampos.json": "97cd862c6c233086b078c6ed159419c04ab1a3733a54ea72ebe7a081ccf5b502"
@@ -1633,7 +1633,7 @@
   },
   "garCampos": {
     "plan": "campos-por-produto",
-    "entry": "b32851019b051268a9d999706917961bbaf63641f611942de2074f91cb94d01f",
+    "entry": "aeb0f79673ea47fda362874fe3a5cccca4d74f04ebd4e3e22d617b3a1f44c829",
     "files": {
       "specs/garCampos.spec.js": "0af563b133f7954f78b80b2f04404f3ce5ae4f9d10c2edcefc15c43f6ac8e717",
       "cases/garCampos.json": "40a2b7497789d1cc08daa309a3d16f0460589e0e6dd86dba7581a9d54adace9b"
@@ -1641,7 +1641,7 @@
   },
   "fiaCampos": {
     "plan": "campos-por-produto",
-    "entry": "45c6974a0cfbabaf3b13379ec5bf14071dc9020e3ca268311d9d3fb97f278e1b",
+    "entry": "e0fd5ba1482ad2a1837546cc1910adfbf85dadd51fb97d88ddac03011cbca0d3",
     "files": {
       "specs/fiaCampos.spec.js": "be2fbe20f1d50afe6fd864299624318f4b9bb5f8df03257eacc47026201c4fab",
       "cases/fiaCampos.json": "dbb653d87ae02db6264082eea6518b47ab067acbc026050918ac243f7b734b0f"
@@ -1649,7 +1649,7 @@
   },
   "credCampos": {
     "plan": "campos-por-produto",
-    "entry": "7d568f7ce0adb595e4cd52506708bf438a8a5a9cc45ea3f21835805d47c84f3f",
+    "entry": "9212adbc410514a047e1898d2a6cb4f89f5069f663c1f450bfc34fa494f6f898",
     "files": {
       "specs/credCampos.spec.js": "d0567b01cfa98cb03d3cf432b1d2ccf1412d3082318ecbe6ab0d4a08c3ce24a6",
       "cases/credCampos.json": "60858ee91949585d2f5fbc558fd1eb382a3a6d97b620f5ceb03cca7576b429f4"
@@ -1657,7 +1657,7 @@
   },
   "dfiCampos": {
     "plan": "campos-por-produto",
-    "entry": "c608f18331f65ae3e7f2825652a0c86c43ca8b6faab872f72a136bbd50c85b2c",
+    "entry": "04c19a0a994f586b2e0307d9727be52456a97e22826db891e44323556a865e8f",
     "files": {
       "specs/dfiCampos.spec.js": "1e4e3aa4f74e4f0b22950359a16a02490f6123b5c56113ba8c6b4caf4ded5e2f",
       "cases/dfiCampos.json": "b64c9b323428a88efeb952da9f855b90b9d7221b2a9aa3397128b238695ae59d"
@@ -1665,7 +1665,7 @@
   },
   "viCampos": {
     "plan": "campos-por-produto",
-    "entry": "4e00bb694673805579f352a38bfcfdbad14466e948fd7ada966fa3dc12b937d4",
+    "entry": "cc58c421b94566b69e897bf7db61a7fab1e4008446952b9d5edc71ce087075da",
     "files": {
       "specs/viCampos.spec.js": "4deb4436ff214dcb1c660fabfa88d81f9a47dd8d642585e1ace89c6ce5e3fa90",
       "cases/viCampos.json": "76a7fc919634ff759095428130956653fa2e4f8b1fa9bb98cf7ae4cb4d462e78"
@@ -1673,7 +1673,7 @@
   },
   "dnoCampos": {
     "plan": "campos-por-produto",
-    "entry": "fd39b62c97ee0d06fd97fb3a04e55b7b50f4941680000b7be9528f1fe1b8943f",
+    "entry": "2610e8f7fb805f5633edc804778325e4c5a06a89f6945f9065597440ee52c6ed",
     "files": {
       "specs/dnoCampos.spec.js": "46b00007bdd670dcd4197c7915f7931067f496fce5a64e70b4a228a9eb9bcae8",
       "cases/dnoCampos.json": "4ba1e93edbeaacbf89d34498cbb11743a23a4e09f16b33ab27576eb56485d8ea"
@@ -1681,7 +1681,7 @@
   },
   "enoCampos": {
     "plan": "campos-por-produto",
-    "entry": "c8a0a32a972a869731516aab25f7daf2a4f07f326f487cdda498487a80b16f6e",
+    "entry": "02b2d8c6ca71cc04b7d06528014eadc5d2a01a012ccab3e741cf0960301c5602",
     "files": {
       "specs/enoCampos.spec.js": "02446ea9fbc9c41f0565c529ad76d14f6a0075b7ae03fb6dbb4c6b291af6fc6d",
       "cases/enoCampos.json": "b1a380147ae3bc2a7acbabfb4b3c914ff94dfaaf6e269227904210ccb34d7384"
@@ -1689,7 +1689,7 @@
   },
   "cybCampos": {
     "plan": "campos-por-produto",
-    "entry": "66cd62bbc0a7d8c94d54985f0f65d7778a1fb8791714ce3f0f29068976e7a2b2",
+    "entry": "75c4ef3ca0dcf834a6e361d3822d7e0b702dc9d23215d2fed963ac8178b537d7",
     "files": {
       "specs/cybCampos.spec.js": "aa85cb71d6dc0f0a0b90567753e4055f58a3c103ebb6c826d877c6352710fd15",
       "cases/cybCampos.json": "f3f511a96fcac5547bc2d286a0747cec61942b00ecb45df8c259afc0c35e9c3d"
@@ -1697,7 +1697,7 @@
   },
   "fraCampos": {
     "plan": "campos-por-produto",
-    "entry": "9fd119489fed1d24e6c4dbf40cdc7e96a73dc393ddd135e8eedad2b2c2388cfe",
+    "entry": "d274c35f2c325b76985d9dee54231455481d1d8d69c80e4700f60be23edcd643",
     "files": {
       "specs/fraCampos.spec.js": "d82b8762708655f5d4f714224e49c847d808dcc36b9eb9b1fb71d0b18c5da6ab",
       "cases/fraCampos.json": "7f697812e6bcca38e4afcdb82a70f3ccaf7a022930fc67570ab68fdf617cd01b"
@@ -1705,7 +1705,7 @@
   },
   "rcCampos": {
     "plan": "campos-por-produto",
-    "entry": "a939fe42faab839844cd4cf1bd286195b8c1aeded35a91bd5fe021854c83c5fe",
+    "entry": "c3f48877915b9ad531b9dacf755b3673e46c7754fecdfb9a20696496828c5043",
     "files": {
       "specs/rcCampos.spec.js": "54d3ec3b39060ee9b2faa84773669db5809f4be8fa769c3f7362c99b022c8f68",
       "cases/rcCampos.json": "5ea1325cc08ebcd818d551b3c7decb899677b61820832c12eb2720fa2bcbce01"
@@ -1713,7 +1713,7 @@
   },
   "ambCampos": {
     "plan": "campos-por-produto",
-    "entry": "f96e51265ab7adf4f82f177d407bd3f18696b59dea5fa22758783cd9dc64f4da",
+    "entry": "b5c52dc08745f41241accce0261df2f622a2ace683f2a3852c191cfef285ef27",
     "files": {
       "specs/ambCampos.spec.js": "8f8d3d41fe69bff427729683263585ffbcb2b93f3db8e0326cee5f87f2a46a71",
       "cases/ambCampos.json": "ecaf9a538add839a4095a94eb00d144eac169ccb7a5f33d06550619cf311db3a"
@@ -1721,7 +1721,7 @@
   },
   "patrCampos": {
     "plan": "campos-por-produto",
-    "entry": "96e07202a43b64f9e7df5beacbec681786da86ccb587a1c60ef07b60698827cd",
+    "entry": "9792d3a4b6be900b70db9a6f1420ff6515dacb1bed90790681f801c9bcec358b",
     "files": {
       "specs/patrCampos.spec.js": "025aea10e9a68a5584388e0a300a6b6ed77e81757dec17169523364cb4fde406",
       "cases/patrCampos.json": "79f103b2873cde79c25da216e5f6618e8c09489a0314fe3c44d1588b5efef9df"
@@ -1729,7 +1729,7 @@
   },
   "penrCampos": {
     "plan": "campos-por-produto",
-    "entry": "106afac29c336b274ec819cd840522a8575dcab817f559ca7e05ab3a0e9b6f28",
+    "entry": "bb32e17117f2e8b17e2665d2025c04026cf534fecd734dec7ff18850e80bad14",
     "files": {
       "specs/penrCampos.spec.js": "5815655794a73e1e67c7c2c78401b948ccb11fc5a831f9cb5730361d868abf62",
       "cases/penrCampos.json": "c1e80fc71fb1d698589f29b1da92648f63428d42652e1d71099977f15ecc68e5"
@@ -1737,7 +1737,7 @@
   },
   "empCampos": {
     "plan": "campos-por-produto",
-    "entry": "14c7bb6e0250bb1d841384dfd99d8c5b242e0a69ba9c6326d63326adfee891c1",
+    "entry": "111c73f3081a96c53098daddd5696bc258593fe17e3ad2c05b7698ce66368d39",
     "files": {
       "specs/empCampos.spec.js": "71044013637474bd5ee788d7dbf0454e113de4a4b51e0f10a193a181e3cd8f28",
       "cases/empCampos.json": "151df7aa6a110799c979d967ddc465a6589b256b40d02837348e346cd7bccfd4"
@@ -1745,7 +1745,7 @@
   },
   "patCampos": {
     "plan": "campos-por-produto",
-    "entry": "900c8f6982dba0ef39cbfd218e8634fd48edf08095db4975cfbc63385b6e6f27",
+    "entry": "2472b956a39f19241b21e5913f398ed4daa840d00ad066cae1ddfe668ff3aa0c",
     "files": {
       "specs/patCampos.spec.js": "012b2636c0e07ae999b124d44258439a7b8532897922e762b95a43c31235847e",
       "cases/patCampos.json": "845f7fb07c16cd0205ef02ebca10a10b994b8c3ee375b3a479f0069a2a746caf"
@@ -1753,7 +1753,7 @@
   },
   "dnoCriaCotacao": {
     "plan": "dno-transicao-cotacaoui",
-    "entry": "aecbe59a86db81db8833d180ffea2d87c626af762398594c4a584489cf6d21dc",
+    "entry": "0c4b9a82f6771002157cd8b70643d4bf9b319f7c0773b40ccffe5f8a5e4e0e23",
     "files": {
       "specs/dnoCriaCotacao.spec.js": "748f4ad6dff2089d350fbf1d778b4d688a31bf8b12db27a35415a4e4003dc845",
       "cases/dnoCriaCotacao.json": "3314db16b7099a897ad27a96e279a0331b2dbdb5e447c9e824073430a53778ca"
@@ -1761,7 +1761,7 @@
   },
   "vgCriaCotacao": {
     "plan": "vg-transicao-cotacaoui",
-    "entry": "e46ed211eb9a80573114fe42f796cbac5407b02cb8a92dcfe4a165a953ac90f6",
+    "entry": "346d469c5a5d905f7b915c40ad4371a442b71a2161b878ecc84d61f78ccf8517",
     "files": {
       "specs/vgCriaCotacao.spec.js": "46b3177cdc2b2c10054c2ad1d8998fd0adfdc0c45e1ab30c67da2562a26e558d",
       "cases/vgCriaCotacao.json": "3f693092d5518ee57640fa07fed1af556303a21b5a978bf8886548d80f2e6fa2"
@@ -1769,7 +1769,7 @@
   },
   "vgProprioCriaCotacao": {
     "plan": "vg-transicao-cotacaoui",
-    "entry": "5b3518a74902713089b0d6ed795ba1351f088fed98cfee42301c1ff3272b00fe",
+    "entry": "6987f2a57951e7dbe76523597f6aa53022f25692e96b136bda1c8b9fabfee035",
     "files": {
       "specs/vgProprioCriaCotacao.spec.js": "5dd82ef4be0c752b7263760f9e269e443c2a42669eca71e73742e43089d6276e",
       "cases/vgProprioCriaCotacao.json": "43c9b2cb8fb8ecb95e3c601fbab2ce394388bc62aab6592feefa2b027147cbf8"
@@ -1777,7 +1777,7 @@
   },
   "vgParceirosSemItau": {
     "plan": "vg-transicao-cotacaoui",
-    "entry": "1b7a60259d175ecc33609594f794ad0aa12db8ab2ba720ecb369cb93ebf14aec",
+    "entry": "b1c80b37bd0330ca86cb124fbf0a41cd90a9670c84cebc591193dd63cd14945a",
     "files": {
       "specs/vgParceirosSemItau.spec.js": "c4b52a4bad25f22bee031fa874ddfc638431ad464f13d09760eefed9995fe949",
       "cases/vgParceirosSemItau.json": "9b428caf3dd54e82883b7e1dfd66a01ab1dedb1d1760cf9175cd488e2dfb2aea"
@@ -1785,7 +1785,7 @@
   },
   "dfiCriaCotacao": {
     "plan": "dfi-transicao-cotacaoui",
-    "entry": "3fcf66209c28f17d662f21c62cdf3848766b142889f427ffc92793f675b873a1",
+    "entry": "8cc2146f6b69bdc12325a4b5ec8610ed55d0d262392540a1e191bfd48e04ab7f",
     "files": {
       "specs/dfiCriaCotacao.spec.js": "c1060b9a95d85b74c1590abb7a2140f84205256f919d7a01d4a950c11103454d",
       "cases/dfiCriaCotacao.json": "d93ade12015ffa62ada7647daf4c61cc1372e97e3dd42450a94d340555a8d312"
@@ -1793,7 +1793,7 @@
   },
   "dnoModalOfereceItau": {
     "plan": "dno-transicao-cotacaoui",
-    "entry": "7cc5083f207c949d98c84ed91e9721a177c1658f4fbca212e84402c1279944b1",
+    "entry": "0dea17a1128bcbfcfe6aafdce4eae1372ef6e57109ab26418ddd9d43ddacf064",
     "files": {
       "specs/dnoModalOfereceItau.spec.js": "f8a131a265e4c22b66c0a6cc44ff89d0e5e75072ddd9429d659d3f9c47328319",
       "cases/dnoModalOfereceItau.json": "1864a8cbfbf7f3bc88c798f7b2068df854beac1a2ff87d12d6c76c137c49b5c0"
@@ -1801,7 +1801,7 @@
   },
   "garCriaCotacao": {
     "plan": "gar-transicao-cotacaoui",
-    "entry": "c7b15dee806c7443b2428d25a6ed83b9ff716028479474163d321e356ac306d3",
+    "entry": "7a6ae893a59cf970d7714660d6d856270d05d04bb1a0e741df0f1b1c81680f3b",
     "files": {
       "specs/garCriaCotacao.spec.js": "f2a7c01a29d525ad33476e98b60568edbd9fba3d09f2e7c5d26381e81279545b",
       "cases/garCriaCotacao.json": "057d576ef7bfc76381348268483e456abd816834328def410486a82d3fd9f989"
@@ -1809,7 +1809,7 @@
   },
   "fiaCriaCotacao": {
     "plan": "fia-transicao-cotacaoui",
-    "entry": "d8ebae575f15ffe1b544075382344c42418287ba19869ae862f31b003e5012e3",
+    "entry": "764cbd2bb08ab0afa1afcbed7c2a7db3645edd961a5c00cdf85bf10cc516507f",
     "files": {
       "specs/fiaCriaCotacao.spec.js": "4461491da136a54f6487353650c3fa160c7ec97b465b6bf4be759da2fb313294",
       "cases/fiaCriaCotacao.json": "0afe059b00deee197d8514c1bc218bad77d2f6c824331f54b51744f4eac716a4"
@@ -1817,7 +1817,7 @@
   },
   "credCriaCotacao": {
     "plan": "cred-transicao-cotacaoui",
-    "entry": "4232c1c735e873ef59eadf03c7aeb5a95841ad183fbc0fac9101161ee99caddd",
+    "entry": "c67bfde80fc6cb22df0787e64def30edcd5cc9952ae262aa103f47b6cd9afb43",
     "files": {
       "specs/credCriaCotacao.spec.js": "37f9bc807aefc3cb41fc04e6968d91bbcb8f062514dbc8750d17ae1d77c0d7df",
       "cases/credCriaCotacao.json": "cdcc19bca9d4e11cc422581713edf062b109801c6d06ccac846243bb3bb64f1f"
@@ -1825,7 +1825,7 @@
   },
   "viCriaCotacao": {
     "plan": "vi-transicao-cotacaoui",
-    "entry": "abe87670d0d99803ac2ee4e74fcf82b401e6b7209ea9430a5e04232db587fa8b",
+    "entry": "b32f262d0f5857f662dbc20b7757972c39ad9bb31cb6020e9ff7ceaaae6e0f25",
     "files": {
       "specs/viCriaCotacao.spec.js": "9a341051135aa7b0704a90888516fc30f441d33c08ac2cec3bab292893843337",
       "cases/viCriaCotacao.json": "5f17982428ec59489e9d7ef5e8b6a829708c47ed3923b859d78b99864c1e57bf"
@@ -1833,7 +1833,7 @@
   },
   "enoCriaCotacao": {
     "plan": "eno-transicao-cotacaoui",
-    "entry": "187068b22c5af83e100101a2979be3c8f5355db8e5646820f05e44ecc990d818",
+    "entry": "ec8d3c757ff8767130474402362c180650ad6f128ab16a85b3222864162d9684",
     "files": {
       "specs/enoCriaCotacao.spec.js": "cc1e12d655107d42cf4e648466cf5d69be4fd997aaa7655b573a7ff1e4796f89",
       "cases/enoCriaCotacao.json": "f451c8ea507b85422b07fccea7c82a5d086ef1525469ce28de9cac51f3b8270f"
@@ -1841,7 +1841,7 @@
   },
   "cybCriaCotacao": {
     "plan": "cyb-transicao-cotacaoui",
-    "entry": "6acba7b4f502988dca868b4e3c8b0f733c43ecb19738f2dfdc1151d6766df442",
+    "entry": "00c780716d5e730f464303fb98f58cb510635ef1afe1d4d51d4e848b3accd3de",
     "files": {
       "specs/cybCriaCotacao.spec.js": "d17f51ef6bd2889c96018f54f2128cc325d37594ae4e9d8366cf4d4b0f7c30b2",
       "cases/cybCriaCotacao.json": "d65cc028d184eb83d8f4e1803403af6918f34415bc1825afafb070820a411269"
@@ -1849,7 +1849,7 @@
   },
   "fraCriaCotacao": {
     "plan": "fra-transicao-cotacaoui",
-    "entry": "1a7e2564974b06484a02192b32023a419ba3a7560b10d22c2c7c5ec1150103e2",
+    "entry": "08a9d56c12016baf83c69d768db0488aeefeea2f250625ca4915088105333cdf",
     "files": {
       "specs/fraCriaCotacao.spec.js": "36312bad371906df02bf5cbe22fa8b026ba4f9f88fdd272e1c0a39b26a251812",
       "cases/fraCriaCotacao.json": "1a959334f52a8e0d55d0cd81f6aea750983aea4c50ef6ce95d27881023e08432"
@@ -1857,7 +1857,7 @@
   },
   "rcCriaCotacao": {
     "plan": "rc-transicao-cotacaoui",
-    "entry": "b625a079ab99648040d8d3a38dcfc6bc6424a447e96c901a301f359dfa7c7602",
+    "entry": "69ffe77fbe314a18d6ccb0f84e0aeef3321046760d64ebd7acb056cdc533f554",
     "files": {
       "specs/rcCriaCotacao.spec.js": "a5532803dc5e5463a55cbe1299f05dc128466df438ab11141f13dc6d31f61f6d",
       "cases/rcCriaCotacao.json": "dc1b09ea717b70067aa2b66d6fee7581d3c38f4c89950efc3b6b7423ac8a6284"
@@ -1865,7 +1865,7 @@
   },
   "ambCriaCotacao": {
     "plan": "amb-transicao-cotacaoui",
-    "entry": "8fe33d5480b87291d89aec4991bb598e231dc43b274c80e96eed182398684bf3",
+    "entry": "dd6327fd00117ad9eb5bb1b166cacef5373c264508796d47f2bac5aa39cb01cb",
     "files": {
       "specs/ambCriaCotacao.spec.js": "ff939167b7bb71e8d4dd4e57e5249e3d009e707b965097bf385dbc549a5d9f6c",
       "cases/ambCriaCotacao.json": "c2abcaa160846f0d333337020bb88f85517c3739dd67756f5ea5aa93e7a462fb"
@@ -1873,7 +1873,7 @@
   },
   "patrCriaCotacao": {
     "plan": "patr-transicao-cotacaoui",
-    "entry": "9e0f81fcfafd0317c7bdddf8329cc94c8b6a018d300d31ccf4c2aed7768109b0",
+    "entry": "607b9a5fe58c65dec13d957283d50e623da33ef9fd67a417d5b8716fcc55cfb9",
     "files": {
       "specs/patrCriaCotacao.spec.js": "6b746acd2ed189d012ebd38a72e58e624b4f6f433137bfbe549e870b3a451603",
       "cases/patrCriaCotacao.json": "c5df595059e2db8f1c7e809ba35c0dcda69192ec4708624cf7942036f6c7c2a3"
@@ -1881,7 +1881,7 @@
   },
   "penrCriaCotacao": {
     "plan": "penr-transicao-cotacaoui",
-    "entry": "747f5fbb455bf41dc8b4e885f8cfcb96ed7064f4ad532ef1b24b90c570938457",
+    "entry": "a36bc1148db2e87b7ccea9476c91efe3bfc5f0586299b7698d60ee6b9e0d6153",
     "files": {
       "specs/penrCriaCotacao.spec.js": "708a20e03b5ae3e8d44b8347ffd7b8c4fdbd3489db9c29c6e721ad6280987ca7",
       "cases/penrCriaCotacao.json": "e46da500e1bfc47c6b1d9484928404725e18bf645c7adf392b92cee6c1914f36"
@@ -1889,7 +1889,7 @@
   },
   "empCriaCotacao": {
     "plan": "emp-transicao-cotacaoui",
-    "entry": "3f6c26fd53383d4eab9291c3a623d476476f1c8874a25193bb2b5aa85771f46b",
+    "entry": "4c3366d44184ac6a19b640b4df0e6e701a742f7bccad482cb999bb7d5f6f20ad",
     "files": {
       "specs/empCriaCotacao.spec.js": "f186d9319f907388a4bdb21a932a1ae04b4ee7317411f385d196d69020d78959",
       "cases/empCriaCotacao.json": "c72978c54a210ed34b6a2722e10a885d6debf8b2e2251b155d4c2e69fa1c87a2"
@@ -1897,7 +1897,7 @@
   },
   "patCriaCotacao": {
     "plan": "pat-transicao-cotacaoui",
-    "entry": "bb1daa3f76267a29c5f803c185df34105112511655c4ffe7e02499c5dd461866",
+    "entry": "f93f732d2e7d1c4556174e7123fac3a2f8114e0c2e3e42eb3b1fb4b7572b24ce",
     "files": {
       "specs/patCriaCotacao.spec.js": "8f993742f9f137d384e6016f925bb35054cd3179b60c9974c544321fc81f0838",
       "cases/patCriaCotacao.json": "201148139923ddda99944b6beae2df29a30d4b56dacef2b41814355740fd873c"
@@ -2033,7 +2033,7 @@
   },
   "dnoCancelSemAnexo": {
     "plan": "dno-transicao-cancel",
-    "entry": "dffd4d7506c16fb91453f8c613c28e672446f43f6f49360a21ca75d1c6237732",
+    "entry": "de7bfcb145472e5a5ebeff2a5d854f2a4638c6211507e82e1f4b75d0c16ea70b",
     "files": {
       "specs/dnoCancelSemAnexo.spec.js": "17064d4865239ea7a9bd7242343e5c20ace2ec6c8a8e8d5544fbe35aa7250536",
       "cases/dnoCancelSemAnexo.json": "53c4807ec5cfb827167dc3836cfd3c940bb7481eb792442cd2f340d197e1a875"
@@ -2041,7 +2041,7 @@
   },
   "dnoCancelComAnexo": {
     "plan": "dno-transicao-cancel",
-    "entry": "36688362b8669abedb49b4659b7a52e46bc2f01061f12cbe6e5b92d8e182f62f",
+    "entry": "76e19dbaa65c6eaf8b5d6cb4532fa36b2dd1160985329381e9c015b73449b21b",
     "files": {
       "specs/dnoCancelComAnexo.spec.js": "e9fb096a2682ae3f8c0496081dcf46147343fb08272a3ae74018b5ba7897230d",
       "cases/dnoCancelComAnexo.json": "ae8f85a15505365c241b152f288fb4a1d144dc568485dbf1be4e9aff6cfdbb8c"
@@ -2049,7 +2049,7 @@
   },
   "dnoUploadAteConcluir": {
     "plan": "dno-transicao-cancel",
-    "entry": "101f78f1de74eb8770731f0d375d8b06e8df41dcab5192c87bea0e6d242f0b29",
+    "entry": "a1fcf3190132ecaec62bdf66d627cf559d566573949105ae9855db0f66636209",
     "files": {
       "specs/dnoUploadAteConcluir.spec.js": "fd78c036bdc77d7de1fa7c99aef745f0755e603a5f00d7c8f0fee9d749951300",
       "cases/dnoUploadAteConcluir.json": "d485b4bca178d7ce101bcda302e9676ee0f80009d7e876c97868f5f209112409"
@@ -2057,7 +2057,7 @@
   },
   "dnoMarcaPronta": {
     "plan": "dno-transicao-pronta",
-    "entry": "7b94a8d86c8d3f1a2f805b1b4a1688e2358f68f1e77985eb6616b7963d93b9ba",
+    "entry": "eb38a800c0879a1028350313086b2a4ca45e905cbff84810a66cabd92748798c",
     "files": {
       "specs/dnoMarcaPronta.spec.js": "40ee46ac9c728b8d02e0f4586b677ad0ec14bd7a2e9382ca209c6a14bd16a6b0",
       "cases/dnoMarcaPronta.json": "4e1812a83db063bd0c0ee2c999cc102d3775c667f8068d355f1636ec7e07913a"
@@ -2065,7 +2065,7 @@
   },
   "vgMarcaPronta": {
     "plan": "vg-transicao-pronta",
-    "entry": "2c0a617d3f5c4383a285d281ed40a861972eb59459c99432a68ef49ab20acc3f",
+    "entry": "5a43008ab379774542eb537320ed7e1f0f4e38ace545b99733804a6ea59d1b14",
     "files": {
       "specs/vgMarcaPronta.spec.js": "cf9be7e27ed6c2e7d5a321d7c8cc323614e6610a1dca5fdb798237d4bc547034",
       "cases/vgMarcaPronta.json": "e1f7d4e0fdab4b8b845b1b85d9ee539a9ef5d6ef5a7531302fdd57d96fd464aa"
@@ -2073,7 +2073,7 @@
   },
   "garMarcaPronta": {
     "plan": "gar-transicao-pronta",
-    "entry": "8a1b2163b4078d06212263d587017647a3b092b0b197a6d86843797596b90ede",
+    "entry": "aae38dc474787a709d948f51374ad6dc9522286fae0d86cf7f79e46c646c2412",
     "files": {
       "specs/garMarcaPronta.spec.js": "6d3261d79459d975d63560c7973b10784715bf94d01663ab7fe4dc759cc2b987",
       "cases/garMarcaPronta.json": "38578ca5ea6af8bcc755139552b34e613e34a906c067f60f601746e6075c9266"
@@ -2081,7 +2081,7 @@
   },
   "fiaMarcaPronta": {
     "plan": "fia-transicao-pronta",
-    "entry": "aeb4df4d02800dd1fcc35dc0c47195b0d41aee69c8238445be495a405e353b11",
+    "entry": "cbf960ad7adacf1255e0c066322ee40753e78f78bbe13a5a8b3c59c2e95cba3e",
     "files": {
       "specs/fiaMarcaPronta.spec.js": "5c9a9184b4ca4ca40109dc0d12dad21862c0e65be8bf97ef633dc34b4ee94dc2",
       "cases/fiaMarcaPronta.json": "1e264bbceb08e5b3acb60084ed94923d96c6deecd671428c0486b87a9a9ce1d3"
@@ -2089,7 +2089,7 @@
   },
   "credMarcaPronta": {
     "plan": "cred-transicao-pronta",
-    "entry": "823542406c5cc0a57cc9d26b2a035d6a0671703f3ff1d6b05049d735b911b142",
+    "entry": "d8b9cee7b3d7a3dfa3fbd50beddc5701d3b2b9e21596bd7950b55dbedf3448e4",
     "files": {
       "specs/credMarcaPronta.spec.js": "9ca0baa652554a3a55b2d304a7afbc60fc40e5d3475c6d845ce908a720f83f5e",
       "cases/credMarcaPronta.json": "7682f6ed5b7d8b6eddc1ad75eda91993f416034d6f66f45592d889d91ff3f396"
@@ -2097,7 +2097,7 @@
   },
   "dfiMarcaPronta": {
     "plan": "dfi-transicao-pronta",
-    "entry": "e9e7255609ef28f6f3f981761773380dcab49780378709aab13e4175a7dc6b50",
+    "entry": "bfafafcdcd8df556e8653539593ccf260fd9897341b5fc8dd9e49080ab5532b8",
     "files": {
       "specs/dfiMarcaPronta.spec.js": "d8ae9ed13f5292fff17653f8e5050955300a38c680562654d36669f072066dc8",
       "cases/dfiMarcaPronta.json": "c2282d6a14626a7bd8741321da4d691d07da356a43b66fc76ee2bbbdb18380cd"
@@ -2105,7 +2105,7 @@
   },
   "viMarcaPronta": {
     "plan": "vi-transicao-pronta",
-    "entry": "c3169fed7e8b5e453a7279158e6ca659c48df94285adb61da645a4c0c31a0bfc",
+    "entry": "a2d9b462254615af1d3a8e4f7739bbda838eba7882c6aaaea66a98a4848a2741",
     "files": {
       "specs/viMarcaPronta.spec.js": "11c12ac233161211e2f8f9ee1ee64efe85be590e06757a565bdf75770f131146",
       "cases/viMarcaPronta.json": "fee970454d55c15f36454bebd5bd58aee44bfbc84747a5ebc1108d31afdae38a"
@@ -2113,7 +2113,7 @@
   },
   "enoMarcaPronta": {
     "plan": "eno-transicao-pronta",
-    "entry": "350627e5246f424c721a58195f271e7973cb5819454396eb1f7ee21ab044ded0",
+    "entry": "cbb635725eea77f69bc0cf8eec772261fefebe6da53c801ebdc931c841882267",
     "files": {
       "specs/enoMarcaPronta.spec.js": "3afbb8999c958abd71eee76b68102f1a2fc79a3f280f92e379954855206b3407",
       "cases/enoMarcaPronta.json": "dd9584d582b1b3ffd2cb2c678c839d1fb43ab0170f0e81e5c4087cb3d8a57f2a"
@@ -2121,7 +2121,7 @@
   },
   "cybMarcaPronta": {
     "plan": "cyb-transicao-pronta",
-    "entry": "f082a603635493f92a84beaec51e10d1f498c485a542635f7136a94e1c0c45ff",
+    "entry": "b87286530e785469df546f251593eb004974a93369ae1d230ba2f6129c3b2138",
     "files": {
       "specs/cybMarcaPronta.spec.js": "698c67c5cbedd77f9f4d05745134fdcef22ff5fc8252eb1e1808e99837b9bb5f",
       "cases/cybMarcaPronta.json": "0eb1f0370e05cc037877e70c12efa5253fe0cf7923735a76cdfe93fb1956a4c9"
@@ -2129,7 +2129,7 @@
   },
   "fraMarcaPronta": {
     "plan": "fra-transicao-pronta",
-    "entry": "f577a3fa219b83dc6e89ad3dc2847c509a4c28256b4861ea8612b9c463a65920",
+    "entry": "72564e9193773c02b5381dd21ced0551513fbcd499d00dc092c182a211ea96ec",
     "files": {
       "specs/fraMarcaPronta.spec.js": "cb7e34b12ca9a7acdbadf8d1f97dd1e3aaf16cf207f2de9c209ff36a90c9cd85",
       "cases/fraMarcaPronta.json": "937b0ca79d6bbdbb7c22ff39f1ebc596fafd53a530876067ced2f96681ab5847"
@@ -2137,7 +2137,7 @@
   },
   "rcMarcaPronta": {
     "plan": "rc-transicao-pronta",
-    "entry": "053ea4193b68bc1360a1b8ba7ac09d59c684e8a374f39253d33f1169d6efcbb6",
+    "entry": "c5bbacd72cf5a4ee7047da9fa98f6dac25f5a7032b1c3fb0861894120c75c085",
     "files": {
       "specs/rcMarcaPronta.spec.js": "5071f9fe8f665bb70ef8008a8c26b1ecea92574d420c5923893d1ddc4791e457",
       "cases/rcMarcaPronta.json": "9974f02e35337feed10dd28e6b0ac9964a8864ed5975fcaa639e7cc015faa90d"
@@ -2145,7 +2145,7 @@
   },
   "ambMarcaPronta": {
     "plan": "amb-transicao-pronta",
-    "entry": "9623868691947dd3f857068c92a1372a288f66373afebcdc254bd67c46bcafea",
+    "entry": "d7c6f3ebc12a7545dec2bb3ec8ac127c84009048962fadcb2bbfb0703a3dc51b",
     "files": {
       "specs/ambMarcaPronta.spec.js": "78dd0f1dc328109a8b7126e18e9d6b36251cd2df6ac90698dd1c4e641b3bb39b",
       "cases/ambMarcaPronta.json": "ba164466bc64890ea2cb060c6eac4c0e3036b08b56103e8eb895680366bc40f1"
@@ -2153,7 +2153,7 @@
   },
   "patrMarcaPronta": {
     "plan": "patr-transicao-pronta",
-    "entry": "de4c07ba74c6440120bcc5a6c79648cc593b6eacaf640c6c9de786b089cfd59a",
+    "entry": "bdcebdbbaea933cd69f5e459a74a2b30a5d7ecc4ced5be1025e4111a7d413701",
     "files": {
       "specs/patrMarcaPronta.spec.js": "800901a756541d258cffa013901bb7627ecad098fc70300751695a037205bb20",
       "cases/patrMarcaPronta.json": "3d9a65246164c979c628bce4a3b71b107cfc2e4d2cfae628b6eb09ce86a3c3a0"
@@ -2161,7 +2161,7 @@
   },
   "penrMarcaPronta": {
     "plan": "penr-transicao-pronta",
-    "entry": "5950f1b8da4a8b8535e9cef726617d9ad1c0914612d98591f4a505a647581e25",
+    "entry": "20b4ee7c6ca5dc9122acfceea5f728d0da05b48f70a636faf6b8d89760d2a7f8",
     "files": {
       "specs/penrMarcaPronta.spec.js": "7c1214e1f29897f9c46f5335c9248e24cc1ddd17a2f06904e861c29d0fd18c2e",
       "cases/penrMarcaPronta.json": "341fbcfbdf2cd65e5a0f4aa9775612d89bd1ec829825d34566283146ef145441"
@@ -2169,7 +2169,7 @@
   },
   "empMarcaPronta": {
     "plan": "emp-transicao-pronta",
-    "entry": "d36c26c8507d24c53b753a5f3e0eebe84907a0f92bfc86750b5ae4080374ab9f",
+    "entry": "82496ddf23373af108a697be329a649d011fc298e012f3b65f850be4dac65081",
     "files": {
       "specs/empMarcaPronta.spec.js": "83bd4634b0b958f5f48f00941622f9b9a887350241b41729d77460adb5061774",
       "cases/empMarcaPronta.json": "218447008f9f1ecd529bb114285effc520d16330260d508031b6b42d32b3050a"
@@ -2177,7 +2177,7 @@
   },
   "patMarcaPronta": {
     "plan": "pat-transicao-pronta",
-    "entry": "82b9c411f41a567096ca75c02e32fd3a23ec6e3e1b13606acf3c73d07683aba4",
+    "entry": "a937104c285130c8fac95dd876649c73a4fb0096cca860cc7d94c1e4cdf34a00",
     "files": {
       "specs/patMarcaPronta.spec.js": "e7cfcab7f9fc112838e38f7846e992864c6335791a1787d48a8df6b17003f9f3",
       "cases/patMarcaPronta.json": "605910d9abc329f36f3f75b04061111199a7201cdba45937a7d2e409be64e9d7"

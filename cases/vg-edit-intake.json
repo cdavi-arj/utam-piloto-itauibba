@@ -1,7 +1,7 @@
 {
  "scope": "vg-nova-contratacao-edicao",
  "mode": "execute",
- "orgAlias": "pocseguros",
+ "orgAlias": "",
  "allowDataWrites": false,
  "allowUiWrites": true,
  "fixtureStrategy": "./fixtures/vg.js",

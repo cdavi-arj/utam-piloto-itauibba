@@ -26,6 +26,6 @@ const table = [], rules = Object.entries(P).map(([code, name]) => {
     steps, resultStep: steps.length, component: 'qz7ProductFields', recordRequired: true, fixtureGroup: id,
     fixtureParams: { product: name, ...(code === 'PAT' ? { line: { Product__c: null } } : {}) } };
 });
-fs.writeFileSync('cases/fields-intake.json', JSON.stringify({ scope: 'campos-por-produto', mode: 'execute', orgAlias: 'pocseguros', allowDataWrites: true, allowUiWrites: false, fixtureStrategy: './fixtures/product.js', rules }, null, 1));
+fs.writeFileSync('cases/fields-intake.json', JSON.stringify({ scope: 'campos-por-produto', mode: 'execute', orgAlias: '', allowDataWrites: true, allowUiWrites: false, fixtureStrategy: './fixtures/product.js', rules }, null, 1));
 fs.writeFileSync('cases/fields-answers.json', JSON.stringify(Object.fromEntries(rules.map(r => [`rules.${r.id}.expected`, 'visible']))));
 console.log(table.join('\n'));

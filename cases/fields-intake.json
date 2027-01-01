@@ -1,7 +1,7 @@
 {
  "scope": "campos-por-produto",
  "mode": "execute",
- "orgAlias": "pocseguros",
+ "orgAlias": "",
  "allowDataWrites": true,
  "allowUiWrites": false,
  "fixtureStrategy": "./fixtures/product.js",
