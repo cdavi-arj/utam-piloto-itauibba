@@ -1,7 +1,7 @@
 {
  "scope": "rc-transicao-renovsem",
  "mode": "execute",
- "orgAlias": "pocseguros",
+ "orgAlias": "",
  "allowDataWrites": true,
  "allowUiWrites": true,
  "fixtureStrategy": "./fixtures/product.js",

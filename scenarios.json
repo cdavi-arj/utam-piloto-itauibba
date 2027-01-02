@@ -9,9 +9,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/vgPmeProprio.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgPmeProprio.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 3,
     "priority": "P1",
@@ -27,9 +27,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/vgPmeParceiros.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgPmeParceiros.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 3,
     "priority": "P1",
@@ -45,9 +45,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/vgForaPme.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgForaPme.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 3,
     "priority": "P1",
@@ -63,9 +63,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgEditTipoParceiros.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgEditTipoParceiros.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 6,
     "priority": "P1",
@@ -81,9 +81,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgEditModalidadeApc.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgEditModalidadeApc.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 7,
     "priority": "P1",
@@ -99,9 +99,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgEditCancelar.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgEditCancelar.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 10,
     "priority": "P1",
@@ -117,9 +117,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgSaveTipoParceiros.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgSaveTipoParceiros.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 11,
     "priority": "P1",
@@ -136,9 +136,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgSaveModalidadeApc.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgSaveModalidadeApc.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 12,
     "priority": "P1",
@@ -155,9 +155,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgEditVoltaProprio.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgEditVoltaProprio.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 12,
     "priority": "P1",
@@ -174,9 +174,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/vgAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -202,9 +202,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/vgBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -229,9 +229,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/garAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -257,9 +257,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/garBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -284,9 +284,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/credAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -309,9 +309,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/credBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -332,9 +332,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dfiAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -355,9 +355,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dfiBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -380,9 +380,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/viAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -407,9 +407,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/viBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -432,9 +432,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fiaAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -459,9 +459,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dnoAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -482,9 +482,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/enoAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -505,9 +505,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/cybAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -528,9 +528,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fraAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -551,9 +551,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/rcAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -574,9 +574,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/ambAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -597,9 +597,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patrAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -623,9 +623,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/penrAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -649,9 +649,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/empAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -672,9 +672,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patAvancaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patAvancaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -697,9 +697,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fiaBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -723,9 +723,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patrBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -748,9 +748,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrBloqueiaCotacao.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/penrBloqueiaCotacao.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -773,9 +773,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/vgAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -806,9 +806,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/garAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -840,9 +840,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fiaAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -873,9 +873,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/credAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -904,9 +904,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dfiAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -933,9 +933,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/viAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -965,9 +965,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dnoAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -994,9 +994,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/enoAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1023,9 +1023,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/cybAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1052,9 +1052,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fraAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1081,9 +1081,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/rcAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1110,9 +1110,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/ambAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1139,9 +1139,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patrAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1171,9 +1171,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/penrAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1203,9 +1203,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/empAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1232,9 +1232,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patAvancaProposta.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patAvancaProposta.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1263,9 +1263,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/vgAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1297,9 +1297,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/vgBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1333,9 +1333,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/garAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1368,9 +1368,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/garBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1405,9 +1405,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fiaAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1439,9 +1439,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fiaBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1475,9 +1475,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/credAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1507,9 +1507,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/credBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1541,9 +1541,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dfiAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1574,9 +1574,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dfiBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1608,9 +1608,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/viAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1641,9 +1641,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/viBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1676,9 +1676,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dnoAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1706,9 +1706,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/dnoBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1738,9 +1738,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/enoAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1768,9 +1768,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/enoBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1800,9 +1800,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/cybAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1830,9 +1830,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/cybBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1862,9 +1862,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fraAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1892,9 +1892,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/fraBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1924,9 +1924,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/rcAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1954,9 +1954,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/rcBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -1986,9 +1986,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/ambAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2016,9 +2016,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/ambBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2048,9 +2048,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patrAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2081,9 +2081,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patrBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2116,9 +2116,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/penrAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2149,9 +2149,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/penrBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2184,9 +2184,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/empAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2214,9 +2214,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/empBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2246,9 +2246,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patAvancaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patAvancaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2278,9 +2278,9 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patBloqueiaApolice.json",
-      ".utam-kit/pageObjects/oppPath.js",
-      ".utam-kit/src/oppPath.utam.json"
+      "cases/patBloqueiaApolice.json",
+      "pageObjects/oppPath.js",
+      "src/oppPath.utam.json"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -2312,8 +2312,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2340,8 +2340,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2366,8 +2366,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/vgGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -2398,8 +2398,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/vgBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -2428,8 +2428,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/garGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2461,8 +2461,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/garBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2492,8 +2492,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2524,8 +2524,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fiaBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2554,8 +2554,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/credGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2584,8 +2584,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/credBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2612,8 +2612,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dfiGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2640,8 +2640,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dfiBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2666,8 +2666,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/viGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2697,8 +2697,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/viBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2726,8 +2726,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/enoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2754,8 +2754,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/enoBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2780,8 +2780,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/cybGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2808,8 +2808,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/cybBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2834,8 +2834,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fraGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2862,8 +2862,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fraBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2888,8 +2888,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/rcGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2916,8 +2916,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/rcBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2942,8 +2942,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/ambGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -2970,8 +2970,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/ambBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -2996,8 +2996,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patrGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -3027,8 +3027,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patrBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -3056,8 +3056,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/penrGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -3087,8 +3087,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/penrBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -3116,8 +3116,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/empGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -3144,8 +3144,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/empBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -3170,8 +3170,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -3200,8 +3200,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patBloqueiaGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patBloqueiaGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -3228,8 +3228,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3250,8 +3250,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/vgPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3277,8 +3277,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/garPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3304,8 +3304,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fiaPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3330,8 +3330,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/credPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3354,8 +3354,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dfiPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3376,8 +3376,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/viPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3402,8 +3402,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/enoPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3424,8 +3424,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/cybPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3446,8 +3446,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fraPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3468,8 +3468,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/rcPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3490,8 +3490,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/ambPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3512,8 +3512,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patrPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3537,8 +3537,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/penrPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3562,8 +3562,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/empPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3584,8 +3584,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patPerdida.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patPerdida.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 7,
     "priority": "P0",
@@ -3608,8 +3608,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dnoEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3633,8 +3633,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dnoBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3656,8 +3656,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dnoRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3682,8 +3682,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dnoRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3708,8 +3708,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dnoBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3733,8 +3733,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/vgEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3762,8 +3762,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/vgBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3790,8 +3790,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/garEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3820,8 +3820,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/garBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3848,8 +3848,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3877,8 +3877,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fiaBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3904,8 +3904,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/credEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3931,8 +3931,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/credBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3956,8 +3956,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dfiEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -3981,8 +3981,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/dfiBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4004,8 +4004,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/viEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4032,8 +4032,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/viBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4059,8 +4059,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/enoEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4084,8 +4084,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/enoBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4107,8 +4107,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/cybEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4132,8 +4132,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/cybBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4155,8 +4155,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fraEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4180,8 +4180,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fraBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4203,8 +4203,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/rcEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4228,8 +4228,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/rcBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4251,8 +4251,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/ambEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4276,8 +4276,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/ambBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4299,8 +4299,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patrEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4327,8 +4327,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patrBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4353,8 +4353,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/penrEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4381,8 +4381,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/penrBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4407,8 +4407,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/empEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4432,8 +4432,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/empBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4455,8 +4455,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4482,8 +4482,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patBloqueiaEndosso.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patBloqueiaEndosso.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4507,8 +4507,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/vgRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4537,8 +4537,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/vgBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4566,8 +4566,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/vgRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4596,8 +4596,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/garRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4627,8 +4627,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/garBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4657,8 +4657,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/garRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4688,8 +4688,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fiaRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4718,8 +4718,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fiaBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4747,8 +4747,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fiaRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4777,8 +4777,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/credRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4805,8 +4805,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/credBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4832,8 +4832,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/credRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4860,8 +4860,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/enoRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4886,8 +4886,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/enoBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4911,8 +4911,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/enoRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4937,8 +4937,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/cybRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4963,8 +4963,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/cybBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -4988,8 +4988,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/cybRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5014,8 +5014,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fraRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5040,8 +5040,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fraBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5065,8 +5065,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/fraRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5091,8 +5091,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/rcRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5117,8 +5117,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/rcBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5142,8 +5142,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/rcRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5168,8 +5168,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/ambRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5194,8 +5194,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/ambBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5219,8 +5219,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/ambRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5245,8 +5245,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patrRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5274,8 +5274,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patrBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5302,8 +5302,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patrRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5331,8 +5331,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/penrRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5360,8 +5360,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/penrBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5388,8 +5388,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/penrRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5417,8 +5417,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/empRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5443,8 +5443,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/empBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5468,8 +5468,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/empRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5494,8 +5494,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patRenovSemAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patRenovSemAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5522,8 +5522,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patBloqueiaRenovSem.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patBloqueiaRenovSem.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5549,8 +5549,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patRenovComAlteracao.json",
-      ".utam-kit/pages/oppPath.js"
+      "cases/patRenovComAlteracao.json",
+      "pages/oppPath.js"
     ],
     "resultStep": 3,
     "priority": "P0",
@@ -5577,9 +5577,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/vgCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/vgCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5598,9 +5598,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/garCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/garCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5619,9 +5619,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/fiaCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/fiaCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5640,9 +5640,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/credCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/credCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5661,9 +5661,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/dfiCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/dfiCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5682,9 +5682,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/viCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/viCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5703,9 +5703,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/dnoCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/dnoCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5724,9 +5724,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/enoCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/enoCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5745,9 +5745,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/cybCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/cybCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5766,9 +5766,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/fraCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/fraCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5787,9 +5787,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/rcCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/rcCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5808,9 +5808,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/ambCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/ambCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5829,9 +5829,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/patrCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/patrCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5850,9 +5850,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/penrCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/penrCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5871,9 +5871,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/empCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/empCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5892,9 +5892,9 @@
     "suite": "regression",
     "writes": false,
     "dependencies": [
-      ".utam-kit/cases/patCampos.json",
-      ".utam-kit/pageObjects/vgProductDetail.js",
-      ".utam-kit/src/vgProductDetail.utam.json"
+      "cases/patCampos.json",
+      "pageObjects/vgProductDetail.js",
+      "src/vgProductDetail.utam.json"
     ],
     "resultStep": 14,
     "priority": "P0",
@@ -5916,8 +5916,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/dnoCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -5941,8 +5941,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/vgCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -5970,8 +5970,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgProprioCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/vgProprioCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -5999,8 +5999,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgParceirosSemItau.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/vgParceirosSemItau.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6028,8 +6028,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/dfiCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6053,8 +6053,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoModalOfereceItau.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/dnoModalOfereceItau.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6078,8 +6078,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/garCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6108,8 +6108,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/fiaCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6137,8 +6137,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/credCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6164,8 +6164,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/viCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6192,8 +6192,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/enoCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6217,8 +6217,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/cybCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6242,8 +6242,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/fraCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6267,8 +6267,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/rcCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6292,8 +6292,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/ambCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6317,8 +6317,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/patrCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6345,8 +6345,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/penrCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6373,8 +6373,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/empCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6398,8 +6398,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patCriaCotacao.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/patCriaCotacao.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -6425,8 +6425,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6456,8 +6456,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/vgEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6491,8 +6491,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/garEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6527,8 +6527,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fiaEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6562,8 +6562,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/credEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6595,8 +6595,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dfiEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6626,8 +6626,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/viEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6660,8 +6660,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/enoEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6691,8 +6691,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/cybEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6722,8 +6722,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/fraEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6753,8 +6753,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/rcEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6784,8 +6784,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/ambEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6815,8 +6815,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patrEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6849,8 +6849,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/penrEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6883,8 +6883,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/empEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6914,8 +6914,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patEndossoGanha.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/patEndossoGanha.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6947,8 +6947,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoCancelSemAnexo.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoCancelSemAnexo.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 4,
     "priority": "P0",
@@ -6977,8 +6977,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoCancelComAnexo.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoCancelComAnexo.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 5,
     "priority": "P0",
@@ -7008,8 +7008,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoUploadAteConcluir.json",
-      ".utam-kit/pages/oppClose.js"
+      "cases/dnoUploadAteConcluir.json",
+      "pages/oppClose.js"
     ],
     "resultStep": 6,
     "priority": "P0",
@@ -7038,8 +7038,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dnoMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/dnoMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7066,8 +7066,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/vgMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/vgMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7098,8 +7098,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/garMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/garMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7131,8 +7131,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fiaMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/fiaMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7163,8 +7163,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/credMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/credMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7193,8 +7193,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/dfiMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/dfiMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7221,8 +7221,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/viMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/viMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7252,8 +7252,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/enoMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/enoMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7280,8 +7280,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/cybMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/cybMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7308,8 +7308,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/fraMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/fraMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7336,8 +7336,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/rcMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/rcMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7364,8 +7364,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/ambMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/ambMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7392,8 +7392,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patrMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/patrMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7423,8 +7423,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/penrMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/penrMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7454,8 +7454,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/empMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/empMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",
@@ -7482,8 +7482,8 @@
     "suite": "regression",
     "writes": true,
     "dependencies": [
-      ".utam-kit/cases/patMarcaPronta.json",
-      ".utam-kit/pages/novaCotacao.js"
+      "cases/patMarcaPronta.json",
+      "pages/novaCotacao.js"
     ],
     "resultStep": 8,
     "priority": "P0",

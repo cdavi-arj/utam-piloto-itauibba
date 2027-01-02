@@ -1,7 +1,7 @@
 {
  "scope": "fra-transicao-cotacao",
  "mode": "execute",
- "orgAlias": "pocseguros",
+ "orgAlias": "",
  "allowDataWrites": true,
  "allowUiWrites": true,
  "fixtureStrategy": "./fixtures/product.js",

@@ -1,4 +1,4 @@
-# Cobertura UTAM (pocseguros). Status: OK / FALHA / PEND / BLOQ / N-A
+# Cobertura UTAM (sandbox de validação). Status: OK / FALHA / PEND / BLOQ / N-A
 
 Autorização (2026-12-30): massa sintética, avançar fase, salvar, Quote/Order/InsurancePolicy com limpeza. Sem deploy/metadado/dado real/commit. Flags ligadas só durante run.
 Persona (só admin existe): PEND em todos.
@@ -308,7 +308,7 @@ Roteamento: fora da matriz de persona
 
 ## Pendências
 - Persona por fase: o kit 1.8.0 aceita persona por Login As (`"loginAs": true`), mas o perfil IBBA tem faixas de IP de login; fora da rede do banco a org recusa a sessão da persona. Rodar no notebook do banco. Usuários de teste: Teste Seguros (Especialista); mesas sem usuário de teste.
-- Bloqueio "endosso Ganha sem anexo" não testável como admin: o usuário da sessão tem o permission set QZ7_PowerUser, que ignora a QZ7_EndorsementAttachmentValidation. Vale também para outros gates que liberam PowerUser. Em 2026-12-31, como Teste Seguros (sem PowerUser, IP liberado temporariamente), o endosso VG também fechou Ganha com 0 documentos: causa provável é o toggle `qz7_attachment_validations` (Feature Manager) desligado em pocseguros; confirmar com o negócio antes de criar o cenário.
+- Bloqueio "endosso Ganha sem anexo" não testável como admin: o usuário da sessão tem o permission set QZ7_PowerUser, que ignora a QZ7_EndorsementAttachmentValidation. Vale também para outros gates que liberam PowerUser. Em 2026-12-31, como Teste Seguros (sem PowerUser, IP liberado temporariamente), o endosso VG também fechou Ganha com 0 documentos: causa provável é o toggle `qz7_attachment_validations` (Feature Manager) desligado na sandbox de validação; confirmar com o negócio antes de criar o cenário.
 - Upload pela tela só até o botão Concluir: concluir envia o arquivo ao DI4 (sistema externo, via Named Credential), que a limpeza do UTAM não apaga. Cancelamento com anexo testado com arquivo criado por API (ContentDocument limpo).
 - Perdida só a partir de À Iniciar e um motivo (Timing); bloqueio sem motivo não testado.
 - Campos do detalhe só no contexto padrão.
@@ -318,3 +318,4 @@ Roteamento: fora da matriz de persona
 - Marcar pronta pela tela 16/16 (registro conferido também por SOQL).
 - Cancelamento de Apólice (D&O): encerra com e sem anexo (regra: cancelamento é isento); apólice vai para Cancelada.
 - 2026-12-31 Regressão completa: 273/273 passed, por componente (cancelamento 3, marcar pronta 16, nova cotação 19, campos 16, detalhe VG 9, path 210). O 1º run do path caiu por disco cheio (não conta) e foi repetido inteiro: run 44edb4e1a953b7a202c9036b, 210/210, limpeza completed. Massa órfã do run caído (80b04018f18535b87dac4b1e) removida com `utam-kit cleanup --run`. Resíduo 0 (Account, Opportunity, Quote, Order, InsurancePolicy, ContentDocument); flags false. Persona segue pendente.
+- 2027-01-01 Regressão completa com o kit 1.10.0 (cópia montada): 273/273 passed na primeira execução; cancelamento 3, marcar pronta 16, nova cotação 19, campos 16, detalhe VG 9, path 210; limpeza completed em todas.

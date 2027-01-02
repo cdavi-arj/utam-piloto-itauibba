@@ -1,7 +1,7 @@
 {
   "scope": "vg-nova-contratacao-visibilidade",
   "mode": "execute",
-  "orgAlias": "pocseguros",
+  "orgAlias": "",
   "allowDataWrites": false,
   "allowUiWrites": false,
   "fixtureStrategy": "./fixtures/vg.js",

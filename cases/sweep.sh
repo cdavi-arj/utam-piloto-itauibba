@@ -1,6 +1,6 @@
 # Uso: bash cases/sweep.sh FABRICA ID... — um run por cenário, resumo em .utam-state/sweep.tsv
 cd "$(dirname "$0")/.." || exit 1
-export PATH=/private/tmp/claude-501/s/705308299670/scratchpad/node24/node-v24.24.0-darwin-arm64/bin:$PATH
+node -e 'process.exit(+process.versions.node.split(".")[0]===24?0:1)' || { echo "Use Node 24 no PATH." >&2; exit 1; }
 F=$1; shift
 for s in "$@"; do
   bash cases/run.sh "$F" --scenario "$s" >/dev/null 2>&1

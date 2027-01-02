@@ -1,7 +1,7 @@
 {
  "scope": "vg-nova-contratacao-salvar",
  "mode": "execute",
- "orgAlias": "pocseguros",
+ "orgAlias": "",
  "allowDataWrites": true,
  "allowUiWrites": true,
  "fixtureStrategy": "./fixtures/vg.js",

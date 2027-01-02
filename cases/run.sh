@@ -1,6 +1,6 @@
 # Liga escrita só durante o run. Uso: bash cases/run.sh FABRICA --scenario ID
 cd "$(dirname "$0")/.." || exit 1
-export PATH=/private/tmp/claude-501/s/705308299670/scratchpad/node24/node-v24.24.0-darwin-arm64/bin:$PATH
+node -e 'process.exit(+process.versions.node.split(".")[0]===24?0:1)' || { echo "Use Node 24 no PATH." >&2; exit 1; }
 set_cfg(){ jq "$1" utam.project.json > utam.tmp && mv utam.tmp utam.project.json; }
 trap 'set_cfg ".allowDataWrites=false|.allowUiWrites=false"' EXIT
 F=$1; shift

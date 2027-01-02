@@ -153,5 +153,5 @@ if fase=="pronta":
         {"action":"reload"},{"action":"visible","element":"getEditarPronta","timeoutMs":60000},{"action":"click","element":"getEditarPronta","timeoutMs":60000},{"action":"visible","element":"getProntaMarcada","timeoutMs":60000}]
     r=rule(slug+"MarcaPronta","force-app/main/default/flexipages/QZ7_QuoteRecordPage.flexipage-meta.xml","marcar cotacao como pronta para proposta pela tela","cotação em rascunho",b,st,len(st))
     r.update({"route":"/lightning/app/{{config.segurosApp}}/r/Quote/{{quoteId}}/view","pageObject":"pages/novaCotacao","component":"qz7CotacaoPronta","expected":"visible"}); rules=[r]
-json.dump({"scope":slug+"-transicao-"+fase,"mode":"execute","orgAlias":"pocseguros","allowDataWrites":True,"allowUiWrites":True,"fixtureStrategy":"./fixtures/product.js","rules":rules},open("cases/%s-%s-intake.json"%(slug,nome),"w"),indent=1,ensure_ascii=False)
+json.dump({"scope":slug+"-transicao-"+fase,"mode":"execute","orgAlias":"","allowDataWrites":True,"allowUiWrites":True,"fixtureStrategy":"./fixtures/product.js","rules":rules},open("cases/%s-%s-intake.json"%(slug,nome),"w"),indent=1,ensure_ascii=False)
 json.dump({"rules.%s.expected"%r["id"]:r["expected"] for r in rules},open("cases/%s-%s-answers.json"%(slug,nome),"w"))
